@@ -50,7 +50,7 @@ export default component$(
     const selectedModUl = useSignal<Modulation>({ modOrder: 0, codeRate: 0 });
     const selectedMimoDl = useSignal<string>('2');
     const selectedMimoUl = useSignal<string>('1');
-    const selectedWaveform = useSignal<string>('');
+    const selectedWaveform = useSignal<string>('false');
     const selectedRbDl = useSignal<number>(106);
     const selectedRbUl = useSignal<number>(106);
     const tddRatio = useSignal<TDDRatioPercent>({

@@ -24,7 +24,9 @@ export default component$((props: Props) => {
   const { prefix, selectedValue, ul, hidden } = props;
 
   const selectedMod = useSignal<string>('8');
-  const selectedMcsTable = useSignal<McsTablesLTE>('qam256pdsch');
+  const selectedMcsTable = useSignal<McsTablesLTE>(
+    ul ? 'qam64pusch' : 'qam256pdsch',
+  );
   const selectedMcsIndex = useSignal<string>('0');
 
   const modulationOptions = useComputed$(() => {

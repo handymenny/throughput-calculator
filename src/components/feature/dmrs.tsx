@@ -13,7 +13,7 @@ export default component$((props: Props) => {
   const { prefix, selectedValue, hidden } = props;
 
   const selectedDmrsCustom = useSignal<number>(12);
-  const selectedDmrsType = useSignal<string>('1');
+  const selectedDmrsType = useSignal<string>('1-1');
   const selectedDmrsAddPos = useSignal<number>(1);
 
   const typeOptions = [

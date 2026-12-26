@@ -21,7 +21,7 @@ interface Option {
 
 export default component$((props: Props) => {
   const { selectedValue, standard, hidden } = props;
-  const selectedGi = useSignal<string>('2');
+  const selectedGi = useSignal<string>('short');
 
   const giOptions = useComputed$(() => {
     let arr: Option[];
