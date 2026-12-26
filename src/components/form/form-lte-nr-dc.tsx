@@ -14,6 +14,7 @@ import LayerLte from '../feature/layer-lte';
 import LayerNr from '../feature/layer-nr';
 import Title from '../header/title';
 import ShareButton from '../feature/share-button';
+import { MAX_CARDS } from '~/helpers/share';
 import { useShareLoad } from '~/helpers/use-shared';
 import type { SharedValues } from '~/helpers/share-schema';
 
@@ -152,8 +153,18 @@ export default component$(() => {
               ),
           )}
         <div class="flex flex-wrap gap-x-4 px-4">
-          <Button type="button" label="Add LTE" onClick$={() => add('lte')} />
-          <Button type="button" label="Add NR" onClick$={() => add('nr')} />
+          <Button
+            type="button"
+            label="Add LTE"
+            disabled={count.value - deleted.length >= MAX_CARDS}
+            onClick$={() => add('lte')}
+          />
+          <Button
+            type="button"
+            label="Add NR"
+            disabled={count.value - deleted.length >= MAX_CARDS}
+            onClick$={() => add('nr')}
+          />
           <ShareButton
             rats={['lte', 'nr']}
             values={values}

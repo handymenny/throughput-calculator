@@ -13,6 +13,7 @@ import { calculateUlTxSwitchReduction } from '~/helpers/calculator';
 import Throughtput from '../feature/throughtput';
 import Title from '../header/title';
 import ShareButton from '../feature/share-button';
+import { MAX_CARDS } from '~/helpers/share';
 import { useShareLoad } from '~/helpers/use-shared';
 import type { SharedValues } from '~/helpers/share-schema';
 
@@ -137,7 +138,12 @@ export default component$(() => {
             </div>
           ))}
         <div class="flex flex-wrap gap-x-4 px-4">
-          <Button type="button" label="Add" onClick$={() => add()} />
+          <Button
+            type="button"
+            label="Add"
+            disabled={count.value - deleted.length >= MAX_CARDS}
+            onClick$={() => add()}
+          />
           <ShareButton rats={['nr']} values={values} deleted={deleted} />
         </div>
       </div>
