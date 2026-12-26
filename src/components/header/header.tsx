@@ -1,5 +1,6 @@
 import { component$ } from '@builder.io/qwik';
 import { Link } from '@builder.io/qwik-city';
+import ThemeToggle from './theme-toggle';
 
 export default component$(() => {
   const credit = import.meta.env.PUBLIC_CREDIT;
@@ -7,7 +8,7 @@ export default component$(() => {
   const basePath = import.meta.env.PUBLIC_BASE_PATH || '/';
 
   return (
-    <header class="flex justify-between bg-black px-5 py-2">
+    <header class="flex items-center justify-between gap-x-3 bg-black px-5 py-2 dark:bg-zinc-950">
       <div>
         <Link
           class="text-xl text-white hover:underline active:underline"
@@ -17,13 +18,16 @@ export default component$(() => {
           Throughput Calculator
         </Link>
       </div>
-      <a
-        class="text-xl text-white hover:underline active:underline"
-        href={creditUrl}
-        target="_blank"
-      >
-        {credit}
-      </a>
+      <div class="flex items-center gap-x-3">
+        <a
+          class="text-xl text-white hover:underline active:underline"
+          href={creditUrl}
+          target="_blank"
+        >
+          {credit}
+        </a>
+        <ThemeToggle />
+      </div>
     </header>
   );
 });

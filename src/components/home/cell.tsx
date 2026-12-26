@@ -14,7 +14,7 @@ export default component$((props: Props) => {
   return (
     <Link
       class={
-        'my-2 flex h-[150px] w-full overflow-hidden bg-black p-2 text-center text-lg text-white focus:ring-3 focus:ring-gray-400 focus:outline-hidden'
+        'my-2 flex h-[150px] w-full overflow-hidden bg-black p-2 text-center text-lg text-white focus:ring-3 focus:ring-gray-400 focus:outline-hidden dark:bg-zinc-800 dark:inset-ring dark:inset-ring-zinc-600'
       }
       ref={outputRef}
       href={url}
