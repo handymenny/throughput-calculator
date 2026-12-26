@@ -1,6 +1,6 @@
 export default {
   singleQuote: true,
   jsxSingleQuote: false,
-  tailwindConfig: './tailwind.config.js',
+  tailwindStylesheet: './src/global.css',
   plugins: ['prettier-plugin-tailwindcss'],
 };

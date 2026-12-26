@@ -14,12 +14,12 @@ export default component$((props: Props) => {
   return (
     <Link
       class={
-        'my-2 flex h-[150px] w-full overflow-hidden bg-black p-2 text-center text-lg text-white focus:outline-none  focus:ring focus:ring-gray-400'
+        'my-2 flex h-[150px] w-full overflow-hidden bg-black p-2 text-center text-lg text-white focus:ring-3 focus:ring-gray-400 focus:outline-hidden'
       }
       ref={outputRef}
       href={url}
     >
-      <div class={'m-auto break-words'}>
+      <div class={'m-auto wrap-break-word'}>
         <span>{title}</span>
         {title && description && <br />}
         <span>{description}</span>

@@ -78,7 +78,7 @@ export default component$(() => {
       <Title text="LTE-NR DC Throughput" addClasses="text-3xl" />
       <div class="p-2">
         <Throughtput
-          class="text-center text-2xl font-bold leading-9"
+          class="text-center text-2xl leading-9 font-bold"
           dl={totalSpeed.value.dl}
           ul={totalSpeed.value.ul}
           dlUlSeparator="/"

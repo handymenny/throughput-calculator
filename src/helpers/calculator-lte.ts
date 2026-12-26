@@ -57,7 +57,7 @@ export function getTbsIndexFromMcs(
     }
 
     return table.standard[index];
-  } catch (_) {
+  } catch {
     return '0';
   }
 }
