@@ -1,0 +1,1 @@
+import{H as s}from"./q-DDo_Eiwg.js";import{R as l,z as n,i as e}from"./q-B7k-C1N6.js";const i=()=>l("div",null,{class:"flex min-h-screen flex-col bg-gray-100"},[n(s,null,3,"yB_0"),l("main",null,{class:"flex flex-col justify-center px-2 py-4 sm:px-6 md:px-10"},n(e,null,3,"yB_1"),1,null)],1,"yB_2");export{i as s_VKFlAWJuVm8};

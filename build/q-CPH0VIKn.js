@@ -1,1 +1,0 @@
-import{f as l}from"./q-BJB1Gb0z.js";import{M as r,P as s,E as e,H as a}from"./q-DjP29I6Z.js";const m=t=>{const o=r(l),n=`${o.localId}-input`;return s("label",{...t,children:e(a,null,3,"OG_0"),for:n,ref:o.labelRef},null,0,"OG_1")};export{m as s_BRmoXrcYLGs};
