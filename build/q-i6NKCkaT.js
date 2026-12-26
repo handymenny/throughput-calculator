@@ -1,0 +1,1 @@
+import{_ as t}from"./q-DvLkvGl3.js";import{p as o,F as i}from"./q-B7k-C1N6.js";const a=o(i(()=>t(()=>import("./q-ohikxxvc.js"),[]),"s_ntJb0jBRnUc")),n={title:"WiFi Throughput",meta:[{name:"description",content:"WiFi 4/5/6/7 Throughput Calculator"}]};export{a as default,n as head};

@@ -1,1 +1,0 @@
-import{S as t}from"./q-BJlHCRJQ.js";import{z as s,c as e,I as n}from"./q-B7k-C1N6.js";const u=l=>s(t,{label:"Frequency Range",labelClass:"text-center",options:[{label:"FR1 (< 6GHz)",value:"fr1"},{label:"FR2 (mmWave)",value:"fr2"}],get selectedValue(){return l.selectedValue},[e]:{label:e,labelClass:e,selectedValue:n(a=>a.selectedValue,[l])}},3,"vx_0");export{u as s_ABN5NpqRiGQ};
