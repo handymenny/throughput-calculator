@@ -2,11 +2,11 @@ import {
   type Signal,
   component$,
   useComputed$,
-  useSignal,
   useTask$,
 } from '@builder.io/qwik';
 import SelectInput from '../../input/select-input';
 import type { WiFiStandard } from '~/@types/layer-wifi';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedValue: Signal<number>;
@@ -21,7 +21,7 @@ interface Option {
 
 export default component$((props: Props) => {
   const { selectedValue, standard, hidden } = props;
-  const selectedMimo = useSignal<string>('2');
+  const selectedMimo = useShared<string>('mimo', '2');
 
   const mimoOptions = useComputed$(() => {
     const count = standard == 'ht' ? 4 : 8;

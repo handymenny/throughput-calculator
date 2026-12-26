@@ -1,9 +1,10 @@
-import { type Signal, component$, useSignal, useTask$ } from '@builder.io/qwik';
+import { type Signal, component$, useTask$ } from '@builder.io/qwik';
 import SelectInput from '../input/select-input';
 import type { TDDRatioMode, TDDRatioPercent } from '~/@types/layer-lte';
 import NumberInput from '../input/number-input';
 import { tddconfigs } from '~/helpers/db/lte-tdd-config-table';
 import { getPercentageTddConfig } from '~/helpers/calculator-lte';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedValue?: Signal<TDDRatioPercent>;
@@ -12,11 +13,11 @@ interface Props {
 
 export default component$((props: Props) => {
   const { selectedValue, hidden } = props;
-  const selectedTDDRatioMode = useSignal<TDDRatioMode>('percent');
-  const dlPercentage = useSignal<number>(74);
-  const ulPercentage = useSignal<number>(23);
-  const subframesConfig = useSignal<string>('2');
-  const specialSubframeConfig = useSignal<string>('7');
+  const selectedTDDRatioMode = useShared<TDDRatioMode>('tdd.mode', 'percent');
+  const dlPercentage = useShared('tdd.dlPct', 74);
+  const ulPercentage = useShared('tdd.ulPct', 23);
+  const subframesConfig = useShared<string>('tdd.config', '2');
+  const specialSubframeConfig = useShared<string>('tdd.special', '7');
 
   const tddRatioModes = [
     { label: 'DL/UL %', value: 'percent' },

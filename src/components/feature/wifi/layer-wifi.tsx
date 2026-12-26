@@ -1,6 +1,7 @@
 import {
   type PropFunction,
   component$,
+  useContextProvider,
   useSignal,
   useVisibleTask$,
 } from '@builder.io/qwik';
@@ -23,19 +24,24 @@ import {
   ChevronRightIcon,
   TrashIcon,
 } from 'qwik-feather-icons';
+import { SharedContext, useShared } from '~/helpers/use-shared';
+import type { SharedValues } from '~/helpers/share-schema';
 
 interface Props {
   speed: Throughput;
+  /** Inputs that differ from the default */
+  values: SharedValues;
   onDelete$: PropFunction<() => void>;
 }
 
-export default component$(({ speed, onDelete$ }: Props) => {
-  const selectedStandard = useSignal<WiFiStandard>('ht');
+export default component$(({ speed, values, onDelete$ }: Props) => {
+  useContextProvider(SharedContext, values);
+  const selectedStandard = useShared<WiFiStandard>('standard', 'ht');
   const selectedBw = useSignal<number>(20);
   const selectedMimo = useSignal<number>(2);
   const selectedMod = useSignal<Modulation>({ modOrder: 6, codeRate: 5 / 6 });
   const selectedGi = useSignal<number>((0.4 ** 10) ^ -6);
-  const selectedOverhead = useSignal<number>(0);
+  const selectedOverhead = useShared('overhead', 0);
   const collapsed = useSignal<boolean>(false);
 
   // eslint-disable-next-line qwik/no-use-visible-task

@@ -1,4 +1,4 @@
-import { type Signal, component$, useSignal, useTask$ } from '@builder.io/qwik';
+import { type Signal, component$, useTask$ } from '@builder.io/qwik';
 import SelectInput from '../../input/select-input';
 import type { WiFiStandard } from '~/@types/layer-wifi';
 import {
@@ -6,6 +6,7 @@ import {
   mhzToTones,
   tonesToMHz,
 } from '~/helpers/calculator-wifi';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   standard: WiFiStandard;
@@ -16,7 +17,7 @@ interface Props {
 
 export default component$((props: Props) => {
   const { standard, selectedValue, hidden } = props;
-  const selectedBw = useSignal<string>('20');
+  const selectedBw = useShared<string>('bw', '20');
 
   const bandwidthOptions = (() => {
     const result = getBwsSupported(standard);

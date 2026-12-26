@@ -4,6 +4,7 @@ import { getOverhead, unquantizedTbsOverhead } from '~/helpers/calculator';
 import type { FreqRangeType, Overhead } from '~/@types/layer-nr';
 import NumberInput from '../input/number-input';
 import Dmrs from './dmrs';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedRange: FreqRangeType;
@@ -11,14 +12,14 @@ interface Props {
 }
 
 export default component$(({ selectedValue, selectedRange }: Props) => {
-  const overheadType = useSignal<string>('max-data-rate');
+  const overheadType = useShared<string>('oh.type', 'max-data-rate');
 
-  const scheduledSymbolsDL = useSignal<number>(13);
-  const scheduledSymbolsUL = useSignal<number>(14);
+  const scheduledSymbolsDL = useShared('dl.symbols', 13);
+  const scheduledSymbolsUL = useShared('ul.symbols', 14);
   const dmrsREsDL = useSignal<number>(12);
   const dmrsREsUL = useSignal<number>(12);
-  const xOverheadDL = useSignal<string>('0');
-  const xOverheadUL = useSignal<string>('0');
+  const xOverheadDL = useShared<string>('dl.xoh', '0');
+  const xOverheadUL = useShared<string>('ul.xoh', '0');
 
   const overheadOptions = [
     {

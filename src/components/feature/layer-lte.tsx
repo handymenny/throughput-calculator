@@ -1,6 +1,7 @@
 import {
   type PropFunction,
   component$,
+  useContextProvider,
   useComputed$,
   useSignal,
   useVisibleTask$,
@@ -25,20 +26,25 @@ import {
   ChevronDownIcon,
   ChevronRightIcon,
 } from 'qwik-feather-icons';
+import { SharedContext, useShared } from '~/helpers/use-shared';
+import type { SharedValues } from '~/helpers/share-schema';
 
 interface Props {
   speed: Throughput;
+  /** Inputs that differ from the default */
+  values: SharedValues;
   onDelete$: PropFunction<() => void>;
 }
 
-export default component$(({ speed, onDelete$ }: Props) => {
-  const selectedDuplex = useSignal<DuplexType>('FDD');
+export default component$(({ speed, values, onDelete$ }: Props) => {
+  useContextProvider(SharedContext, values);
+  const selectedDuplex = useShared<DuplexType>('duplex', 'FDD');
   const selectedModDl = useSignal<string>('26');
   const selectedModUl = useSignal<string>('26');
-  const selectedMimoDl = useSignal<string>('2');
+  const selectedMimoDl = useShared<string>('dl.mimo', '2');
   const selectedRbDl = useSignal<number>(100);
   const selectedRbUl = useSignal<number>(100);
-  const selectedAggregate = useSignal<string>('dl-ul');
+  const selectedAggregate = useShared<string>('aggregate', 'dl-ul');
   const selectedTddRatio = useSignal<TDDRatioPercent>({ dl: 0, ul: 0 });
   const collapsed = useSignal<boolean>(false);
 

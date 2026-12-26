@@ -2,7 +2,6 @@ import {
   type Signal,
   component$,
   useComputed$,
-  useSignal,
   useTask$,
 } from '@builder.io/qwik';
 import SelectInput from '../input/select-input';
@@ -12,6 +11,7 @@ import {
 } from '~/helpers/calculator-lte';
 import type { McsTablesLTE } from '~/@types/layer-lte';
 import { mcstables } from '~/helpers/db/lte-mcs-tables';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedValue?: Signal<string>;
@@ -22,10 +22,13 @@ interface Props {
 
 export default component$((props: Props) => {
   const { prefix, selectedValue, ul, hidden } = props;
-
-  const selectedMod = useSignal<string>('8');
-  const selectedMcsTable = useSignal<McsTablesLTE>('qam256pdsch');
-  const selectedMcsIndex = useSignal<string>('0');
+  const direction = ul ? 'ul' : 'dl';
+  const selectedMod = useShared<string>(`${direction}.mod`, '8');
+  const selectedMcsTable = useShared<McsTablesLTE>(
+    `${direction}.mcsTable`,
+    ul ? 'qam64pusch' : 'qam256pdsch',
+  );
+  const selectedMcsIndex = useShared<string>(`${direction}.mcsIndex`, '0');
 
   const modulationOptions = useComputed$(() => {
     const qam256qamPlus = ul ? 'TBS 34' : 'TBS 33B';

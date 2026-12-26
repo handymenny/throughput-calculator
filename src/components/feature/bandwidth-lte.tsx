@@ -1,8 +1,9 @@
-import { type Signal, component$, useSignal, useTask$ } from '@builder.io/qwik';
+import { type Signal, component$, useTask$ } from '@builder.io/qwik';
 import SelectInput from '../input/select-input';
 import NumberInput from '../input/number-input';
 import { getBwsSupported, getRb } from '~/helpers/calculator-lte';
 import type { rb_bw_map } from '~/helpers/db/lte-rb-bw-map';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedRBsDl: Signal<number>;
@@ -24,9 +25,9 @@ export default component$((props: Props) => {
     hideDl,
     hideUl,
   } = props;
-  const selectedBw = useSignal<string>('20');
-  const manualRbDl = useSignal<number>(100);
-  const manualRbUl = useSignal<number>(100);
+  const selectedBw = useShared<string>('bw', '20');
+  const manualRbDl = useShared('dl.rb', 100);
+  const manualRbUl = useShared('ul.rb', 100);
 
   const bandwidthOptions = (() => {
     const result = getBwsSupported();

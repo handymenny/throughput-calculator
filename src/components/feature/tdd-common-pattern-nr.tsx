@@ -1,7 +1,8 @@
-import { type Signal, component$, useSignal, useTask$ } from '@builder.io/qwik';
+import { type Signal, component$, useTask$ } from '@builder.io/qwik';
 import SelectInput from '../input/select-input';
 import NumberInput from '../input/number-input';
 import type { TDDCommonPattern } from '~/@types/layer-nr';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedValue?: Signal<TDDCommonPattern>;
@@ -11,11 +12,12 @@ interface Props {
 
 export default component$((props: Props) => {
   const { selectedValue, suffix, hidden } = props;
-  const selectedPeriodicity = useSignal<string>('5');
-  const dlSlots = useSignal<number>(7);
-  const ulSlots = useSignal<number>(2);
-  const dlSymbols = useSignal<number>(6);
-  const ulSymbols = useSignal<number>(4);
+  const prefix = suffix == '2' ? 'p2' : 'p1';
+  const selectedPeriodicity = useShared<string>(`${prefix}.periodicity`, '5');
+  const dlSlots = useShared(`${prefix}.dlSlots`, 7);
+  const ulSlots = useShared(`${prefix}.ulSlots`, 2);
+  const dlSymbols = useShared(`${prefix}.dlSymbols`, 6);
+  const ulSymbols = useShared(`${prefix}.ulSymbols`, 4);
 
   const periodicityOptions = [
     { label: '0.5 ms', value: '0.5' },

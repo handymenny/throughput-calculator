@@ -3,6 +3,7 @@ import {
   useComputed$,
   useSignal,
   useStore,
+  $,
   useTask$,
 } from '@builder.io/qwik';
 import Button from '../input/button';
@@ -12,6 +13,10 @@ import Throughtput from '../feature/throughtput';
 import LayerLte from '../feature/layer-lte';
 import LayerNr from '../feature/layer-nr';
 import Title from '../header/title';
+import ShareButton from '../feature/share-button';
+import { MAX_CARDS } from '~/helpers/share';
+import { useShareLoad } from '~/helpers/use-shared';
+import type { SharedValues } from '~/helpers/share-schema';
 
 export default component$(() => {
   const count = useSignal(0);
@@ -20,6 +25,7 @@ export default component$(() => {
   const ulTxSwitchPairs: UlTxSwitchPair[] = useStore([]);
   const txReductions: number[] = useStore([]);
   const deleted = useStore<number[]>([]);
+  const values: SharedValues[] = useStore([]);
 
   const totalSpeed = useComputed$(() => {
     return speeds.reduce(
@@ -73,6 +79,43 @@ export default component$(() => {
     }
   });
 
+  const add = $((rat: 'lte' | 'nr', card: SharedValues = {}) => {
+    type.push(rat);
+    values.push(card);
+    count.value++;
+    speeds.push({ dl: 0, ul: 0 });
+    ulTxSwitchPairs.push({
+      id: count.value - 1,
+      on: false,
+      mimo: 1,
+      airtime: 1,
+      throughput: 1,
+    });
+    txReductions.push(0);
+  });
+
+  const remove = $((index: number) => {
+    deleted.push(index);
+    speeds[index] = { dl: 0, ul: 0 };
+    ulTxSwitchPairs[index] = {
+      id: index,
+      on: false,
+      mimo: 1,
+      airtime: 1,
+      throughput: 1,
+    };
+    txReductions[index] = 0;
+  });
+
+  useShareLoad(
+    ['lte', 'nr'],
+    $(async (cards) => {
+      for (const card of cards) {
+        await add(card.rat as 'lte' | 'nr', card.values);
+      }
+    }),
+  );
+
   return (
     <>
       <Title text="LTE-NR DC Throughput" addClasses="text-3xl" />
@@ -93,38 +136,18 @@ export default component$(() => {
                 <div key={`lte-${value}`}>
                   <LayerLte
                     speed={speeds[value]}
-                    onDelete$={async () => {
-                      deleted.push(value);
-                      speeds[value] = { dl: 0, ul: 0 };
-                      ulTxSwitchPairs[value] = {
-                        id: count.value - 1,
-                        on: false,
-                        mimo: 1,
-                        airtime: 1,
-                        throughput: 1,
-                      };
-                      txReductions[value] = 0;
-                    }}
+                    values={values[value]}
+                    onDelete$={() => remove(value)}
                   />
                 </div>
               )) || (
                 <div key={`nr-${value}`}>
                   <LayerNr
                     speed={speeds[value]}
+                    values={values[value]}
                     ulTxSwitchPair={ulTxSwitchPairs[value]}
                     txReduction={txReductions[value]}
-                    onDelete$={async () => {
-                      deleted.push(value);
-                      speeds[value] = { dl: 0, ul: 0 };
-                      ulTxSwitchPairs[value] = {
-                        id: count.value - 1,
-                        on: false,
-                        mimo: 1,
-                        airtime: 1,
-                        throughput: 1,
-                      };
-                      txReductions[value] = 0;
-                    }}
+                    onDelete$={() => remove(value)}
                   />
                 </div>
               ),
@@ -133,36 +156,20 @@ export default component$(() => {
           <Button
             type="button"
             label="Add LTE"
-            onClick$={async () => {
-              count.value++;
-              speeds.push({ dl: 0, ul: 0 });
-              ulTxSwitchPairs.push({
-                id: count.value - 1,
-                on: false,
-                mimo: 1,
-                airtime: 1,
-                throughput: 1,
-              });
-              txReductions.push(0);
-              type.push('lte');
-            }}
+            disabled={count.value - deleted.length >= MAX_CARDS}
+            onClick$={() => add('lte')}
           />
           <Button
             type="button"
             label="Add NR"
-            onClick$={async () => {
-              count.value++;
-              speeds.push({ dl: 0, ul: 0 });
-              ulTxSwitchPairs.push({
-                id: count.value - 1,
-                on: false,
-                mimo: 1,
-                airtime: 1,
-                throughput: 1,
-              });
-              txReductions.push(0);
-              type.push('nr');
-            }}
+            disabled={count.value - deleted.length >= MAX_CARDS}
+            onClick$={() => add('nr')}
+          />
+          <ShareButton
+            rats={['lte', 'nr']}
+            values={values}
+            deleted={deleted}
+            types={type}
           />
         </div>
       </div>
