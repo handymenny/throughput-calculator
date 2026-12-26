@@ -1,0 +1,1 @@
+import{_ as o}from"./q-DvLkvGl3.js";import{p as t,F as r}from"./q-B7k-C1N6.js";const a=()=>{throw"Symbol removed by Qwik Optimizer, it can not be called from current platform"},i=t(r(()=>o(()=>import("./q-Cy-6c1O_.js"),[]),"s_VKFlAWJuVm8"));export{i as default,a as onGet};
