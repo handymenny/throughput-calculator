@@ -1,7 +1,8 @@
-import { type Signal, component$, useSignal, useTask$ } from '@builder.io/qwik';
+import { type Signal, component$, useTask$ } from '@builder.io/qwik';
 import SelectInput from '../input/select-input';
 import NumberInput from '../input/number-input';
 import { calculateDmrsREs } from '~/helpers/calculator';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedValue?: Signal<number>;
@@ -11,10 +12,10 @@ interface Props {
 
 export default component$((props: Props) => {
   const { prefix, selectedValue, hidden } = props;
-
-  const selectedDmrsCustom = useSignal<number>(12);
-  const selectedDmrsType = useSignal<string>('1-1');
-  const selectedDmrsAddPos = useSignal<number>(1);
+  const direction = prefix == 'UL' ? 'ul' : 'dl';
+  const selectedDmrsCustom = useShared(`${direction}.dmrsRes`, 12);
+  const selectedDmrsType = useShared<string>(`${direction}.dmrsType`, '1-1');
+  const selectedDmrsAddPos = useShared(`${direction}.dmrsPos`, 1);
 
   const typeOptions = [
     { label: 'Type 1 Single', value: '1-1' },

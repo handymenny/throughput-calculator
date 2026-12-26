@@ -2,7 +2,6 @@ import {
   type Signal,
   component$,
   useComputed$,
-  useSignal,
   useTask$,
   $,
 } from '@builder.io/qwik';
@@ -10,6 +9,7 @@ import SelectInput from '../input/select-input';
 import NumberInput from '../input/number-input';
 import { getBwsSupported, getPrb } from '~/helpers/calculator';
 import type { FreqRangeType } from '~/@types/layer-nr';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedRange: FreqRangeType;
@@ -37,9 +37,9 @@ export default component$((props: Props) => {
     hideDl,
     hideUl,
   } = props;
-  const selectedBw = useSignal<string>('20');
-  const manualRbDl = useSignal<number>(106);
-  const manualRbUl = useSignal<number>(106);
+  const selectedBw = useShared<string>('bw', '20');
+  const manualRbDl = useShared('dl.rb', 106);
+  const manualRbUl = useShared('ul.rb', 106);
 
   const prbLabel = $(
     (

@@ -2,7 +2,6 @@ import {
   type Signal,
   component$,
   useComputed$,
-  useSignal,
   useTask$,
 } from '@builder.io/qwik';
 import SelectInput from '../input/select-input';
@@ -10,6 +9,7 @@ import { getModulation } from '~/helpers/calculator';
 import type { McsTablesNR, Modulation } from '~/@types/layer-nr';
 import { mcstables } from '~/helpers/db/mcstables';
 import NumberInput from '../input/number-input';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedValue?: Signal<Modulation>;
@@ -21,12 +21,18 @@ interface Props {
 
 export default component$((props: Props) => {
   const { prefix, selectedValue, ul, dft, hidden } = props;
-
-  const selectedMod = useSignal<string>('8');
-  const selectedMcsTable = useSignal<McsTablesNR>('qam256');
-  const selectedMcsIndex = useSignal<string>('0');
-  const selectedModulationOrder = useSignal<string>('8');
-  const selectedCodeRate = useSignal<number>(0.92578125);
+  const direction = ul ? 'ul' : 'dl';
+  const selectedMod = useShared<string>(`${direction}.mod`, '8');
+  const selectedMcsTable = useShared<McsTablesNR>(
+    `${direction}.mcsTable`,
+    'qam256',
+  );
+  const selectedMcsIndex = useShared<string>(`${direction}.mcsIndex`, '0');
+  const selectedModulationOrder = useShared<string>(
+    `${direction}.modOrder`,
+    '8',
+  );
+  const selectedCodeRate = useShared(`${direction}.codeRate`, 0.92578125);
 
   const modulationOrderOptions = useComputed$(() => {
     const arr = [

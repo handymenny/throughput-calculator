@@ -3,17 +3,22 @@ import {
   useComputed$,
   useSignal,
   useStore,
+  $,
 } from '@builder.io/qwik';
 import Button from '../input/button';
 import type { Throughput } from '~/@types/layer-lte';
 import Throughtput from '../feature/wifi/throughtput';
 import LayerWifi from '../feature/wifi/layer-wifi';
 import Title from '../header/title';
+import ShareButton from '../feature/share-button';
+import { useShareLoad } from '~/helpers/use-shared';
+import type { SharedValues } from '~/helpers/share-schema';
 
 export default component$(() => {
   const count = useSignal(1);
   const speeds: Throughput[] = useStore([{ dl: 0, ul: 0 }]);
   const deleted = useStore<number[]>([]);
+  const values: SharedValues[] = useStore([{}]);
 
   const totalSpeed = useComputed$(() => {
     console.log('calculate speed');
@@ -24,6 +29,26 @@ export default component$(() => {
       return newTput;
     });
   });
+
+  const add = $((card: SharedValues = {}) => {
+    values.push(card);
+    count.value++;
+    speeds.push({ dl: 0, ul: 0 });
+  });
+
+  const remove = $((index: number) => {
+    deleted.push(index);
+    speeds[index] = { dl: 0, ul: 0 };
+  });
+
+  useShareLoad(
+    ['wifi'],
+    $(async (cards) => {
+      // Replace the default card
+      await remove(0);
+      for (const card of cards) await add(card.values);
+    }),
+  );
 
   return (
     <>
@@ -43,22 +68,14 @@ export default component$(() => {
             <div key={`nr-${value}`}>
               <LayerWifi
                 speed={speeds[value]}
-                onDelete$={async () => {
-                  deleted.push(value);
-                  speeds[value] = { dl: 0, ul: 0 };
-                }}
+                values={values[value]}
+                onDelete$={() => remove(value)}
               />
             </div>
           ))}
         <div class="flex flex-wrap gap-x-4 px-4">
-          <Button
-            type="button"
-            label="Add"
-            onClick$={async () => {
-              count.value++;
-              speeds.push({ dl: 0, ul: 0 });
-            }}
-          />
+          <Button type="button" label="Add" onClick$={() => add()} />
+          <ShareButton rats={['wifi']} values={values} deleted={deleted} />
         </div>
       </div>
     </>

@@ -3,6 +3,7 @@ import {
   useComputed$,
   useSignal,
   useStore,
+  $,
   useTask$,
 } from '@builder.io/qwik';
 import LayerNr from '../feature/layer-nr';
@@ -11,6 +12,9 @@ import type { Throughput, UlTxSwitchPair } from '~/@types/layer-nr';
 import { calculateUlTxSwitchReduction } from '~/helpers/calculator';
 import Throughtput from '../feature/throughtput';
 import Title from '../header/title';
+import ShareButton from '../feature/share-button';
+import { useShareLoad } from '~/helpers/use-shared';
+import type { SharedValues } from '~/helpers/share-schema';
 
 export default component$(() => {
   const count = useSignal(1);
@@ -20,6 +24,7 @@ export default component$(() => {
   ]);
   const txReductions: number[] = useStore([0]);
   const deleted = useStore<number[]>([]);
+  const values: SharedValues[] = useStore([{}]);
 
   const totalSpeed = useComputed$(() => {
     return speeds.reduce((prev, curr) => {
@@ -70,6 +75,42 @@ export default component$(() => {
     }
   });
 
+  const add = $((card: SharedValues = {}) => {
+    values.push(card);
+    count.value++;
+    speeds.push({ dl: 0, ul: 0 });
+    ulTxSwitchPairs.push({
+      id: count.value - 1,
+      on: false,
+      mimo: 1,
+      airtime: 1,
+      throughput: 1,
+    });
+    txReductions.push(0);
+  });
+
+  const remove = $((index: number) => {
+    deleted.push(index);
+    speeds[index] = { dl: 0, ul: 0 };
+    ulTxSwitchPairs[index] = {
+      id: index,
+      on: false,
+      mimo: 1,
+      airtime: 1,
+      throughput: 1,
+    };
+    txReductions[index] = 0;
+  });
+
+  useShareLoad(
+    ['nr'],
+    $(async (cards) => {
+      // Replace the default card
+      await remove(0);
+      for (const card of cards) await add(card.values);
+    }),
+  );
+
   return (
     <>
       <Title text="NR Throughput" addClasses="text-3xl" />
@@ -88,40 +129,16 @@ export default component$(() => {
             <div key={`nr-${value}`}>
               <LayerNr
                 speed={speeds[value]}
+                values={values[value]}
                 ulTxSwitchPair={ulTxSwitchPairs[value]}
                 txReduction={txReductions[value]}
-                onDelete$={async () => {
-                  deleted.push(value);
-                  speeds[value] = { dl: 0, ul: 0 };
-                  ulTxSwitchPairs[value] = {
-                    id: count.value - 1,
-                    on: false,
-                    mimo: 1,
-                    airtime: 1,
-                    throughput: 1,
-                  };
-                  txReductions[value] = 0;
-                }}
+                onDelete$={() => remove(value)}
               />
             </div>
           ))}
         <div class="flex flex-wrap gap-x-4 px-4">
-          <Button
-            type="button"
-            label="Add"
-            onClick$={async () => {
-              count.value++;
-              speeds.push({ dl: 0, ul: 0 });
-              ulTxSwitchPairs.push({
-                id: count.value - 1,
-                on: false,
-                mimo: 1,
-                airtime: 1,
-                throughput: 1,
-              });
-              txReductions.push(0);
-            }}
-          />
+          <Button type="button" label="Add" onClick$={() => add()} />
+          <ShareButton rats={['nr']} values={values} deleted={deleted} />
         </div>
       </div>
     </>

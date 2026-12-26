@@ -2,13 +2,13 @@ import {
   type Signal,
   component$,
   useComputed$,
-  useSignal,
   useTask$,
 } from '@builder.io/qwik';
 import SelectInput from '../../input/select-input';
 import type { Modulation, WiFiStandard } from '~/@types/layer-wifi';
 import { mcstables } from '~/helpers/db/wifi-mcs-tables';
 import { baseMcsToHtMcs } from '~/helpers/calculator-wifi';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   selectedValue: Signal<Modulation>;
@@ -21,9 +21,9 @@ interface Props {
 export default component$((props: Props) => {
   const { selectedValue, standard, hidden, mimo, bw } = props;
 
-  const selectedCodeRate = useSignal<string>((5 / 6).toString());
-  const selectedMod = useSignal<string>('6');
-  const selectedMcsIndex = useSignal<string>('7');
+  const selectedCodeRate = useShared<string>('codeRate', (5 / 6).toString());
+  const selectedMod = useShared<string>('mod', '6');
+  const selectedMcsIndex = useShared<string>('mcs', '7');
 
   const codeRateOptions = [
     { label: '1/2', value: (1 / 2).toString() },
@@ -110,7 +110,8 @@ export default component$((props: Props) => {
         mod = standardMcs[mcsIndex];
       } else {
         const outOfSpecMcs = mcstables[standard].outOfSpec || [];
-        mod = outOfSpecMcs[mcsIndex - standardMcs.length];
+        // An opened link can have an index that the standard doesn't have
+        mod = outOfSpecMcs[mcsIndex - standardMcs.length] ?? standardMcs[0];
       }
       selectedMod.value = mod.modOrder.toString();
       selectedCodeRate.value = mod.codeRate.toString();

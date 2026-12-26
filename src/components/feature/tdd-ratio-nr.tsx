@@ -9,6 +9,7 @@ import type {
   TDDRatioMode,
   TDDRatioPercent,
 } from '~/@types/layer-nr';
+import { useShared } from '~/helpers/use-shared';
 
 interface Props {
   numerology: number;
@@ -18,7 +19,7 @@ interface Props {
 
 export default component$((props: Props) => {
   const { selectedValue, numerology, hidden } = props;
-  const selectedTDDRatioMode = useSignal<TDDRatioMode>('percent');
+  const selectedTDDRatioMode = useShared<TDDRatioMode>('tdd.mode', 'percent');
   const selectedPattern = useSignal<TDDCommonPattern>({
     periodicity: 0,
     dlSlots: 0,
@@ -33,9 +34,9 @@ export default component$((props: Props) => {
     ulSlots: 0,
     ulSymbols: 0,
   });
-  const selectedFlexSymbols = useSignal<FlexSymbolsType>('guard');
-  const dlPercentage = useSignal<number>(74);
-  const ulPercentage = useSignal<number>(23);
+  const selectedFlexSymbols = useShared<FlexSymbolsType>('tdd.flex', 'guard');
+  const dlPercentage = useShared('tdd.dlPct', 74);
+  const ulPercentage = useShared('tdd.ulPct', 23);
 
   const tddRatioModes = [
     { label: 'DL/UL %', value: 'percent' },

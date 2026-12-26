@@ -1,6 +1,7 @@
 import {
   type PropFunction,
   component$,
+  useContextProvider,
   useComputed$,
   useSignal,
   useVisibleTask$,
@@ -32,25 +33,30 @@ import {
   ChevronRightIcon,
   TrashIcon,
 } from 'qwik-feather-icons';
+import { SharedContext, useShared } from '~/helpers/use-shared';
+import type { SharedValues } from '~/helpers/share-schema';
 
 interface Props {
   speed: Throughput;
+  /** Inputs that differ from the default */
+  values: SharedValues;
   ulTxSwitchPair: UlTxSwitchPair;
   txReduction: number;
   onDelete$: PropFunction<() => void>;
 }
 
 export default component$(
-  ({ speed, ulTxSwitchPair, txReduction, onDelete$ }: Props) => {
-    const selectedRange = useSignal<FreqRangeType>('fr1');
-    const selectedDuplex = useSignal<DuplexType>('FDD');
+  ({ speed, values, ulTxSwitchPair, txReduction, onDelete$ }: Props) => {
+    useContextProvider(SharedContext, values);
+    const selectedRange = useShared<FreqRangeType>('range', 'fr1');
+    const selectedDuplex = useShared<DuplexType>('duplex', 'FDD');
     // 0 = 15, 1 = 30 etc...
-    const selectedNumerology = useSignal<string>('0');
+    const selectedNumerology = useShared<string>('scs', '0');
     const selectedModDl = useSignal<Modulation>({ modOrder: 0, codeRate: 0 });
     const selectedModUl = useSignal<Modulation>({ modOrder: 0, codeRate: 0 });
-    const selectedMimoDl = useSignal<string>('2');
-    const selectedMimoUl = useSignal<string>('1');
-    const selectedWaveform = useSignal<string>('false');
+    const selectedMimoDl = useShared<string>('dl.mimo', '2');
+    const selectedMimoUl = useShared<string>('ul.mimo', '1');
+    const selectedWaveform = useShared<string>('ul.waveform', 'false');
     const selectedRbDl = useSignal<number>(106);
     const selectedRbUl = useSignal<number>(106);
     const tddRatio = useSignal<TDDRatioPercent>({
@@ -59,7 +65,7 @@ export default component$(
       periodicity: 1,
     });
     const selectedOverhead = useSignal<Overhead>({ dl: 0, ul: 0 });
-    const selectedAggregate = useSignal<string>('dl-ul');
+    const selectedAggregate = useShared<string>('aggregate', 'dl-ul');
     const collapsed = useSignal<boolean>(false);
 
     const mimoDlOptions = [
