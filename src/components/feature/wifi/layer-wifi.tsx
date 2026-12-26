@@ -78,7 +78,7 @@ export default component$(({ speed, onDelete$ }: Props) => {
           />
         </div>
         <Throughtput
-          class="hidden flex-1 text-center text-xl font-semibold leading-8 sm:block"
+          class="hidden flex-1 text-center text-xl leading-8 font-semibold sm:block"
           dl={speed.dl}
           ul={speed.ul}
           dlUlSeparator="/"
@@ -97,7 +97,7 @@ export default component$(({ speed, onDelete$ }: Props) => {
         </div>
       </div>
       <Throughtput
-        class="text-center text-xl font-semibold leading-8 sm:hidden"
+        class="text-center text-xl leading-8 font-semibold sm:hidden"
         dl={speed.dl}
         ul={speed.ul}
         dlUlSeparator="/"

@@ -100,7 +100,7 @@ function getScsOrNull(range: FreqRangeType, numerology: number): number | null {
 function getScsBwMapping(range: FreqRangeType, numerology: number) {
   const scs = getScsOrNull(range, numerology);
   if (scs == null) return null;
-  let scsMapping = undefined;
+  let scsMapping;
   if (range == 'fr1') {
     const normalized = scs as 15 | 30 | 60;
     scsMapping = rb_bw_map[range][normalized];

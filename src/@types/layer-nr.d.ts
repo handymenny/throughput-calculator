@@ -4,11 +4,7 @@ export type FlexSymbolsType = 'guard' | 'dl' | 'ul';
 export type TDDRatioMode = 'percent' | 'pattern' | 'pattern12';
 export type ThroughputUnit = 'kbps' | 'Mbps' | 'Gbps';
 export type McsTablesNR =
-  | 'qam64'
-  | 'qam256'
-  | 'qam64LowSE'
-  | 'dftQam64'
-  | 'dftQam64LowSE';
+  'qam64' | 'qam256' | 'qam64LowSE' | 'dftQam64' | 'dftQam64LowSE';
 
 export interface Modulation {
   modOrder: number;
