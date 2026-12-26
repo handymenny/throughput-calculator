@@ -31,7 +31,7 @@
     "@builder.io/qwik-city": "^1.20.5",
     "@eslint/js": "^10.0.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "eslint-plugin-qwik": "^1.20.5",
     "globals": "^17.15.1",
