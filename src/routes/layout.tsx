@@ -15,7 +15,7 @@ export const onGet: RequestHandler = async ({ cacheControl }) => {
 
 export default component$(() => {
   return (
-    <div class="flex min-h-screen flex-col bg-gray-100">
+    <div class="flex min-h-screen flex-col bg-gray-100 dark:bg-zinc-900 dark:text-zinc-50">
       <Header />
       <main class="flex flex-col justify-center px-2 py-4 sm:px-6 md:px-10">
         <Slot />

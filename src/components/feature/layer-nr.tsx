@@ -170,7 +170,7 @@ export default component$(
     const showUl = useComputed$(() => selectedDuplex.value !== 'SDL');
     const showTDD = useComputed$(() => selectedDuplex.value === 'TDD');
     return (
-      <div class="m-4 border-2 border-solid border-gray-500 p-4">
+      <div class="m-4 border-2 border-solid border-gray-500 p-4 dark:border-zinc-700">
         <div class="flex flex-wrap items-center justify-between">
           <div class="flex">
             <ButtonIcon
