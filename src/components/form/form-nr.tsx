@@ -66,6 +66,11 @@ export default component$(() => {
     }
 
     if (ulTxSwitchPairsOn.length == 2) {
+      if (ulTxSwitchPairsOn.every((x) => x.mimo == 1)) {
+        alert('1T + 1T Ul Tx Switch not supported');
+        return txReduction;
+      }
+
       txReduction = calculateUlTxSwitchReduction(
         ulTxSwitchPairsOn[0],
         ulTxSwitchPairsOn[1],
