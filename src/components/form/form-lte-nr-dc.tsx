@@ -51,7 +51,7 @@ export default component$(() => {
       return txReduction;
     }
 
-    const twoTdd = ulTxSwitchPairsOn.filter((x) => x.airtime < 1);
+    const twoTdd = ulTxSwitchPairsOn.filter((x) => x.tddPeriodicity != null);
 
     if (twoTdd.length > 1) {
       alert('TDD + TDD Ul Tx Switch not supported');
@@ -89,6 +89,7 @@ export default component$(() => {
       on: false,
       mimo: 1,
       airtime: 1,
+      tddPeriodicity: null,
       throughput: 1,
     });
     txReductions.push(0);
@@ -102,6 +103,7 @@ export default component$(() => {
       on: false,
       mimo: 1,
       airtime: 1,
+      tddPeriodicity: null,
       throughput: 1,
     };
     txReductions[index] = 0;

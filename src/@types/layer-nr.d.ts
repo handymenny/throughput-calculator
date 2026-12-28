@@ -60,6 +60,8 @@ export interface UlTxSwitchPair {
   mimo: number;
   // %
   airtime: number;
+  // TDD pattern period in ms; null for non-TDD
+  tddPeriodicity: number | null;
   // bps
   throughput: number;
 }

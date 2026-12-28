@@ -84,6 +84,8 @@ export default component$((props: Props) => {
     } else {
       tddRatio.dl = dlPercentage.value / 100;
       tddRatio.ul = ulPercentage.value / 100;
+      // Percentage mode has no pattern, so estimate a 10-slot period.
+      tddRatio.periodicity = 10 / 2 ** numerology;
     }
 
     tddRatio.dl = Math.max(0, Math.min(tddRatio.dl, 1));

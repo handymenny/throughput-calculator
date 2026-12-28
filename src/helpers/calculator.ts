@@ -276,6 +276,8 @@ export function calculateOne(layer: LayerNr, direction: 'dl' | 'ul'): number {
 }
 
 // This only supports FDD + TDD ul tx switch
+const UL_TX_SWITCH_DELAY_MS = 0.14;
+
 export function calculateUlTxSwitchReduction(
   a: UlTxSwitchPair,
   b: UlTxSwitchPair,
@@ -299,7 +301,12 @@ export function calculateUlTxSwitchReduction(
     // Downgrade min from 2tx -> 1tx
     txReduction = (min.throughput * max.airtime) / 2;
   }
-  // if min.mimo = 1tx and max.mimo = 1tx don't do anything
+  const tddPeriodicity = a.tddPeriodicity ?? b.tddPeriodicity;
+  if (tddPeriodicity != null && tddPeriodicity > 0 && min.airtime > 0) {
+    txReduction +=
+      (min.throughput * UL_TX_SWITCH_DELAY_MS) /
+      (tddPeriodicity * min.airtime);
+  }
 
   // txReduction shall be <= min.throughput
   txReduction = Math.min(txReduction, min.throughput);
