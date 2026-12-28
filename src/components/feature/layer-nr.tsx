@@ -163,6 +163,10 @@ export default component$(
         speed.ul = calculateOne(layer, 'ul');
 
         ulTxSwitchPair.on = selectedAggregate.value.includes('ul-tx-switch');
+        ulTxSwitchPair.tddPeriodicity =
+          ulTxSwitchPair.on && selectedDuplex.value == 'TDD'
+            ? tddRatio.value.periodicity
+            : null;
         if (ulTxSwitchPair.on) {
           ulTxSwitchPair.airtime = layer.ulPercentage;
           ulTxSwitchPair.throughput = speed.ul;

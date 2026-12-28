@@ -38,6 +38,9 @@ export default component$(() => {
       { dl: 0, ul: 0 },
     );
   });
+  const totalTxReduction = useComputed$(() =>
+    txReductions.reduce((total, reduction) => total + reduction, 0),
+  );
 
   const txReduction = useComputed$(() => {
     let txReduction = { id: -1, txReduction: 0 };
@@ -51,7 +54,7 @@ export default component$(() => {
       return txReduction;
     }
 
-    const twoTdd = ulTxSwitchPairsOn.filter((x) => x.airtime < 1);
+    const twoTdd = ulTxSwitchPairsOn.filter((x) => x.tddPeriodicity != null);
 
     if (twoTdd.length > 1) {
       alert('TDD + TDD Ul Tx Switch not supported');
@@ -59,6 +62,11 @@ export default component$(() => {
     }
 
     if (ulTxSwitchPairsOn.length == 2) {
+      if (ulTxSwitchPairsOn.every((x) => x.mimo == 1)) {
+        alert('1T + 1T Ul Tx Switch not supported');
+        return txReduction;
+      }
+
       txReduction = calculateUlTxSwitchReduction(
         ulTxSwitchPairsOn[0],
         ulTxSwitchPairsOn[1],
@@ -89,6 +97,7 @@ export default component$(() => {
       on: false,
       mimo: 1,
       airtime: 1,
+      tddPeriodicity: null,
       throughput: 1,
     });
     txReductions.push(0);
@@ -102,6 +111,7 @@ export default component$(() => {
       on: false,
       mimo: 1,
       airtime: 1,
+      tddPeriodicity: null,
       throughput: 1,
     };
     txReductions[index] = 0;
@@ -123,7 +133,7 @@ export default component$(() => {
         <Throughtput
           class="text-center text-2xl leading-9 font-bold"
           dl={totalSpeed.value.dl}
-          ul={totalSpeed.value.ul}
+          ul={totalSpeed.value.ul - totalTxReduction.value}
           dlUlSeparator="/"
           iconSize={22}
           iconStroke={2.4}
