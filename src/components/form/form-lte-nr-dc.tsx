@@ -38,6 +38,9 @@ export default component$(() => {
       { dl: 0, ul: 0 },
     );
   });
+  const totalTxReduction = useComputed$(() =>
+    txReductions.reduce((total, reduction) => total + reduction, 0),
+  );
 
   const txReduction = useComputed$(() => {
     let txReduction = { id: -1, txReduction: 0 };
@@ -125,7 +128,7 @@ export default component$(() => {
         <Throughtput
           class="text-center text-2xl leading-9 font-bold"
           dl={totalSpeed.value.dl}
-          ul={totalSpeed.value.ul}
+          ul={totalSpeed.value.ul - totalTxReduction.value}
           dlUlSeparator="/"
           iconSize={22}
           iconStroke={2.4}
