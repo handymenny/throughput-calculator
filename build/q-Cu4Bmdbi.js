@@ -1,0 +1,1 @@
+import{m as i}from"./q-B7k-C1N6.js";import{S as m}from"./q-B7k-C1N6.js";import{S as o,d as n}from"./q-BU_qF-TE.js";const c=async()=>{const[s,r]=i(),{hash:t}=window.location;if(!t.startsWith(o))return;const a=await n(t.slice(o.length),r);if(a===null){alert("This link is not valid, the calculation wasn't loaded");return}await s(a)};export{m as _hW,c as s_zJ70OP54MoY};

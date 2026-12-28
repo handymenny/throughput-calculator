@@ -1,6 +1,6 @@
 {
 	"version": "1",
-	"manifestHash": "2gkiqr",
+	"manifestHash": "kvurr0",
 	"options": {
 		"target": "client",
 		"buildMode": "production",
@@ -10,7 +10,7 @@
 	},
 	"core": "q-B7k-C1N6.js",
 	"preloader": "q-DvLkvGl3.js",
-	"bundleGraphAsset": "assets/BUymVDEP-bundle-graph.json",
+	"bundleGraphAsset": "assets/CmwQb_3d-bundle-graph.json",
 	"injections": [
 		{
 			"tag": "style",
@@ -25,30 +25,35 @@
 		"s_BChwRL0NhLE": "q-D7woarmV.js",
 		"s_NsEzKieG72k": "q-BIiYHBY6.js",
 		"s_o86cYqOcHiA": "q-CM1VqzKo.js",
-		"s_32KLFlOO5uE": "q-yZaLWv12.js",
-		"s_9rPo3VJslcw": "q-DxE3owuB.js",
-		"s_Ysfvd0zsHZc": "q-fBZITuFq.js",
+		"s_32KLFlOO5uE": "q-BXS9vxim.js",
+		"s_9rPo3VJslcw": "q-BZm7Drt2.js",
+		"s_Ysfvd0zsHZc": "q-TX04ag5r.js",
+		"s_nrm0vjMV2Kk": "q-SKLxRx65.js",
 		"s_26Zk9LevwR4": "q-M5dnEK3e.js",
 		"s_35YlVmV10xA": "q-5QjymYg9.js",
+		"s_DOms0wi9oOM": "q-BJPMIqkr.js",
+		"s_Fs0d0JATyB8": "q-DE0nDvas.js",
+		"s_KWGo0QauVnE": "q-D8JycQ9x.js",
 		"s_03YMZ5MVU5g": "q-Dktmajvo.js",
 		"s_07djn0l8wKA": "q-Bs7HWsib.js",
 		"s_0iZXsZsHEYQ": "q-BvklCct0.js",
 		"s_0ighUbAh4Kg": "q-CVGJ7WH9.js",
 		"s_0lHdgHfxWlU": "q-gr-qaSNv.js",
 		"s_0nnR5O4nkJM": "q-Bs6JPAIL.js",
-		"s_0vphQYqOdZI": "q-BBInxoqi.js",
-		"s_1raneLGffO8": "q-BE7HiEuJ.js",
+		"s_0vphQYqOdZI": "q-LdeGQNQc.js",
+		"s_1T98Vxf0ZbQ": "q-nfppmhZE.js",
+		"s_1raneLGffO8": "q-BiQrbUQi.js",
 		"s_28B2O2bGNcM": "q-D5T4kOv4.js",
 		"s_2esBbydw7Pc": "q-DxtIpzEV.js",
+		"s_2pJdDKYviFI": "q-C5VGQJcu.js",
 		"s_3JBnlul1nVg": "q-BTNl4WGy.js",
 		"s_3wBDKPa4RWE": "q-Bfq6ktdr.js",
 		"s_4380symXlJc": "q-CAP81KQb.js",
 		"s_4Ia8RGOh0J0": "q-C5zRdHZw.js",
 		"s_4StVXeHf6EI": "q-D9eC-Scv.js",
-		"s_5500eXE9X70": "q-GHkwAMjx.js",
-		"s_5am0JvvcBBg": "q-DxE3owuB.js",
+		"s_5500eXE9X70": "q-DN9va7b_.js",
+		"s_5am0JvvcBBg": "q-BZm7Drt2.js",
 		"s_5ddxJXQK1hs": "q-oCKwhVNE.js",
-		"s_6GdpzVxgyj0": "q-CH7Fhlib.js",
 		"s_6H90wMSzUu8": "q-DbPBMe9w.js",
 		"s_6MbWfe2LquQ": "q-C0rlHaxi.js",
 		"s_6Zg0HkwvNV4": "q-XdVMoVLN.js",
@@ -60,58 +65,65 @@
 		"s_7v29oVvlTw8": "q-BBQomw_k.js",
 		"s_8jStdhhbffA": "q-BM2ZGtSB.js",
 		"s_97QLm1cXb2k": "q-ChGd-r36.js",
-		"s_B0lqk5IDDy4": "q-UlpLFhE9.js",
+		"s_9mLv3ZTnxuc": "q-JB9GQE0x.js",
+		"s_B0lqk5IDDy4": "q-D8qEcDDF.js",
 		"s_BmGgVoj4wb8": "q-BipF-pOy.js",
 		"s_C6rx3ABjQUA": "q-BaBqe3eP.js",
 		"s_CBfxWowB1o0": "q-BaUDqoU5.js",
 		"s_CbSvaG7Y70M": "q-B2COPh-_.js",
 		"s_Cwy6e6955T4": "q-Cpfinlb4.js",
-		"s_DehrPH5f3rU": "q-C3VFs4Qf.js",
 		"s_Dym04cAnPGk": "q-cyi0fP6j.js",
 		"s_Ecmxn7J5lbU": "q-CWa6NNWs.js",
 		"s_EeviE7a2yio": "q-DMQWDEGA.js",
 		"s_FXhC0PplqVY": "q-BMa-wWio.js",
 		"s_Ffw0Eavhbrc": "q-dCsvOt1T.js",
 		"s_FxHyFgNo0FU": "q-BLV0mURw.js",
+		"s_GJ4D2PiAuVA": "q-BXEC5WCu.js",
 		"s_GLucuH9BUcU": "q-Cqp2SIkm.js",
 		"s_HbL6ci40TeE": "q-BTbTfk9U.js",
 		"s_HtoOFgJsJO0": "q-BoM-cnfA.js",
 		"s_HvwnCdgzHXU": "q-CF5g8kJs.js",
 		"s_ItIGMBCFMAg": "q-B9Y_otMX.js",
-		"s_J8JfRPHsz5c": "q-DkMh0MYB.js",
+		"s_J8JfRPHsz5c": "q-SKLxRx65.js",
+		"s_JHK2ZN10hcE": "q-CPIJhvSn.js",
 		"s_Jr0TIcPwXyo": "q-DYPzaXV6.js",
 		"s_KN0gEq4ovIo": "q-DVsMKb5e.js",
 		"s_KmrcZwxEyg4": "q-DKDrFzbn.js",
 		"s_KrsiymUZock": "q-DTDZ8GyF.js",
 		"s_Lu0zP8LtBtU": "q-CGmeB36H.js",
 		"s_LwZiyCHWeME": "q-BzmgYQmM.js",
+		"s_LxXtP4RhhPg": "q-BHAe5aMb.js",
 		"s_MGfJKG973y4": "q-CWUxaVGB.js",
-		"s_MMTj0J2JmqU": "q-CgtklRny.js",
+		"s_MMTj0J2JmqU": "q-Dre-ZJtB.js",
 		"s_MQsIho6uyvc": "q-B6f-Imqe.js",
-		"s_MiPVFWJLcMo": "q-yZaLWv12.js",
+		"s_MiPVFWJLcMo": "q-BXS9vxim.js",
+		"s_N7GgnYKEqrc": "q-i70AmHaX.js",
 		"s_NJxSUciKTlE": "q-CMfOzd0i.js",
 		"s_OBmE5CkmueQ": "q-D9nikYgm.js",
-		"s_OGFqwBSaYNk": "q-j_3oAfdF.js",
+		"s_OGFqwBSaYNk": "q-xhw2wSpR.js",
 		"s_OkeriR0dtFc": "q-CKcE3O2u.js",
 		"s_R0ohSa0ViM8": "q-DlSBgYmE.js",
+		"s_R3RKn2GS0x4": "q-CN6pWNyh.js",
+		"s_Rl7rQd4ViF0": "q-BOLNk-pa.js",
 		"s_SA7OQsmnRuk": "q-Cc3KWBdQ.js",
 		"s_SLi0sNYDDLg": "q-CVfSyTO1.js",
-		"s_ScE8eseirUA": "q-DKnmp757.js",
+		"s_SbDdFO7lvls": "q-QOVbYA2E.js",
+		"s_ScE8eseirUA": "q-DY5_hbPp.js",
 		"s_SyiJSesqRGM": "q-CRovUy1K.js",
-		"s_VKFlAWJuVm8": "q-Cy-6c1O_.js",
+		"s_TjH4G3JsLus": "q-BkddeY2E.js",
+		"s_VKFlAWJuVm8": "q-Cyn8lRlX.js",
 		"s_W7auvFXw4bg": "q-FVGdFq_f.js",
-		"s_WRthxGePn0Q": "q-rpbgsLLi.js",
 		"s_WSvl0Qb1XOY": "q-CsvlYdAd.js",
-		"s_XPw6bitpRKA": "q-sztiQgxG.js",
+		"s_XPw6bitpRKA": "q-DvLGnQdU.js",
+		"s_XhX9JZHxgis": "q-Dth_ysv7.js",
 		"s_Xs0z5Dj1eds": "q-BV2Te0zx.js",
 		"s_YNoCIb1oJRs": "q-CQ011Sc2.js",
 		"s_YtY3U3EivSw": "q-BcbTtVmu.js",
-		"s_ZNfnvmeLfmY": "q-UNRb6myT.js",
 		"s_ZT5DC2FDOOA": "q-CpboacOD.js",
 		"s_ZUURKgW9zcg": "q-k_rdwpLO.js",
 		"s_ZUiBvEjXzbg": "q-t5s9hMmm.js",
+		"s_Za6mKv5x8hA": "q-Ciwj-gQZ.js",
 		"s_ZvCgN5VjcHE": "q-BT6tdj-1.js",
-		"s_bj0xwjk0j0c": "q-BlHu-40j.js",
 		"s_bkmueLlRcI0": "q-DDeOitF9.js",
 		"s_bmV0oH7tsks": "q-DzBEoiIn.js",
 		"s_c09ikIuP8FA": "q-BtmQMl_0.js",
@@ -120,13 +132,11 @@
 		"s_cmEUW0y4U5E": "q-CJtdWzoI.js",
 		"s_dE0OC5vCtVY": "q-nkkDHHhG.js",
 		"s_dWnF5r5iw3c": "q-Dbfj-iwH.js",
-		"s_ds5yjViWowo": "q-B9csPZed.js",
 		"s_dvSrDvZoe64": "q-fUl5ukAT.js",
 		"s_eJRbBqVd38E": "q-CU3CrgqP.js",
 		"s_eLizJHLREVw": "q-7g8AOgrM.js",
 		"s_fHZX3o7ZSOM": "q-BdJ5t9Pn.js",
 		"s_h0gUXpsgIiU": "q-1oiIRtNL.js",
-		"s_hBUQge2q0VY": "q-iwdWLC6P.js",
 		"s_hBoW8EpUmGU": "q-DVGQLnMu.js",
 		"s_iB7h4Sr2CyI": "q-DypQYe4-.js",
 		"s_jGNJL6ukpsg": "q-Cj3CJ4EO.js",
@@ -135,23 +145,23 @@
 		"s_lg2kgNowCDI": "q-BPH5kvK7.js",
 		"s_lxHGCAF2QCM": "q-DQVpqnOM.js",
 		"s_mv9VgIUkJR4": "q-0dRx5bkc.js",
-		"s_n2w4cj2dM6E": "q-CX792PWG.js",
+		"s_n2w4cj2dM6E": "q-xGhTHxLB.js",
 		"s_nUZKrrEBkDo": "q-B-jGFBwh.js",
-		"s_ntJb0jBRnUc": "q-Bza5RN9S.js",
-		"s_nwI0xnVijt0": "q-DE84HCNy.js",
-		"s_nxDlKGExwqs": "q-BOlmm8iF.js",
+		"s_ntJb0jBRnUc": "q-CnwQzZkJ.js",
+		"s_nxDlKGExwqs": "q-CUwywKKs.js",
 		"s_oO91dE00nfc": "q-_7NEp4pr.js",
-		"s_p1yCGpFL1xE": "q-fBZITuFq.js",
-		"s_pWsmcogutG8": "q--waxxCfM.js",
+		"s_p1yCGpFL1xE": "q-TX04ag5r.js",
+		"s_pWsmcogutG8": "q-BZr5ekR2.js",
 		"s_pg0c9nQ59TQ": "q-BdFO_aXe.js",
 		"s_q8bxTrSKE50": "q-CLyzO4LT.js",
 		"s_qJNP0yO8UbY": "q-DrMlLP-J.js",
+		"s_qh8WFsQWJk8": "q-DphKxo_a.js",
 		"s_rbCuvxvptak": "q-Dhpvvq4c.js",
 		"s_rj2Qx06UtnM": "q-DMc3to5n.js",
-		"s_sK8cPdBocI0": "q-D34HGNqW.js",
+		"s_sK8cPdBocI0": "q-CClxk69W.js",
 		"s_sYrTtBbZosM": "q-D_X3cCXW.js",
 		"s_t6dPZiPa6gc": "q-VyGwI2lh.js",
-		"s_tntnak2DhJ8": "q-BX5ChZP8.js",
+		"s_tntnak2DhJ8": "q-7bvHprmR.js",
 		"s_us0bWObFzlo": "q-CHbLEVIT.js",
 		"s_v1UsOk2t8ZE": "q-Bapir6ia.js",
 		"s_wFt9KQTkon0": "q-DxuWdCoM.js",
@@ -167,59 +177,41 @@
 		"s_zd14v9oGVIE": "q-arAI63mJ.js",
 		"s_ztEOz2KjTj8": "q-CkicOR8Q.js",
 		"s_zuqQU2JIluY": "q-CsPlYsod.js",
-		"s_7CqhMfmbEYI": "q-ChqpWPAq.js",
-		"s_BgLNDx9HQao": "q-BOlmm8iF.js",
-		"s_C4tqCreulgA": "q-DkMh0MYB.js",
-		"s_DOms0wi9oOM": "q-CsnrCkM1.js",
-		"s_Fs0d0JATyB8": "q-DE0nDvas.js",
-		"s_9mLv3ZTnxuc": "q-RsN7pW8m.js",
-		"s_K4gvalEGCME": "q-fBZITuFq.js",
+		"s_K4gvalEGCME": "q-TX04ag5r.js",
 		"s_9KRx0IOCHt8": "q-BihhsMc7.js",
 		"s_A5SCimyrjAE": "q-VJGyuCyt.js",
 		"s_N26RLdG0oBg": "q-CAIT0Ji6.js",
-		"s_WfTOxT4IrdA": "q-53Zz8mHs.js",
-		"s_0FwqaXYTokM": "q-DxE3owuB.js",
-		"s_0HB1p804N00": "q-BE7HiEuJ.js",
-		"s_0Pmi8ElZ0mo": "q-BOlmm8iF.js",
-		"s_3BmKLAYT0RE": "q-BOlmm8iF.js",
-		"s_5QycZ7G03g4": "q-DxE3owuB.js",
-		"s_5Us9txrcsaA": "q-sztiQgxG.js",
-		"s_6kFX5rXyKE4": "q-sztiQgxG.js",
-		"s_705U5lcWkZY": "q-DxE3owuB.js",
-		"s_74kvkuGdvug": "q-BE7HiEuJ.js",
-		"s_JDbcXe0cqw0": "q-DxE3owuB.js",
-		"s_LjVMcIrKeHw": "q-DxE3owuB.js",
-		"s_PmWjL2RrvZM": "q-yZaLWv12.js",
-		"s_Ta6VG6Fd53s": "q-sztiQgxG.js",
-		"s_US0pTyQnOdc": "q-DzBEoiIn.js",
-		"s_ZiQqx7IE5q8": "q-sztiQgxG.js",
-		"s_aww2BzpANGM": "q-fBZITuFq.js",
-		"s_fjDq40txrE0": "q-BOlmm8iF.js",
-		"s_gREYbe36g2U": "q-sztiQgxG.js",
-		"s_l8VDk5XFkic": "q-DxE3owuB.js",
-		"s_m0Q46r6O0ao": "q-DkMh0MYB.js",
-		"s_nh0qlBNvgww": "q-DxE3owuB.js",
-		"s_nrm0vjMV2Kk": "q-DkMh0MYB.js",
-		"s_N7GgnYKEqrc": "q-ChqpWPAq.js",
-		"s_Za6mKv5x8hA": "q-LIT-6h6N.js",
-		"s_0U0s58N0zQU": "q-RsN7pW8m.js",
-		"s_0qC8ouqtvRM": "q-EG24tPyb.js",
-		"s_7KVgs37i06E": "q-BwbACfJE.js",
-		"s_8kJDd9UcCmA": "q-DIPA0XMi.js",
-		"s_AQMmaDmZOSM": "q-RsN7pW8m.js",
-		"s_E09bNMLPLtM": "q-BwfsgMQf.js",
-		"s_MCO1NIJLTPU": "q-D91UGfPG.js",
-		"s_N0SLv5uHmPE": "q-B02_6YaD.js",
-		"s_ZSCqUcGMQyU": "q-Deq2cQTe.js",
-		"s_dPiencF2kJQ": "q-BDvk7DZP.js",
-		"s_ickQXG7XtZA": "q-CtngZrci.js",
-		"s_jKQvzWNRUpk": "q-LIT-6h6N.js",
-		"s_rmBgWAUodJw": "q-CFDoIrDx.js",
-		"s_sVNTDHY0q2g": "q-ttWEVfvJ.js",
-		"s_sdAUSnIP67Q": "q-Dxc8dokr.js",
-		"s_zfiApzwN7f4": "q-DIlbxHpY.js",
-		"s_zJ70OP54MoY": "q-h3tatXE8.js",
-		"s_KWGo0QauVnE": "q-D8JycQ9x.js",
+		"s_WfTOxT4IrdA": "q-nu5h7nqa.js",
+		"s_0FwqaXYTokM": "q-BZm7Drt2.js",
+		"s_0HB1p804N00": "q-BiQrbUQi.js",
+		"s_0Pmi8ElZ0mo": "q-CUwywKKs.js",
+		"s_0RRnUiRsgc4": "q-BZm7Drt2.js",
+		"s_0U0s58N0zQU": "q-JB9GQE0x.js",
+		"s_0qC8ouqtvRM": "q-Dow5N0CR.js",
+		"s_3BmKLAYT0RE": "q-CUwywKKs.js",
+		"s_5QycZ7G03g4": "q-BZm7Drt2.js",
+		"s_5Us9txrcsaA": "q-DvLGnQdU.js",
+		"s_6kFX5rXyKE4": "q-DvLGnQdU.js",
+		"s_705U5lcWkZY": "q-BZm7Drt2.js",
+		"s_74kvkuGdvug": "q-BiQrbUQi.js",
+		"s_7CqhMfmbEYI": "q-i70AmHaX.js",
+		"s_7KVgs37i06E": "q-Bf2eR6Jf.js",
+		"s_8kJDd9UcCmA": "q-B_93XqYL.js",
+		"s_AQMmaDmZOSM": "q-JB9GQE0x.js",
+		"s_BgLNDx9HQao": "q-CUwywKKs.js",
+		"s_C4tqCreulgA": "q-SKLxRx65.js",
+		"s_E09bNMLPLtM": "q-Dv6YRXna.js",
+		"s_MCO1NIJLTPU": "q-u2jm_aKP.js",
+		"s_N0SLv5uHmPE": "q-Cxr8Hz4K.js",
+		"s_ZSCqUcGMQyU": "q-Dh842LbB.js",
+		"s_dPiencF2kJQ": "q-DAoMX9WW.js",
+		"s_ickQXG7XtZA": "q-RzsQ68n5.js",
+		"s_jKQvzWNRUpk": "q-Ciwj-gQZ.js",
+		"s_rmBgWAUodJw": "q-BSPyYryT.js",
+		"s_sVNTDHY0q2g": "q-B_CQJfsQ.js",
+		"s_sdAUSnIP67Q": "q-BbFQZOCK.js",
+		"s_zfiApzwN7f4": "q-B3G6DJKR.js",
+		"s_zJ70OP54MoY": "q-Cu4Bmdbi.js",
 		"s_QPDKQrwIR40": "q-DHrTu5pL.js",
 		"s_W10TzCTp6Rk": "q-kXEnhHeM.js",
 		"s_01mtSwNZ900": "q-E0dxCCw7.js",
@@ -228,21 +220,20 @@
 		"s_0bNCrCt9igs": "q-6zsRnJ-u.js",
 		"s_0snBHoYdcU8": "q-Bh7MfhPg.js",
 		"s_0yTWfKAmb0c": "q-DtUnzRV1.js",
-		"s_1T98Vxf0ZbQ": "q-nfppmhZE.js",
 		"s_1XvEhyvf00g": "q-Dqz9lLT6.js",
-		"s_2pJdDKYviFI": "q-C5VGQJcu.js",
-		"s_308KUYpmhME": "q-Dxc8dokr.js",
+		"s_308KUYpmhME": "q-BbFQZOCK.js",
 		"s_31VeapDLmNo": "q-sq1j99Xf.js",
 		"s_38oQvfXhe0c": "q-RVp7FARA.js",
 		"s_3Y7USEm6XME": "q-Bc_PIsl_.js",
-		"s_4C4507Ib1Gk": "q-Deq2cQTe.js",
+		"s_4C4507Ib1Gk": "q-Dh842LbB.js",
 		"s_4RAoyU5dKL0": "q-CNySoXXU.js",
-		"s_4SyeEkQk4ss": "q-BwbACfJE.js",
+		"s_4SyeEkQk4ss": "q-Bf2eR6Jf.js",
 		"s_4vxriYMc0po": "q-DuPKeAf9.js",
 		"s_56quE6IJc6Q": "q-C9ILHDkf.js",
 		"s_5DMdbS0ZyVo": "q-SL8aQeyY.js",
 		"s_67HPqEOifpQ": "q-CGLxSt1z.js",
 		"s_6CceN90813E": "q-j8mC4JSD.js",
+		"s_6GdpzVxgyj0": "q-CH7Fhlib.js",
 		"s_7JkgZ95cf3E": "q-hyXoRIBm.js",
 		"s_7T74wM0W4T4": "q-c7T4Ult2.js",
 		"s_8phSYWHnEIg": "q-CF9a1wws.js",
@@ -257,20 +248,20 @@
 		"s_D88wo9SHJ9k": "q-Ci--JJvr.js",
 		"s_DE7g1DgPyBE": "q-DXT0Z-en.js",
 		"s_DNs0uHRyvSM": "q-E8arUlZU.js",
+		"s_DehrPH5f3rU": "q-C3VFs4Qf.js",
 		"s_DupYAVx10Cg": "q-rBKx2JSu.js",
 		"s_ERFUQA1LLcg": "q-BNTEje3b.js",
 		"s_FB90hOi6mlU": "q-BjCywVYJ.js",
 		"s_FJHdfkE4eGk": "q-B4VMLTpt.js",
 		"s_FJMpgglYGw8": "q-xvkynBCb.js",
 		"s_FValvy1PM0w": "q-w48-owg-.js",
-		"s_FrTSgj3HbX8": "q-BDvk7DZP.js",
-		"s_GJ4D2PiAuVA": "q-BXEC5WCu.js",
+		"s_FrTSgj3HbX8": "q-DAoMX9WW.js",
 		"s_GJEi2hTwlXY": "q-AuNO6GTl.js",
-		"s_GRy0ThN0PIE": "q-BwfsgMQf.js",
+		"s_GRy0ThN0PIE": "q-Dv6YRXna.js",
 		"s_HFDVhr5x2VA": "q-CSWCVQB_.js",
 		"s_HRACk3YLrxI": "q-Y9WvhPJp.js",
 		"s_HdYWUHHqBqc": "q-PWns81bS.js",
-		"s_Hi300vX0208": "q-B2Pp1d1r.js",
+		"s_Hi300vX0208": "q-DDfF0OmU.js",
 		"s_HnM4yt08u1E": "q-CpBdnvQG.js",
 		"s_HzhB0DUhzUU": "q-BvIru5kf.js",
 		"s_IA0thcC4A4Q": "q-BnSgHBLw.js",
@@ -282,14 +273,12 @@
 		"s_IuTjF0f4O1A": "q-CU29V9Ps.js",
 		"s_IyxtqFR36G0": "q-65xDmUgw.js",
 		"s_JEZSIOvOxKg": "q-CPLn5-qR.js",
-		"s_JHK2ZN10hcE": "q-CPIJhvSn.js",
 		"s_JU8a0t4D9V8": "q-odM289TF.js",
 		"s_JvdWZOa9QHs": "q-D8QcRwt1.js",
 		"s_KQVxA5Xd20I": "q-D7woarmV.js",
 		"s_LR6Hsb5ZHkI": "q-Buw-Bp0k.js",
 		"s_LXAAXSrlfos": "q-D0CMYg7o.js",
 		"s_LdFhURSaiOk": "q-BY36FCkb.js",
-		"s_LxXtP4RhhPg": "q-BHAe5aMb.js",
 		"s_MNspUd7Ev9w": "q-BDPUPeAm.js",
 		"s_MVaxPRX0hH4": "q-FDleQOkK.js",
 		"s_MhwGihWpm0k": "q-CAMjGhq4.js",
@@ -308,19 +297,15 @@
 		"s_QbWQVECWLLI": "q-CFOEGJ9V.js",
 		"s_Qs7ijyBLh80": "q-DqAfEp49.js",
 		"s_QwJr2MRvKbk": "q-Dla69MJp.js",
-		"s_R3RKn2GS0x4": "q-BcqcJDv9.js",
 		"s_RVTKdZ5orGo": "q-NsxRIFwM.js",
 		"s_RZ7MCXZCO2A": "q-BbZGjjpF.js",
 		"s_RZLQtBkuL10": "q-60IsAvDC.js",
 		"s_RgrjBM0C6Fs": "q-CdbTIDbt.js",
-		"s_Rl7rQd4ViF0": "q-BOLNk-pa.js",
 		"s_S5P3VMCUW44": "q-D15uqIVE.js",
 		"s_SBdmGjzDvEk": "q-B2cUzILg.js",
 		"s_SGh1rsVJu0Q": "q-CYjDbXpA.js",
-		"s_SPf9NUsIIwY": "q-DIPA0XMi.js",
-		"s_SRWFC72LvAw": "q-EG24tPyb.js",
-		"s_SbDdFO7lvls": "q-QOVbYA2E.js",
-		"s_TjH4G3JsLus": "q-BkddeY2E.js",
+		"s_SPf9NUsIIwY": "q-B_93XqYL.js",
+		"s_SRWFC72LvAw": "q-Dow5N0CR.js",
 		"s_UNu79M0kP9I": "q-CImvaGq8.js",
 		"s_UTzB0b14SfI": "q-4Mz811b-.js",
 		"s_UeIu774QHmo": "q-COUaus2o.js",
@@ -329,42 +314,46 @@
 		"s_VPf2M2tLirM": "q-Bteip9Yf.js",
 		"s_VYrxGS1B1WY": "q-BcPez_j9.js",
 		"s_Vir0G1NmF28": "q-ow9LxvZr.js",
+		"s_WRthxGePn0Q": "q-rpbgsLLi.js",
 		"s_WXUDfO1erII": "q-BnBwztM-.js",
 		"s_WuVZHEQn1Zg": "q-IfRe0wxR.js",
 		"s_X0PaLyGhdqE": "q-C01zNYTy.js",
 		"s_X1fTRvxlS7g": "q-CZiFUUGB.js",
 		"s_XYAPCjr4wm8": "q-C8hPBh3p.js",
-		"s_XhX9JZHxgis": "q-Dth_ysv7.js",
 		"s_YRGHTUEzplo": "q-Va0cPcv4.js",
-		"s_YzFijexl58I": "q-CtngZrci.js",
+		"s_YzFijexl58I": "q-RzsQ68n5.js",
 		"s_Z6qVVIqAVz4": "q-CEepfqjF.js",
+		"s_ZNfnvmeLfmY": "q-UNRb6myT.js",
 		"s_ZlduZ0oPplY": "q-CQOWOa6t.js",
 		"s_aG78ZMZoaKY": "q-CGmT-xIw.js",
 		"s_ahW9QDXog5c": "q-CrccAGia.js",
 		"s_bAOeUvqORYM": "q-jTVSs2Tx.js",
+		"s_bj0xwjk0j0c": "q-BlHu-40j.js",
 		"s_bx0q8PTcKU8": "q-CstM2f6a.js",
 		"s_c0nRsxRssL0": "q-FgK-_jQ4.js",
 		"s_c3Xan7sSuFM": "q-tKQ2EoYQ.js",
 		"s_cGrBqYjkqLw": "q-TNKlomhv.js",
 		"s_cZbhVJeQw6k": "q-C3PNSA3I.js",
 		"s_chGu77yq0mg": "q-CNic9x66.js",
-		"s_cpGhohSMYfA": "q-DIlbxHpY.js",
+		"s_cpGhohSMYfA": "q-B3G6DJKR.js",
 		"s_dOPQFj8nDpA": "q-idBf2frG.js",
 		"s_ddYDaKVIefs": "q-DJbDnofh.js",
+		"s_ds5yjViWowo": "q-B9csPZed.js",
 		"s_fYYrif5CQoI": "q-E_0C2b9k.js",
 		"s_frgXzgCW6lE": "q-C0ytkvc9.js",
 		"s_gBf70hlEoXQ": "q-BUT9ZDJ2.js",
 		"s_gZFg7b0k5jE": "q-BKGQuZVK.js",
 		"s_gqoL0x1UKRE": "q-D6XtvBtL.js",
-		"s_hKrYkqxp4bU": "q-CHm9cS_5.js",
+		"s_hBUQge2q0VY": "q-iwdWLC6P.js",
+		"s_hKrYkqxp4bU": "q-Bk-UNHsY.js",
 		"s_haEzrHZ2qaA": "q-E7e30lMd.js",
 		"s_hgeoHvzjBbw": "q-CPmaxQB1.js",
-		"s_hoAYrqfq9v4": "q-CFDoIrDx.js",
+		"s_hoAYrqfq9v4": "q-BSPyYryT.js",
 		"s_hpkoKrNhd7U": "q-BqsFfPbZ.js",
 		"s_huyEm71pP7s": "q-LO6IumcS.js",
 		"s_i0QUp0J7ScU": "q-_bSsd3dW.js",
 		"s_iXcHCkZwQ0E": "q-BK-EgYCW.js",
-		"s_iczBxOIiOp4": "q-ttWEVfvJ.js",
+		"s_iczBxOIiOp4": "q-B_CQJfsQ.js",
 		"s_ioPStJIZGac": "q-Cw4pPxzk.js",
 		"s_j4xmM6ccxEU": "q-sRs9VbfE.js",
 		"s_jC02h1vQVeE": "q-CYBzuZFS.js",
@@ -374,8 +363,8 @@
 		"s_kCZ7FwWKcoY": "q-BzwbjjyO.js",
 		"s_kNC2yOcGoaU": "q-CPoDJlem.js",
 		"s_lA03xJIjfQY": "q-BKuPnmuN.js",
-		"s_ljgMBwhI1go": "q-D91UGfPG.js",
-		"s_m7T4ZbxdfD8": "q-B02_6YaD.js",
+		"s_ljgMBwhI1go": "q-u2jm_aKP.js",
+		"s_m7T4ZbxdfD8": "q-Cxr8Hz4K.js",
 		"s_mCVdrfXK0G4": "q-BIiYHBY6.js",
 		"s_mICmaSLohyw": "q-Bylf5y10.js",
 		"s_mIcd3lg3jns": "q-BsyOLAR4.js",
@@ -384,6 +373,7 @@
 		"s_mYJyTjlyNxc": "q-PBwMt5Dz.js",
 		"s_mfXKLNBM8r4": "q-D5_HUc_g.js",
 		"s_nowmDa6LDj8": "q-D1elMmTX.js",
+		"s_nwI0xnVijt0": "q-DE84HCNy.js",
 		"s_oBOVs5DaReo": "q-D7ITbf_Y.js",
 		"s_oO0GnHlu4s4": "q-E0emHpXU.js",
 		"s_opF70exdarw": "q-DrnNteNf.js",
@@ -394,7 +384,6 @@
 		"s_p5Sh009fz20": "q-0OEMypbV.js",
 		"s_pKKs5y0iUiM": "q-CTAcUrhb.js",
 		"s_qRlwnbRhF0Y": "q-zXaE1e62.js",
-		"s_qh8WFsQWJk8": "q-DphKxo_a.js",
 		"s_rF9mzYzFS0c": "q-D7FBDjju.js",
 		"s_rnG0JEfP4uA": "q-DwVBU6K2.js",
 		"s_s1i48qngC6c": "q-DYhaRM2X.js",
@@ -423,49 +412,62 @@
 		"s_zUrEkz8eTFM": "q-DIFVypAs.js",
 		"s_znZXmq0kAJ4": "q-ByXfY341.js",
 		"s_zs3NZsN7iIc": "q-CpHAm5XZ.js",
-		"s_bPZ5ECQAJM0": "q-BIkpb8UN.js",
-		"s_4WZnPci8L2k": "q-CFDoIrDx.js",
-		"s_77xPVIUvGy0": "q-BwfsgMQf.js",
-		"s_7avQLdffCsQ": "q-DIlbxHpY.js",
+		"s_bPZ5ECQAJM0": "q-BHzkWoaC.js",
+		"s_4WZnPci8L2k": "q-BSPyYryT.js",
+		"s_77xPVIUvGy0": "q-Dv6YRXna.js",
+		"s_7avQLdffCsQ": "q-B3G6DJKR.js",
 		"s_CQVGqvOcoYc": "q-BcPez_j9.js",
-		"s_CubkyFxVlm4": "q-RsN7pW8m.js",
-		"s_EN2rTRfoIQA": "q-CHm9cS_5.js",
-		"s_EXdr5YhyGFI": "q-ChqpWPAq.js",
-		"s_GqEpzGcPZuQ": "q-LIT-6h6N.js",
-		"s_I0txglKxT9M": "q-Dxc8dokr.js",
-		"s_KjKRImMDZEg": "q-DkMh0MYB.js",
-		"s_MSNMudOAWRk": "q-DkMh0MYB.js",
-		"s_NET40GHg4dg": "q-RsN7pW8m.js",
+		"s_CubkyFxVlm4": "q-JB9GQE0x.js",
+		"s_EN2rTRfoIQA": "q-Bk-UNHsY.js",
+		"s_EXdr5YhyGFI": "q-i70AmHaX.js",
+		"s_GqEpzGcPZuQ": "q-Ciwj-gQZ.js",
+		"s_I0txglKxT9M": "q-BbFQZOCK.js",
+		"s_JDbcXe0cqw0": "q-BZm7Drt2.js",
+		"s_KjKRImMDZEg": "q-SKLxRx65.js",
+		"s_LjVMcIrKeHw": "q-BZm7Drt2.js",
+		"s_MSNMudOAWRk": "q-SKLxRx65.js",
+		"s_NET40GHg4dg": "q-JB9GQE0x.js",
 		"s_O0h7HgaqfeE": "q-kYmyLWnd.js",
-		"s_RrTCiyyPUFU": "q-DkMh0MYB.js",
-		"s_WuMdOEkoql0": "q-RsN7pW8m.js",
-		"s_WvNenEQw0iE": "q-RsN7pW8m.js",
-		"s_WxbvueHZ36U": "q-BwfsgMQf.js",
+		"s_PmWjL2RrvZM": "q-BXS9vxim.js",
+		"s_RrTCiyyPUFU": "q-SKLxRx65.js",
+		"s_S4KjNspZ9hQ": "q-SKLxRx65.js",
+		"s_Ta6VG6Fd53s": "q-DvLGnQdU.js",
+		"s_US0pTyQnOdc": "q-DzBEoiIn.js",
+		"s_WuMdOEkoql0": "q-JB9GQE0x.js",
+		"s_WvNenEQw0iE": "q-JB9GQE0x.js",
+		"s_WxbvueHZ36U": "q-Dv6YRXna.js",
 		"s_X7yTMm0g35g": "q-DXjRRXGO.js",
-		"s_XRaFyQxRrSw": "q-Dxc8dokr.js",
-		"s_Y205wYn76UA": "q-D91UGfPG.js",
-		"s_aJJr0IG0n4o": "q-Dxc8dokr.js",
-		"s_bDT0o6NoNvE": "q-B02_6YaD.js",
+		"s_XRaFyQxRrSw": "q-BbFQZOCK.js",
+		"s_Y205wYn76UA": "q-u2jm_aKP.js",
+		"s_ZiQqx7IE5q8": "q-DvLGnQdU.js",
+		"s_aJJr0IG0n4o": "q-BbFQZOCK.js",
+		"s_aww2BzpANGM": "q-TX04ag5r.js",
+		"s_bDT0o6NoNvE": "q-Cxr8Hz4K.js",
 		"s_bgLUTAunyYU": "q-17sURL1b.js",
-		"s_cOSaTbAENsU": "q-DkMh0MYB.js",
-		"s_duH44G97NGg": "q-Dxc8dokr.js",
-		"s_fWXG00aDdgk": "q-DIlbxHpY.js",
-		"s_gIlmzO0Ut0g": "q-BwfsgMQf.js",
+		"s_cOSaTbAENsU": "q-SKLxRx65.js",
+		"s_duH44G97NGg": "q-BbFQZOCK.js",
+		"s_fWXG00aDdgk": "q-B3G6DJKR.js",
+		"s_fjDq40txrE0": "q-CUwywKKs.js",
+		"s_gIlmzO0Ut0g": "q-Dv6YRXna.js",
+		"s_gREYbe36g2U": "q-DvLGnQdU.js",
 		"s_i9xd0nPRKYU": "q-D1elMmTX.js",
-		"s_jZUZMuzFkm4": "q-CHm9cS_5.js",
-		"s_lWs4GD6fRQM": "q-ChqpWPAq.js",
-		"s_nBEjZIVoL0I": "q-DkMh0MYB.js",
-		"s_pmme03TUbM0": "q-D91UGfPG.js",
-		"s_qGVD1Sz413o": "q-fBZITuFq.js",
-		"s_qYtNOi7V4U4": "q-sztiQgxG.js",
-		"s_regdmY3rzXA": "q-BOlmm8iF.js",
-		"s_tHApMH62jWA": "q-BOlmm8iF.js",
-		"s_uWDA1AvkAc8": "q-DxE3owuB.js",
-		"s_vL0u6snlp4w": "q-DxE3owuB.js",
-		"s_xe8duyQ5aaU": "q--waxxCfM.js",
-		"s_y87PS054qdo": "q-ChqpWPAq.js",
-		"s_zPJUEsxZLIA": "q-BE7HiEuJ.js",
-		"s_zpHcJzYZ88E": "q--waxxCfM.js"
+		"s_jZUZMuzFkm4": "q-Bk-UNHsY.js",
+		"s_l8VDk5XFkic": "q-BZm7Drt2.js",
+		"s_lWs4GD6fRQM": "q-i70AmHaX.js",
+		"s_m0Q46r6O0ao": "q-SKLxRx65.js",
+		"s_nBEjZIVoL0I": "q-SKLxRx65.js",
+		"s_nh0qlBNvgww": "q-BZm7Drt2.js",
+		"s_pmme03TUbM0": "q-u2jm_aKP.js",
+		"s_qGVD1Sz413o": "q-TX04ag5r.js",
+		"s_qYtNOi7V4U4": "q-DvLGnQdU.js",
+		"s_regdmY3rzXA": "q-CUwywKKs.js",
+		"s_tHApMH62jWA": "q-CUwywKKs.js",
+		"s_uWDA1AvkAc8": "q-BZm7Drt2.js",
+		"s_vL0u6snlp4w": "q-BZm7Drt2.js",
+		"s_xe8duyQ5aaU": "q-BZr5ekR2.js",
+		"s_y87PS054qdo": "q-i70AmHaX.js",
+		"s_zPJUEsxZLIA": "q-BiQrbUQi.js",
+		"s_zpHcJzYZ88E": "q-BZr5ekR2.js"
 	},
 	"bundles": {
 		"../service-worker.js": {
@@ -488,39 +490,6 @@
 			],
 			"symbols": [
 				"s_8qaF6Ef4AO0"
-			],
-			"interactivity": 2
-		},
-		"q--MnKdXDz.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-GHkwAMjx.js"
-			],
-			"origins": [
-				"src/components/home/home.tsx"
-			],
-			"interactivity": 0
-		},
-		"q--waxxCfM.js": {
-			"size": 1411,
-			"total": 110524,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_GetForm_component_form_onSubmit_1_xe8duyQ5aaU.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_GetForm_component_form_onSubmit_zpHcJzYZ88E.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_GetForm_component_pWsmcogutG8.js"
-			],
-			"symbols": [
-				"s_pWsmcogutG8",
-				"s_xe8duyQ5aaU",
-				"s_zpHcJzYZ88E"
 			],
 			"interactivity": 2
 		},
@@ -553,20 +522,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-0FftEYvw.js": {
-			"size": 178,
-			"total": 50988,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BOlmm8iF.js"
-			],
-			"origins": [
-				"src/components/form/form-wifi.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-0OEMypbV.js": {
 			"size": 1150,
 			"total": 152909,
@@ -581,6 +536,20 @@
 				"s_p5Sh009fz20"
 			],
 			"interactivity": 2
+		},
+		"q-133AJ_gN.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-Dre-ZJtB.js"
+			],
+			"origins": [
+				"src/components/header/header.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-17sURL1b.js": {
 			"size": 1035,
@@ -659,21 +628,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-53Zz8mHs.js": {
-			"size": 1305,
-			"total": 110418,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_serverQrl_rpc_WfTOxT4IrdA.js"
-			],
-			"symbols": [
-				"s_WfTOxT4IrdA"
-			],
-			"interactivity": 1
-		},
 		"q-5QjymYg9.js": {
 			"size": 336,
 			"total": 51146,
@@ -703,6 +657,20 @@
 			],
 			"interactivity": 2
 		},
+		"q-657OsFd3.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-DDfF0OmU.js"
+			],
+			"origins": [
+				"src/components/feature/throughtput.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-65xDmUgw.js": {
 			"size": 920,
 			"total": 152679,
@@ -718,20 +686,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-6OgUu3Ko.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BcqcJDv9.js"
-			],
-			"origins": [
-				"src/components/home/cell.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-6zsRnJ-u.js": {
 			"size": 969,
 			"total": 152728,
@@ -744,6 +698,22 @@
 			],
 			"symbols": [
 				"s_0bNCrCt9igs"
+			],
+			"interactivity": 2
+		},
+		"q-7bvHprmR.js": {
+			"size": 363,
+			"total": 160451,
+			"imports": [
+				"q-B2gCLTLk.js",
+				"q-B7k-C1N6.js",
+				"q-D_SN0Ap4.js"
+			],
+			"origins": [
+				"src/root.tsx_root_component_tntnak2DhJ8.js"
+			],
+			"symbols": [
+				"s_tntnak2DhJ8"
 			],
 			"interactivity": 2
 		},
@@ -761,20 +731,6 @@
 				"s_eLizJHLREVw"
 			],
 			"interactivity": 2
-		},
-		"q-9ebJMI8t.js": {
-			"size": 178,
-			"total": 50988,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-DkMh0MYB.js"
-			],
-			"origins": [
-				"src/components/form/form-nr.tsx"
-			],
-			"interactivity": 0
 		},
 		"q-9rDPWuxc.js": {
 			"size": 957,
@@ -896,40 +852,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-B02_6YaD.js": {
-			"size": 1163,
-			"total": 154251,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/wifi/mimo-wifi.tsx_mimo_wifi_component_m7T4ZbxdfD8.js",
-				"src/components/feature/wifi/mimo-wifi.tsx_mimo_wifi_component_mimoOptions_useComputed_bDT0o6NoNvE.js",
-				"src/components/feature/wifi/mimo-wifi.tsx_mimo_wifi_component_useTask_N0SLv5uHmPE.js"
-			],
-			"symbols": [
-				"s_bDT0o6NoNvE",
-				"s_m7T4ZbxdfD8",
-				"s_N0SLv5uHmPE"
-			],
-			"interactivity": 3
-		},
-		"q-B0_bwtPj.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-B2Pp1d1r.js"
-			],
-			"origins": [
-				"src/components/feature/throughtput.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-B2COPh-_.js": {
 			"size": 1115,
 			"total": 152874,
@@ -960,6 +882,20 @@
 			],
 			"interactivity": 2
 		},
+		"q-B2gCLTLk.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-LdeGQNQc.js"
+			],
+			"origins": [
+				"src/components/router-head/router-head.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-B2jqMdvJ.js": {
 			"size": 945,
 			"total": 152704,
@@ -975,21 +911,65 @@
 			],
 			"interactivity": 2
 		},
-		"q-B2Pp1d1r.js": {
-			"size": 854,
-			"total": 161015,
+		"q-B3dQNjvd.js": {
+			"size": 457,
+			"total": 51267,
 			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BDXOi9vy.js",
-				"q-BreuFy9L.js"
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-Bf2eR6Jf.js",
+				"q-BMvtkuQl.js",
+				"q-BSPyYryT.js",
+				"q-Cxr8Hz4K.js",
+				"q-u2jm_aKP.js"
 			],
 			"origins": [
-				"src/components/feature/throughtput.tsx_throughtput_component_Hi300vX0208.js"
+				"src/components/feature/wifi/bandwidth-wifi.tsx",
+				"src/components/feature/wifi/guard-interval-wifi.tsx",
+				"src/components/feature/wifi/mimo-wifi.tsx",
+				"src/components/feature/wifi/modulation-wifi.tsx",
+				"src/components/feature/wifi/standard.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-B3G6DJKR.js": {
+			"size": 2876,
+			"total": 215457,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Bm5NOPyE.js",
+				"q-Bs0yuIxJ.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
+			],
+			"origins": [
+				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_bandwidthOptions_useComputed_7avQLdffCsQ.js",
+				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_cpGhohSMYfA.js",
+				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_prbLabel_fWXG00aDdgk.js",
+				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_useTask_zfiApzwN7f4.js"
 			],
 			"symbols": [
-				"s_Hi300vX0208"
+				"s_7avQLdffCsQ",
+				"s_cpGhohSMYfA",
+				"s_fWXG00aDdgk",
+				"s_zfiApzwN7f4"
 			],
-			"interactivity": 2
+			"interactivity": 3
+		},
+		"q-B3UAQ0w-.js": {
+			"size": 178,
+			"total": 50988,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-DvLGnQdU.js"
+			],
+			"origins": [
+				"src/components/form/form-lte.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-B4VMLTpt.js": {
 			"size": 943,
@@ -1073,6 +1053,48 @@
 				"s_ItIGMBCFMAg"
 			],
 			"interactivity": 2
+		},
+		"q-B_93XqYL.js": {
+			"size": 2740,
+			"total": 266296,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Bm5NOPyE.js",
+				"q-Bs0yuIxJ.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js",
+				"q-D95GGYoI.js"
+			],
+			"origins": [
+				"src/components/feature/overhead-nr.tsx_overhead_nr_component_SPf9NUsIIwY.js",
+				"src/components/feature/overhead-nr.tsx_overhead_nr_component_useTask_8kJDd9UcCmA.js"
+			],
+			"symbols": [
+				"s_8kJDd9UcCmA",
+				"s_SPf9NUsIIwY"
+			],
+			"interactivity": 3
+		},
+		"q-B_CQJfsQ.js": {
+			"size": 2519,
+			"total": 214992,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Bm5NOPyE.js",
+				"q-BMPLPFFC.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js",
+				"q-wSQEStkE.js"
+			],
+			"origins": [
+				"src/components/feature/tdd-ratio-lte.tsx_tdd_ratio_lte_component_iczBxOIiOp4.js",
+				"src/components/feature/tdd-ratio-lte.tsx_tdd_ratio_lte_component_useTask_sVNTDHY0q2g.js"
+			],
+			"symbols": [
+				"s_iczBxOIiOp4",
+				"s_sVNTDHY0q2g"
+			],
+			"interactivity": 3
 		},
 		"q-B_xHy2fQ.js": {
 			"size": 1248,
@@ -1165,21 +1187,33 @@
 			],
 			"interactivity": 2
 		},
-		"q-BBInxoqi.js": {
-			"size": 829,
-			"total": 110333,
+		"q-BbFQZOCK.js": {
+			"size": 4710,
+			"total": 217291,
 			"imports": [
 				"q-B7k-C1N6.js",
-				"q-CYFJLo8i.js",
-				"q-DW2Ho15Z.js"
+				"q-Bm5NOPyE.js",
+				"q-Bs0yuIxJ.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
 			],
 			"origins": [
-				"src/components/router-head/router-head.tsx_RouterHead_component_0vphQYqOdZI.js"
+				"src/components/feature/modulation-nr.tsx_modulation_nr_component_308KUYpmhME.js",
+				"src/components/feature/modulation-nr.tsx_modulation_nr_component_mcsIndexes_useComputed_duH44G97NGg.js",
+				"src/components/feature/modulation-nr.tsx_modulation_nr_component_mcsTables_useComputed_I0txglKxT9M.js",
+				"src/components/feature/modulation-nr.tsx_modulation_nr_component_modulationOptions_useComputed_XRaFyQxRrSw.js",
+				"src/components/feature/modulation-nr.tsx_modulation_nr_component_modulationOrderOptions_useComputed_aJJr0IG0n4o.js",
+				"src/components/feature/modulation-nr.tsx_modulation_nr_component_useTask_sdAUSnIP67Q.js"
 			],
 			"symbols": [
-				"s_0vphQYqOdZI"
+				"s_308KUYpmhME",
+				"s_aJJr0IG0n4o",
+				"s_duH44G97NGg",
+				"s_I0txglKxT9M",
+				"s_sdAUSnIP67Q",
+				"s_XRaFyQxRrSw"
 			],
-			"interactivity": 2
+			"interactivity": 3
 		},
 		"q-BBLEKta2.js": {
 			"size": 862,
@@ -1287,21 +1321,6 @@
 			],
 			"interactivity": 3
 		},
-		"q-BcqcJDv9.js": {
-			"size": 672,
-			"total": 109785,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"src/components/home/cell.tsx_cell_component_R3RKn2GS0x4.js"
-			],
-			"symbols": [
-				"s_R3RKn2GS0x4"
-			],
-			"interactivity": 2
-		},
 		"q-BdFO_aXe.js": {
 			"size": 920,
 			"total": 152679,
@@ -1347,25 +1366,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-BDvk7DZP.js": {
-			"size": 2485,
-			"total": 206548,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/tdd-common-pattern-nr.tsx_tdd_common_pattern_nr_component_FrTSgj3HbX8.js",
-				"src/components/feature/tdd-common-pattern-nr.tsx_tdd_common_pattern_nr_component_useTask_dPiencF2kJQ.js"
-			],
-			"symbols": [
-				"s_dPiencF2kJQ",
-				"s_FrTSgj3HbX8"
-			],
-			"interactivity": 3
-		},
 		"q-BDXOi9vy.js": {
 			"size": 50139,
 			"total": 100949,
@@ -1387,29 +1387,24 @@
 			],
 			"interactivity": 0
 		},
-		"q-BE7HiEuJ.js": {
-			"size": 2025,
-			"total": 111138,
+		"q-Bf2eR6Jf.js": {
+			"size": 1132,
+			"total": 155601,
 			"imports": [
 				"q-B7k-C1N6.js",
-				"q-CYFJLo8i.js"
-			],
-			"dynamicImports": [
-				"q-5QjymYg9.js"
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js",
+				"q-jdLIncTL.js"
 			],
 			"origins": [
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_1raneLGffO8.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_handleClientSideNavigation_0HB1p804N00.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_handlePrefetch_zPJUEsxZLIA.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_handlePreload_74kvkuGdvug.js"
+				"src/components/feature/wifi/bandwidth-wifi.tsx_bandwidth_wifi_component_4SyeEkQk4ss.js",
+				"src/components/feature/wifi/bandwidth-wifi.tsx_bandwidth_wifi_component_useTask_7KVgs37i06E.js"
 			],
 			"symbols": [
-				"s_0HB1p804N00",
-				"s_1raneLGffO8",
-				"s_74kvkuGdvug",
-				"s_zPJUEsxZLIA"
+				"s_4SyeEkQk4ss",
+				"s_7KVgs37i06E"
 			],
-			"interactivity": 2
+			"interactivity": 3
 		},
 		"q-Bfq6ktdr.js": {
 			"size": 933,
@@ -1425,6 +1420,20 @@
 				"s_3wBDKPa4RWE"
 			],
 			"interactivity": 2
+		},
+		"q-BGeCMRVf.js": {
+			"size": 272,
+			"total": 51082,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-xhw2wSpR.js"
+			],
+			"origins": [
+				"src/routes/lte/index.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-BgKHsS6g.js": {
 			"size": 983,
@@ -1501,6 +1510,21 @@
 			],
 			"interactivity": 2
 		},
+		"q-BHzkWoaC.js": {
+			"size": 184,
+			"total": 71572,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BU_qF-TE.js"
+			],
+			"origins": [
+				"src/helpers/use-shared.ts_useShareLoad_useOnWindow_bPZ5ECQAJM0.js"
+			],
+			"symbols": [
+				"s_bPZ5ECQAJM0"
+			],
+			"interactivity": 1
+		},
 		"q-BihhsMc7.js": {
 			"size": 2237,
 			"total": 2237,
@@ -1532,21 +1556,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-BIkpb8UN.js": {
-			"size": 184,
-			"total": 71456,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BUyedwN_.js"
-			],
-			"origins": [
-				"src/helpers/use-shared.ts_useShareLoad_useOnWindow_bPZ5ECQAJM0.js"
-			],
-			"symbols": [
-				"s_bPZ5ECQAJM0"
-			],
-			"interactivity": 1
-		},
 		"q-BinVw7uX.js": {
 			"size": 1092,
 			"total": 152851,
@@ -1577,6 +1586,30 @@
 			],
 			"interactivity": 2
 		},
+		"q-BiQrbUQi.js": {
+			"size": 2025,
+			"total": 111138,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-D_SN0Ap4.js"
+			],
+			"dynamicImports": [
+				"q-5QjymYg9.js"
+			],
+			"origins": [
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_1raneLGffO8.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_handleClientSideNavigation_0HB1p804N00.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_handlePrefetch_zPJUEsxZLIA.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_Link_component_handlePreload_74kvkuGdvug.js"
+			],
+			"symbols": [
+				"s_0HB1p804N00",
+				"s_1raneLGffO8",
+				"s_74kvkuGdvug",
+				"s_zPJUEsxZLIA"
+			],
+			"interactivity": 2
+		},
 		"q-BjCywVYJ.js": {
 			"size": 906,
 			"total": 152665,
@@ -1591,6 +1624,21 @@
 				"s_FB90hOi6mlU"
 			],
 			"interactivity": 2
+		},
+		"q-BJPMIqkr.js": {
+			"size": 1262,
+			"total": 60590,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Bs0yuIxJ.js"
+			],
+			"origins": [
+				"src/components/feature/layer-nr.tsx_layer_nr_component_useVisibleTask_DOms0wi9oOM.js"
+			],
+			"symbols": [
+				"s_DOms0wi9oOM"
+			],
+			"interactivity": 3
 		},
 		"q-BjQvoYco.js": {
 			"size": 1703,
@@ -1629,6 +1677,33 @@
 				"s_iXcHCkZwQ0E"
 			],
 			"interactivity": 2
+		},
+		"q-Bk-UNHsY.js": {
+			"size": 3227,
+			"total": 410468,
+			"imports": [
+				"q-B3dQNjvd.js",
+				"q-B7k-C1N6.js",
+				"q-BDXOi9vy.js",
+				"q-Bm5NOPyE.js",
+				"q-BziK7CRd.js",
+				"q-CI5OBO-0.js",
+				"q-DwViCSE2.js"
+			],
+			"dynamicImports": [
+				"q-D8JycQ9x.js"
+			],
+			"origins": [
+				"src/components/feature/wifi/layer-wifi.tsx_layer_wifi_component_div_div_div_ButtonIcon_onClick_1_jZUZMuzFkm4.js",
+				"src/components/feature/wifi/layer-wifi.tsx_layer_wifi_component_div_div_div_ButtonIcon_onClick_EN2rTRfoIQA.js",
+				"src/components/feature/wifi/layer-wifi.tsx_layer_wifi_component_hKrYkqxp4bU.js"
+			],
+			"symbols": [
+				"s_EN2rTRfoIQA",
+				"s_hKrYkqxp4bU",
+				"s_jZUZMuzFkm4"
+			],
+			"interactivity": 5
 		},
 		"q-BkddeY2E.js": {
 			"size": 932,
@@ -1716,20 +1791,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-Bm0fsy1b.js": {
-			"size": 178,
-			"total": 50988,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-CHm9cS_5.js"
-			],
-			"origins": [
-				"src/components/feature/wifi/layer-wifi.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-BM2ZGtSB.js": {
 			"size": 1039,
 			"total": 152798,
@@ -1782,6 +1843,20 @@
 				"src/helpers/db/lte-mcs-tables.ts",
 				"src/helpers/db/lte-rb-bw-map.ts",
 				"src/helpers/db/lte-tbs-table.ts"
+			],
+			"interactivity": 0
+		},
+		"q-bMQ5br0B.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-DAoMX9WW.js"
+			],
+			"origins": [
+				"src/components/feature/tdd-common-pattern-nr.tsx"
 			],
 			"interactivity": 0
 		},
@@ -1875,38 +1950,19 @@
 			],
 			"interactivity": 2
 		},
-		"q-BOlmm8iF.js": {
-			"size": 3071,
-			"total": 380534,
+		"q-BnybDxCA.js": {
+			"size": 274,
+			"total": 51084,
 			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm0fsy1b.js",
-				"q-BOOObn0t.js",
-				"q-BRWmK6vF.js",
-				"q-BtELKaQY.js",
-				"q-BUyedwN_.js",
-				"q-CKIAczEi.js",
-				"q-DwViCSE2.js"
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-Cyn8lRlX.js"
 			],
 			"origins": [
-				"src/components/form/form-wifi.tsx_form_wifi_component_Fragment_div_div_Button_onClick_3BmKLAYT0RE.js",
-				"src/components/form/form-wifi.tsx_form_wifi_component_Fragment_div_div_LayerWifi_onDelete_BgLNDx9HQao.js",
-				"src/components/form/form-wifi.tsx_form_wifi_component_add_fjDq40txrE0.js",
-				"src/components/form/form-wifi.tsx_form_wifi_component_nxDlKGExwqs.js",
-				"src/components/form/form-wifi.tsx_form_wifi_component_remove_tHApMH62jWA.js",
-				"src/components/form/form-wifi.tsx_form_wifi_component_totalSpeed_useComputed_0Pmi8ElZ0mo.js",
-				"src/components/form/form-wifi.tsx_form_wifi_component_useShareLoad_regdmY3rzXA.js"
+				"src/routes/layout.tsx"
 			],
-			"symbols": [
-				"s_0Pmi8ElZ0mo",
-				"s_3BmKLAYT0RE",
-				"s_BgLNDx9HQao",
-				"s_fjDq40txrE0",
-				"s_nxDlKGExwqs",
-				"s_regdmY3rzXA",
-				"s_tHApMH62jWA"
-			],
-			"interactivity": 5
+			"interactivity": 0
 		},
 		"q-BOLNk-pa.js": {
 			"size": 936,
@@ -1937,36 +1993,6 @@
 				"s_HtoOFgJsJO0"
 			],
 			"interactivity": 2
-		},
-		"q-BOOObn0t.js": {
-			"size": 178,
-			"total": 50988,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-LIT-6h6N.js"
-			],
-			"origins": [
-				"src/components/feature/share-button.tsx"
-			],
-			"interactivity": 0
-		},
-		"q-BPchKi5R.js": {
-			"size": 512,
-			"total": 512,
-			"dynamicImports": [
-				"q-C5Hafglo.js",
-				"q-CRWNtLFU.js",
-				"q-D5zci8Hf.js",
-				"q-DHhTLPu3.js",
-				"q-Dp9ZoZSS.js",
-				"q-Su8ra7Eg.js"
-			],
-			"origins": [
-				"@qwik-city-plan"
-			],
-			"interactivity": 0
 		},
 		"q-BPH5kvK7.js": {
 			"size": 939,
@@ -2013,17 +2039,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-BreuFy9L.js": {
-			"size": 8402,
-			"total": 8402,
-			"origins": [
-				"src/helpers/calculator.ts",
-				"src/helpers/db/mcstables.ts",
-				"src/helpers/db/numerologies.ts",
-				"src/helpers/db/rb-bw-map.ts"
-			],
-			"interactivity": 0
-		},
 		"q-BRWmK6vF.js": {
 			"size": 165,
 			"total": 50975,
@@ -2035,6 +2050,17 @@
 			],
 			"origins": [
 				"src/components/input/button.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-Bs0yuIxJ.js": {
+			"size": 8518,
+			"total": 8518,
+			"origins": [
+				"src/helpers/calculator.ts",
+				"src/helpers/db/mcstables.ts",
+				"src/helpers/db/numerologies.ts",
+				"src/helpers/db/rb-bw-map.ts"
 			],
 			"interactivity": 0
 		},
@@ -2067,6 +2093,54 @@
 				"s_07djn0l8wKA"
 			],
 			"interactivity": 2
+		},
+		"q-BsLUrK7v.js": {
+			"size": 670,
+			"total": 51480,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-17sURL1b.js",
+				"q-B3G6DJKR.js",
+				"q-B_93XqYL.js",
+				"q-BbFQZOCK.js",
+				"q-BcPez_j9.js",
+				"q-D_8DVmMP.js",
+				"q-Dow5N0CR.js",
+				"q-DXjRRXGO.js"
+			],
+			"origins": [
+				"src/components/feature/aggregate.tsx",
+				"src/components/feature/bandwidth-nr.tsx",
+				"src/components/feature/duplex.tsx",
+				"src/components/feature/freq-range.tsx",
+				"src/components/feature/modulation-nr.tsx",
+				"src/components/feature/overhead-nr.tsx",
+				"src/components/feature/scs.tsx",
+				"src/components/feature/tdd-ratio-nr.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-BSPyYryT.js": {
+			"size": 1676,
+			"total": 154764,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
+			],
+			"origins": [
+				"src/components/feature/wifi/guard-interval-wifi.tsx_guard_interval_wifi_component_giOptions_useComputed_4WZnPci8L2k.js",
+				"src/components/feature/wifi/guard-interval-wifi.tsx_guard_interval_wifi_component_hoAYrqfq9v4.js",
+				"src/components/feature/wifi/guard-interval-wifi.tsx_guard_interval_wifi_component_useTask_rmBgWAUodJw.js"
+			],
+			"symbols": [
+				"s_4WZnPci8L2k",
+				"s_hoAYrqfq9v4",
+				"s_rmBgWAUodJw"
+			],
+			"interactivity": 3
 		},
 		"q-BsyOLAR4.js": {
 			"size": 1256,
@@ -2187,6 +2261,20 @@
 			],
 			"interactivity": 2
 		},
+		"q-BU_qF-TE.js": {
+			"size": 3152,
+			"total": 20578,
+			"imports": [
+				"q-BMPLPFFC.js",
+				"q-Bs0yuIxJ.js",
+				"q-jdLIncTL.js"
+			],
+			"origins": [
+				"src/helpers/share-schema.ts",
+				"src/helpers/share.ts"
+			],
+			"interactivity": 0
+		},
 		"q-BUT9ZDJ2.js": {
 			"size": 925,
 			"total": 152684,
@@ -2216,20 +2304,6 @@
 				"s_LR6Hsb5ZHkI"
 			],
 			"interactivity": 2
-		},
-		"q-BUyedwN_.js": {
-			"size": 3152,
-			"total": 20462,
-			"imports": [
-				"q-BMPLPFFC.js",
-				"q-BreuFy9L.js",
-				"q-jdLIncTL.js"
-			],
-			"origins": [
-				"src/helpers/share-schema.ts",
-				"src/helpers/share.ts"
-			],
-			"interactivity": 0
 		},
 		"q-BV2Te0zx.js": {
 			"size": 841,
@@ -2291,50 +2365,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-BwbACfJE.js": {
-			"size": 1132,
-			"total": 155601,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js",
-				"q-jdLIncTL.js"
-			],
-			"origins": [
-				"src/components/feature/wifi/bandwidth-wifi.tsx_bandwidth_wifi_component_4SyeEkQk4ss.js",
-				"src/components/feature/wifi/bandwidth-wifi.tsx_bandwidth_wifi_component_useTask_7KVgs37i06E.js"
-			],
-			"symbols": [
-				"s_4SyeEkQk4ss",
-				"s_7KVgs37i06E"
-			],
-			"interactivity": 3
-		},
-		"q-BwfsgMQf.js": {
-			"size": 3405,
-			"total": 164020,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BMPLPFFC.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/modulation-lte.tsx_modulation_lte_component_GRy0ThN0PIE.js",
-				"src/components/feature/modulation-lte.tsx_modulation_lte_component_mcsIndexes_useComputed_77xPVIUvGy0.js",
-				"src/components/feature/modulation-lte.tsx_modulation_lte_component_mcsTables_useComputed_WxbvueHZ36U.js",
-				"src/components/feature/modulation-lte.tsx_modulation_lte_component_modulationOptions_useComputed_gIlmzO0Ut0g.js",
-				"src/components/feature/modulation-lte.tsx_modulation_lte_component_useTask_E09bNMLPLtM.js"
-			],
-			"symbols": [
-				"s_77xPVIUvGy0",
-				"s_E09bNMLPLtM",
-				"s_gIlmzO0Ut0g",
-				"s_GRy0ThN0PIE",
-				"s_WxbvueHZ36U"
-			],
-			"interactivity": 3
-		},
 		"q-BwIVWeMe.js": {
 			"size": 1003,
 			"total": 152762,
@@ -2347,22 +2377,6 @@
 			],
 			"symbols": [
 				"s_tepe2rYeDWA"
-			],
-			"interactivity": 2
-		},
-		"q-BX5ChZP8.js": {
-			"size": 363,
-			"total": 160451,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-CV_S_Nab.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"src/root.tsx_root_component_tntnak2DhJ8.js"
-			],
-			"symbols": [
-				"s_tntnak2DhJ8"
 			],
 			"interactivity": 2
 		},
@@ -2380,6 +2394,25 @@
 				"s_GJ4D2PiAuVA"
 			],
 			"interactivity": 2
+		},
+		"q-BXS9vxim.js": {
+			"size": 1308,
+			"total": 110421,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-D_SN0Ap4.js"
+			],
+			"origins": [
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityMockProvider_component_MiPVFWJLcMo.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityMockProvider_component_goto_PmWjL2RrvZM.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityMockProvider_component_useTask_32KLFlOO5uE.js"
+			],
+			"symbols": [
+				"s_32KLFlOO5uE",
+				"s_MiPVFWJLcMo",
+				"s_PmWjL2RrvZM"
+			],
+			"interactivity": 3
 		},
 		"q-BY36FCkb.js": {
 			"size": 953,
@@ -2426,20 +2459,66 @@
 			],
 			"interactivity": 2
 		},
-		"q-Bza5RN9S.js": {
-			"size": 163,
-			"total": 101961,
+		"q-BziK7CRd.js": {
+			"size": 480,
+			"total": 51290,
 			"imports": [
-				"q-0FftEYvw.js",
 				"q-B7k-C1N6.js"
 			],
+			"dynamicImports": [
+				"q-BHzkWoaC.js",
+				"q-CM1VqzKo.js",
+				"q-Cu4Bmdbi.js"
+			],
 			"origins": [
-				"src/routes/wifi/index.tsx_wifi_component_ntJb0jBRnUc.js"
+				"src/helpers/use-shared.ts"
+			],
+			"interactivity": 0
+		},
+		"q-BZm7Drt2.js": {
+			"size": 5196,
+			"total": 442255,
+			"imports": [
+				"q-657OsFd3.js",
+				"q-B7k-C1N6.js",
+				"q-BRWmK6vF.js",
+				"q-Bs0yuIxJ.js",
+				"q-BtELKaQY.js",
+				"q-BU_qF-TE.js",
+				"q-BziK7CRd.js",
+				"q-CBR_kjR8.js",
+				"q-COPhsanA.js",
+				"q-mBlPmdPH.js"
+			],
+			"origins": [
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_5am0JvvcBBg.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_1_nh0qlBNvgww.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_uWDA1AvkAc8.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerLte_onDelete_l8VDk5XFkic.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerNr_onDelete_LjVMcIrKeHw.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_add_vL0u6snlp4w.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_remove_5QycZ7G03g4.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_totalSpeed_useComputed_0FwqaXYTokM.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_totalTxReduction_useComputed_0RRnUiRsgc4.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_txReduction_useComputed_JDbcXe0cqw0.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_useShareLoad_705U5lcWkZY.js",
+				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_useTask_9rPo3VJslcw.js"
 			],
 			"symbols": [
-				"s_ntJb0jBRnUc"
+				"s_0FwqaXYTokM",
+				"s_0RRnUiRsgc4",
+				"s_5am0JvvcBBg",
+				"s_5QycZ7G03g4",
+				"s_705U5lcWkZY",
+				"s_9rPo3VJslcw",
+				"s_JDbcXe0cqw0",
+				"s_l8VDk5XFkic",
+				"s_LjVMcIrKeHw",
+				"s_nh0qlBNvgww",
+				"s_uWDA1AvkAc8",
+				"s_vL0u6snlp4w"
 			],
-			"interactivity": 2
+			"interactivity": 5
 		},
 		"q-BzmgYQmM.js": {
 			"size": 626,
@@ -2452,6 +2531,25 @@
 			],
 			"symbols": [
 				"s_LwZiyCHWeME"
+			],
+			"interactivity": 2
+		},
+		"q-BZr5ekR2.js": {
+			"size": 1411,
+			"total": 110524,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-D_SN0Ap4.js"
+			],
+			"origins": [
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_GetForm_component_form_onSubmit_1_xe8duyQ5aaU.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_GetForm_component_form_onSubmit_zpHcJzYZ88E.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_GetForm_component_pWsmcogutG8.js"
+			],
+			"symbols": [
+				"s_pWsmcogutG8",
+				"s_xe8duyQ5aaU",
+				"s_zpHcJzYZ88E"
 			],
 			"interactivity": 2
 		},
@@ -2484,6 +2582,22 @@
 				"s_kCZ7FwWKcoY"
 			],
 			"interactivity": 2
+		},
+		"q-C-HpwZe-.js": {
+			"size": 512,
+			"total": 512,
+			"dynamicImports": [
+				"q-BGeCMRVf.js",
+				"q-BnybDxCA.js",
+				"q-CNHAFeM8.js",
+				"q-DMedcaog.js",
+				"q-DqBy0qDv.js",
+				"q-WqulRo5z.js"
+			],
+			"origins": [
+				"@qwik-city-plan"
+			],
+			"interactivity": 0
 		},
 		"q-C-j4Thwq.js": {
 			"size": 1032,
@@ -2559,6 +2673,20 @@
 			],
 			"interactivity": 2
 		},
+		"q-C2MleMn_.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-CN6pWNyh.js"
+			],
+			"origins": [
+				"src/components/home/cell.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-C3PNSA3I.js": {
 			"size": 957,
 			"total": 152716,
@@ -2588,20 +2716,6 @@
 				"s_DehrPH5f3rU"
 			],
 			"interactivity": 2
-		},
-		"q-C5Hafglo.js": {
-			"size": 272,
-			"total": 51082,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-j_3oAfdF.js"
-			],
-			"origins": [
-				"src/routes/lte/index.tsx"
-			],
-			"interactivity": 0
 		},
 		"q-C5lhjySq.js": {
 			"size": 1047,
@@ -2782,6 +2896,20 @@
 			],
 			"interactivity": 2
 		},
+		"q-CBR_kjR8.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-JB9GQE0x.js"
+			],
+			"origins": [
+				"src/components/feature/layer-nr.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-Cc3KWBdQ.js": {
 			"size": 925,
 			"total": 152684,
@@ -2794,6 +2922,21 @@
 			],
 			"symbols": [
 				"s_SA7OQsmnRuk"
+			],
+			"interactivity": 2
+		},
+		"q-CClxk69W.js": {
+			"size": 163,
+			"total": 101948,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-CDgkr-iR.js"
+			],
+			"origins": [
+				"src/routes/lte-nr-dc/index.tsx_lte_nr_dc_component_sK8cPdBocI0.js"
+			],
+			"symbols": [
+				"s_sK8cPdBocI0"
 			],
 			"interactivity": 2
 		},
@@ -2811,6 +2954,20 @@
 				"s_RgrjBM0C6Fs"
 			],
 			"interactivity": 2
+		},
+		"q-CDgkr-iR.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-BZm7Drt2.js"
+			],
+			"origins": [
+				"src/components/form/form-lte-nr-dc.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-CdmsdJVA.js": {
 			"size": 1095,
@@ -2902,26 +3059,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-CFDoIrDx.js": {
-			"size": 1676,
-			"total": 154764,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/wifi/guard-interval-wifi.tsx_guard_interval_wifi_component_giOptions_useComputed_4WZnPci8L2k.js",
-				"src/components/feature/wifi/guard-interval-wifi.tsx_guard_interval_wifi_component_hoAYrqfq9v4.js",
-				"src/components/feature/wifi/guard-interval-wifi.tsx_guard_interval_wifi_component_useTask_rmBgWAUodJw.js"
-			],
-			"symbols": [
-				"s_4WZnPci8L2k",
-				"s_hoAYrqfq9v4",
-				"s_rmBgWAUodJw"
-			],
-			"interactivity": 3
-		},
 		"q-CFOEGJ9V.js": {
 			"size": 1019,
 			"total": 152778,
@@ -2979,23 +3116,6 @@
 			],
 			"symbols": [
 				"s_aG78ZMZoaKY"
-			],
-			"interactivity": 2
-		},
-		"q-CgtklRny.js": {
-			"size": 1364,
-			"total": 262414,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BBrA-nj9.js",
-				"q-BDXOi9vy.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"src/components/header/header.tsx_header_component_MMTj0J2JmqU.js"
-			],
-			"symbols": [
-				"s_MMTj0J2JmqU"
 			],
 			"interactivity": 2
 		},
@@ -3089,64 +3209,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-CHm9cS_5.js": {
-			"size": 3227,
-			"total": 410468,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BDXOi9vy.js",
-				"q-Bm5NOPyE.js",
-				"q-CI5OBO-0.js",
-				"q-CKIAczEi.js",
-				"q-DwViCSE2.js",
-				"q-t5DZgTxC.js"
-			],
-			"dynamicImports": [
-				"q-D8JycQ9x.js"
-			],
-			"origins": [
-				"src/components/feature/wifi/layer-wifi.tsx_layer_wifi_component_div_div_div_ButtonIcon_onClick_1_jZUZMuzFkm4.js",
-				"src/components/feature/wifi/layer-wifi.tsx_layer_wifi_component_div_div_div_ButtonIcon_onClick_EN2rTRfoIQA.js",
-				"src/components/feature/wifi/layer-wifi.tsx_layer_wifi_component_hKrYkqxp4bU.js"
-			],
-			"symbols": [
-				"s_EN2rTRfoIQA",
-				"s_hKrYkqxp4bU",
-				"s_jZUZMuzFkm4"
-			],
-			"interactivity": 5
-		},
-		"q-ChqpWPAq.js": {
-			"size": 3844,
-			"total": 411098,
-			"imports": [
-				"q-B0_bwtPj.js",
-				"q-B7k-C1N6.js",
-				"q-BDXOi9vy.js",
-				"q-C0ysQr2d.js",
-				"q-CI5OBO-0.js",
-				"q-CKIAczEi.js",
-				"q-D-NotZPi.js"
-			],
-			"dynamicImports": [
-				"q-DE0nDvas.js"
-			],
-			"origins": [
-				"src/components/feature/layer-lte.tsx_layer_lte_component_N7GgnYKEqrc.js",
-				"src/components/feature/layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick_1_y87PS054qdo.js",
-				"src/components/feature/layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick_7CqhMfmbEYI.js",
-				"src/components/feature/layer-lte.tsx_layer_lte_component_showTDD_useComputed_lWs4GD6fRQM.js",
-				"src/components/feature/layer-lte.tsx_layer_lte_component_showUl_useComputed_EXdr5YhyGFI.js"
-			],
-			"symbols": [
-				"s_7CqhMfmbEYI",
-				"s_EXdr5YhyGFI",
-				"s_lWs4GD6fRQM",
-				"s_N7GgnYKEqrc",
-				"s_y87PS054qdo"
-			],
-			"interactivity": 5
-		},
 		"q-Ci--JJvr.js": {
 			"size": 940,
 			"total": 152699,
@@ -3206,6 +3268,26 @@
 			],
 			"interactivity": 2
 		},
+		"q-Ciwj-gQZ.js": {
+			"size": 2008,
+			"total": 124371,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BRWmK6vF.js",
+				"q-BU_qF-TE.js"
+			],
+			"origins": [
+				"src/components/feature/share-button.tsx_share_button_component_Fragment_Button_onClick_GqEpzGcPZuQ.js",
+				"src/components/feature/share-button.tsx_share_button_component_Za6mKv5x8hA.js",
+				"src/components/feature/share-button.tsx_share_button_component_useTask_jKQvzWNRUpk.js"
+			],
+			"symbols": [
+				"s_GqEpzGcPZuQ",
+				"s_jKQvzWNRUpk",
+				"s_Za6mKv5x8hA"
+			],
+			"interactivity": 5
+		},
 		"q-Cj3CJ4EO.js": {
 			"size": 1021,
 			"total": 152780,
@@ -3250,22 +3332,6 @@
 				"s_OkeriR0dtFc"
 			],
 			"interactivity": 2
-		},
-		"q-CKIAczEi.js": {
-			"size": 480,
-			"total": 51290,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BIkpb8UN.js",
-				"q-CM1VqzKo.js",
-				"q-h3tatXE8.js"
-			],
-			"origins": [
-				"src/helpers/use-shared.ts"
-			],
-			"interactivity": 0
 		},
 		"q-CkicOR8Q.js": {
 			"size": 911,
@@ -3341,20 +3407,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-CMSWOk1e.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BDvk7DZP.js"
-			],
-			"origins": [
-				"src/components/feature/tdd-common-pattern-nr.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-Cn4U4p3H.js": {
 			"size": 913,
 			"total": 152672,
@@ -3370,6 +3422,35 @@
 			],
 			"interactivity": 2
 		},
+		"q-CN6pWNyh.js": {
+			"size": 672,
+			"total": 109785,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-D_SN0Ap4.js"
+			],
+			"origins": [
+				"src/components/home/cell.tsx_cell_component_R3RKn2GS0x4.js"
+			],
+			"symbols": [
+				"s_R3RKn2GS0x4"
+			],
+			"interactivity": 2
+		},
+		"q-CNHAFeM8.js": {
+			"size": 276,
+			"total": 51086,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-CClxk69W.js"
+			],
+			"origins": [
+				"src/routes/lte-nr-dc/index.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-CNic9x66.js": {
 			"size": 926,
 			"total": 152685,
@@ -3382,6 +3463,21 @@
 			],
 			"symbols": [
 				"s_chGu77yq0mg"
+			],
+			"interactivity": 2
+		},
+		"q-CnwQzZkJ.js": {
+			"size": 163,
+			"total": 101961,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Ru99omnY.js"
+			],
+			"origins": [
+				"src/routes/wifi/index.tsx_wifi_component_ntJb0jBRnUc.js"
+			],
+			"symbols": [
+				"s_ntJb0jBRnUc"
 			],
 			"interactivity": 2
 		},
@@ -3414,6 +3510,20 @@
 				"s_mXe919U1Svg"
 			],
 			"interactivity": 2
+		},
+		"q-COPhsanA.js": {
+			"size": 178,
+			"total": 50988,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-Ciwj-gQZ.js"
+			],
+			"origins": [
+				"src/components/feature/share-button.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-COUaus2o.js": {
 			"size": 924,
@@ -3655,35 +3765,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-CRWNtLFU.js": {
-			"size": 275,
-			"total": 51085,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-UlpLFhE9.js"
-			],
-			"origins": [
-				"src/routes/index.tsx"
-			],
-			"interactivity": 0
-		},
-		"q-CsnrCkM1.js": {
-			"size": 1169,
-			"total": 60381,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BreuFy9L.js"
-			],
-			"origins": [
-				"src/components/feature/layer-nr.tsx_layer_nr_component_useVisibleTask_DOms0wi9oOM.js"
-			],
-			"symbols": [
-				"s_DOms0wi9oOM"
-			],
-			"interactivity": 3
-		},
 		"q-CsPlYsod.js": {
 			"size": 1281,
 			"total": 153040,
@@ -3789,26 +3870,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-CtngZrci.js": {
-			"size": 1772,
-			"total": 213362,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-BMPLPFFC.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/bandwidth-lte.tsx_bandwidth_lte_component_YzFijexl58I.js",
-				"src/components/feature/bandwidth-lte.tsx_bandwidth_lte_component_useTask_ickQXG7XtZA.js"
-			],
-			"symbols": [
-				"s_ickQXG7XtZA",
-				"s_YzFijexl58I"
-			],
-			"interactivity": 3
-		},
 		"q-CU29V9Ps.js": {
 			"size": 943,
 			"total": 152702,
@@ -3839,19 +3900,53 @@
 			],
 			"interactivity": 2
 		},
-		"q-CV_S_Nab.js": {
-			"size": 165,
-			"total": 50975,
+		"q-Cu4Bmdbi.js": {
+			"size": 369,
+			"total": 71757,
 			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BBInxoqi.js"
+				"q-B7k-C1N6.js",
+				"q-BU_qF-TE.js"
 			],
 			"origins": [
-				"src/components/router-head/router-head.tsx"
+				"src/helpers/use-shared.ts_useShareLoad_useVisibleTask_zJ70OP54MoY.js"
 			],
-			"interactivity": 0
+			"symbols": [
+				"s_zJ70OP54MoY"
+			],
+			"interactivity": 3
+		},
+		"q-CUwywKKs.js": {
+			"size": 3071,
+			"total": 380650,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BRWmK6vF.js",
+				"q-BtELKaQY.js",
+				"q-BU_qF-TE.js",
+				"q-BziK7CRd.js",
+				"q-COPhsanA.js",
+				"q-DCXmNIMn.js",
+				"q-DwViCSE2.js"
+			],
+			"origins": [
+				"src/components/form/form-wifi.tsx_form_wifi_component_Fragment_div_div_Button_onClick_3BmKLAYT0RE.js",
+				"src/components/form/form-wifi.tsx_form_wifi_component_Fragment_div_div_LayerWifi_onDelete_BgLNDx9HQao.js",
+				"src/components/form/form-wifi.tsx_form_wifi_component_add_fjDq40txrE0.js",
+				"src/components/form/form-wifi.tsx_form_wifi_component_nxDlKGExwqs.js",
+				"src/components/form/form-wifi.tsx_form_wifi_component_remove_tHApMH62jWA.js",
+				"src/components/form/form-wifi.tsx_form_wifi_component_totalSpeed_useComputed_0Pmi8ElZ0mo.js",
+				"src/components/form/form-wifi.tsx_form_wifi_component_useShareLoad_regdmY3rzXA.js"
+			],
+			"symbols": [
+				"s_0Pmi8ElZ0mo",
+				"s_3BmKLAYT0RE",
+				"s_BgLNDx9HQao",
+				"s_fjDq40txrE0",
+				"s_nxDlKGExwqs",
+				"s_regdmY3rzXA",
+				"s_tHApMH62jWA"
+			],
+			"interactivity": 5
 		},
 		"q-CVfSyTO1.js": {
 			"size": 863,
@@ -3958,21 +4053,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-CX792PWG.js": {
-			"size": 163,
-			"total": 101961,
-			"imports": [
-				"q-9ebJMI8t.js",
-				"q-B7k-C1N6.js"
-			],
-			"origins": [
-				"src/routes/nr/index.tsx_nr_component_n2w4cj2dM6E.js"
-			],
-			"symbols": [
-				"s_n2w4cj2dM6E"
-			],
-			"interactivity": 2
-		},
 		"q-CxfLalz9.js": {
 			"size": 1169,
 			"total": 152928,
@@ -3988,20 +4068,25 @@
 			],
 			"interactivity": 2
 		},
-		"q-Cy-6c1O_.js": {
-			"size": 361,
-			"total": 102146,
+		"q-Cxr8Hz4K.js": {
+			"size": 1163,
+			"total": 154251,
 			"imports": [
 				"q-B7k-C1N6.js",
-				"q-Dm4kQXmT.js"
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
 			],
 			"origins": [
-				"src/routes/layout.tsx_layout_component_VKFlAWJuVm8.js"
+				"src/components/feature/wifi/mimo-wifi.tsx_mimo_wifi_component_m7T4ZbxdfD8.js",
+				"src/components/feature/wifi/mimo-wifi.tsx_mimo_wifi_component_mimoOptions_useComputed_bDT0o6NoNvE.js",
+				"src/components/feature/wifi/mimo-wifi.tsx_mimo_wifi_component_useTask_N0SLv5uHmPE.js"
 			],
 			"symbols": [
-				"s_VKFlAWJuVm8"
+				"s_bDT0o6NoNvE",
+				"s_m7T4ZbxdfD8",
+				"s_N0SLv5uHmPE"
 			],
-			"interactivity": 2
+			"interactivity": 3
 		},
 		"q-CYBzuZFS.js": {
 			"size": 934,
@@ -4017,24 +4102,6 @@
 				"s_jC02h1vQVeE"
 			],
 			"interactivity": 2
-		},
-		"q-CYFJLo8i.js": {
-			"size": 7493,
-			"total": 58303,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BE7HiEuJ.js",
-				"q-BihhsMc7.js",
-				"q-DKnmp757.js",
-				"q-fBZITuFq.js"
-			],
-			"origins": [
-				"@qwik-city-sw-register",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs"
-			],
-			"interactivity": 0
 		},
 		"q-cyi0fP6j.js": {
 			"size": 890,
@@ -4066,6 +4133,21 @@
 			],
 			"interactivity": 2
 		},
+		"q-Cyn8lRlX.js": {
+			"size": 361,
+			"total": 102146,
+			"imports": [
+				"q-133AJ_gN.js",
+				"q-B7k-C1N6.js"
+			],
+			"origins": [
+				"src/routes/layout.tsx_layout_component_VKFlAWJuVm8.js"
+			],
+			"symbols": [
+				"s_VKFlAWJuVm8"
+			],
+			"interactivity": 2
+		},
 		"q-CZiFUUGB.js": {
 			"size": 985,
 			"total": 152744,
@@ -4080,28 +4162,6 @@
 				"s_X1fTRvxlS7g"
 			],
 			"interactivity": 2
-		},
-		"q-D-NotZPi.js": {
-			"size": 457,
-			"total": 51267,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BwfsgMQf.js",
-				"q-CtngZrci.js",
-				"q-D1elMmTX.js",
-				"q-FgK-_jQ4.js",
-				"q-ttWEVfvJ.js"
-			],
-			"origins": [
-				"src/components/feature/aggregate-lte.tsx",
-				"src/components/feature/bandwidth-lte.tsx",
-				"src/components/feature/duplex-lte.tsx",
-				"src/components/feature/modulation-lte.tsx",
-				"src/components/feature/tdd-ratio-lte.tsx"
-			],
-			"interactivity": 0
 		},
 		"q-D0CMYg7o.js": {
 			"size": 921,
@@ -4150,21 +4210,6 @@
 			],
 			"interactivity": 3
 		},
-		"q-D34HGNqW.js": {
-			"size": 163,
-			"total": 101948,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-D8sNHc8p.js"
-			],
-			"origins": [
-				"src/routes/lte-nr-dc/index.tsx_lte_nr_dc_component_sK8cPdBocI0.js"
-			],
-			"symbols": [
-				"s_sK8cPdBocI0"
-			],
-			"interactivity": 2
-		},
 		"q-D5_HUc_g.js": {
 			"size": 924,
 			"total": 152683,
@@ -4194,34 +4239,6 @@
 				"s_28B2O2bGNcM"
 			],
 			"interactivity": 2
-		},
-		"q-D5zci8Hf.js": {
-			"size": 282,
-			"total": 51092,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-Bza5RN9S.js"
-			],
-			"origins": [
-				"src/routes/wifi/index.tsx"
-			],
-			"interactivity": 0
-		},
-		"q-D6Agxe2P.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-RsN7pW8m.js"
-			],
-			"origins": [
-				"src/components/feature/layer-nr.tsx"
-			],
-			"interactivity": 0
 		},
 		"q-D6XtvBtL.js": {
 			"size": 967,
@@ -4317,43 +4334,34 @@
 			],
 			"interactivity": 2
 		},
-		"q-D8sNHc8p.js": {
+		"q-D8qEcDDF.js": {
+			"size": 163,
+			"total": 101948,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Dj7aSoOe.js"
+			],
+			"origins": [
+				"src/routes/index.tsx_routes_component_B0lqk5IDDy4.js"
+			],
+			"symbols": [
+				"s_B0lqk5IDDy4"
+			],
+			"interactivity": 2
+		},
+		"q-D95GGYoI.js": {
 			"size": 165,
 			"total": 50975,
 			"imports": [
 				"q-B7k-C1N6.js"
 			],
 			"dynamicImports": [
-				"q-DxE3owuB.js"
+				"q-Dh842LbB.js"
 			],
 			"origins": [
-				"src/components/form/form-lte-nr-dc.tsx"
+				"src/components/feature/dmrs.tsx"
 			],
 			"interactivity": 0
-		},
-		"q-D91UGfPG.js": {
-			"size": 3242,
-			"total": 159414,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BjQvoYco.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js",
-				"q-jdLIncTL.js"
-			],
-			"origins": [
-				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_ljgMBwhI1go.js",
-				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_mcsIndexes_useComputed_pmme03TUbM0.js",
-				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_modulationOptions_useComputed_Y205wYn76UA.js",
-				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_useTask_MCO1NIJLTPU.js"
-			],
-			"symbols": [
-				"s_ljgMBwhI1go",
-				"s_MCO1NIJLTPU",
-				"s_pmme03TUbM0",
-				"s_Y205wYn76UA"
-			],
-			"interactivity": 3
 		},
 		"q-D9eC-Scv.js": {
 			"size": 929,
@@ -4400,6 +4408,24 @@
 			],
 			"interactivity": 2
 		},
+		"q-D_SN0Ap4.js": {
+			"size": 7493,
+			"total": 58303,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-BihhsMc7.js",
+				"q-BiQrbUQi.js",
+				"q-DY5_hbPp.js",
+				"q-TX04ag5r.js"
+			],
+			"origins": [
+				"@qwik-city-sw-register",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs"
+			],
+			"interactivity": 0
+		},
 		"q-D_X3cCXW.js": {
 			"size": 931,
 			"total": 152690,
@@ -4414,6 +4440,25 @@
 				"s_sYrTtBbZosM"
 			],
 			"interactivity": 2
+		},
+		"q-DAoMX9WW.js": {
+			"size": 2485,
+			"total": 206548,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Bm5NOPyE.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
+			],
+			"origins": [
+				"src/components/feature/tdd-common-pattern-nr.tsx_tdd_common_pattern_nr_component_FrTSgj3HbX8.js",
+				"src/components/feature/tdd-common-pattern-nr.tsx_tdd_common_pattern_nr_component_useTask_dPiencF2kJQ.js"
+			],
+			"symbols": [
+				"s_dPiencF2kJQ",
+				"s_FrTSgj3HbX8"
+			],
+			"interactivity": 3
 		},
 		"q-Dbfj-iwH.js": {
 			"size": 863,
@@ -4460,6 +4505,34 @@
 			],
 			"interactivity": 2
 		},
+		"q-DCXmNIMn.js": {
+			"size": 178,
+			"total": 50988,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-Bk-UNHsY.js"
+			],
+			"origins": [
+				"src/components/feature/wifi/layer-wifi.tsx"
+			],
+			"interactivity": 0
+		},
+		"q-DcyIZMZo.js": {
+			"size": 178,
+			"total": 50988,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-SKLxRx65.js"
+			],
+			"origins": [
+				"src/components/form/form-nr.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-DDb1koOT.js": {
 			"size": 940,
 			"total": 152699,
@@ -4487,6 +4560,22 @@
 			],
 			"symbols": [
 				"s_bkmueLlRcI0"
+			],
+			"interactivity": 2
+		},
+		"q-DDfF0OmU.js": {
+			"size": 854,
+			"total": 161131,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BDXOi9vy.js",
+				"q-Bs0yuIxJ.js"
+			],
+			"origins": [
+				"src/components/feature/throughtput.tsx_throughtput_component_Hi300vX0208.js"
+			],
+			"symbols": [
+				"s_Hi300vX0208"
 			],
 			"interactivity": 2
 		},
@@ -4534,26 +4623,6 @@
 				"s_nwI0xnVijt0"
 			],
 			"interactivity": 2
-		},
-		"q-Deq2cQTe.js": {
-			"size": 1929,
-			"total": 214394,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-BreuFy9L.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/dmrs.tsx_dmrs_component_4C4507Ib1Gk.js",
-				"src/components/feature/dmrs.tsx_dmrs_component_useTask_ZSCqUcGMQyU.js"
-			],
-			"symbols": [
-				"s_4C4507Ib1Gk",
-				"s_ZSCqUcGMQyU"
-			],
-			"interactivity": 3
 		},
 		"q-DEyVgQFU.js": {
 			"size": 1024,
@@ -4615,19 +4684,25 @@
 			],
 			"interactivity": 2
 		},
-		"q-DHhTLPu3.js": {
-			"size": 276,
-			"total": 51086,
+		"q-Dh842LbB.js": {
+			"size": 1929,
+			"total": 214510,
 			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-D34HGNqW.js"
+				"q-B7k-C1N6.js",
+				"q-Bm5NOPyE.js",
+				"q-Bs0yuIxJ.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
 			],
 			"origins": [
-				"src/routes/lte-nr-dc/index.tsx"
+				"src/components/feature/dmrs.tsx_dmrs_component_4C4507Ib1Gk.js",
+				"src/components/feature/dmrs.tsx_dmrs_component_useTask_ZSCqUcGMQyU.js"
 			],
-			"interactivity": 0
+			"symbols": [
+				"s_4C4507Ib1Gk",
+				"s_ZSCqUcGMQyU"
+			],
+			"interactivity": 3
 		},
 		"q-Dhpvvq4c.js": {
 			"size": 942,
@@ -4688,51 +4763,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-DIlbxHpY.js": {
-			"size": 2876,
-			"total": 215341,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-BreuFy9L.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_bandwidthOptions_useComputed_7avQLdffCsQ.js",
-				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_cpGhohSMYfA.js",
-				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_prbLabel_fWXG00aDdgk.js",
-				"src/components/feature/bandwidth-nr.tsx_bandwidth_nr_component_useTask_zfiApzwN7f4.js"
-			],
-			"symbols": [
-				"s_7avQLdffCsQ",
-				"s_cpGhohSMYfA",
-				"s_fWXG00aDdgk",
-				"s_zfiApzwN7f4"
-			],
-			"interactivity": 3
-		},
-		"q-DIPA0XMi.js": {
-			"size": 2740,
-			"total": 266180,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-BreuFy9L.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js",
-				"q-t93XY4dc.js"
-			],
-			"origins": [
-				"src/components/feature/overhead-nr.tsx_overhead_nr_component_SPf9NUsIIwY.js",
-				"src/components/feature/overhead-nr.tsx_overhead_nr_component_useTask_8kJDd9UcCmA.js"
-			],
-			"symbols": [
-				"s_8kJDd9UcCmA",
-				"s_SPf9NUsIIwY"
-			],
-			"interactivity": 3
-		},
 		"q-DIvq_tfT.js": {
 			"size": 844,
 			"total": 152603,
@@ -4747,6 +4777,20 @@
 				"s_P8YbQt0c6iI"
 			],
 			"interactivity": 2
+		},
+		"q-Dj7aSoOe.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-DN9va7b_.js"
+			],
+			"origins": [
+				"src/components/home/home.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-DJbDnofh.js": {
 			"size": 911,
@@ -4793,59 +4837,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-DkMh0MYB.js": {
-			"size": 4142,
-			"total": 389994,
-			"imports": [
-				"q-B0_bwtPj.js",
-				"q-B7k-C1N6.js",
-				"q-BOOObn0t.js",
-				"q-BreuFy9L.js",
-				"q-BRWmK6vF.js",
-				"q-BtELKaQY.js",
-				"q-BUyedwN_.js",
-				"q-CKIAczEi.js",
-				"q-D6Agxe2P.js"
-			],
-			"origins": [
-				"src/components/form/form-nr.tsx_form_nr_component_Fragment_div_div_Button_onClick_m0Q46r6O0ao.js",
-				"src/components/form/form-nr.tsx_form_nr_component_Fragment_div_div_LayerNr_onDelete_C4tqCreulgA.js",
-				"src/components/form/form-nr.tsx_form_nr_component_J8JfRPHsz5c.js",
-				"src/components/form/form-nr.tsx_form_nr_component_add_RrTCiyyPUFU.js",
-				"src/components/form/form-nr.tsx_form_nr_component_remove_cOSaTbAENsU.js",
-				"src/components/form/form-nr.tsx_form_nr_component_totalSpeed_useComputed_MSNMudOAWRk.js",
-				"src/components/form/form-nr.tsx_form_nr_component_txReduction_useComputed_KjKRImMDZEg.js",
-				"src/components/form/form-nr.tsx_form_nr_component_useShareLoad_nBEjZIVoL0I.js",
-				"src/components/form/form-nr.tsx_form_nr_component_useTask_nrm0vjMV2Kk.js"
-			],
-			"symbols": [
-				"s_C4tqCreulgA",
-				"s_cOSaTbAENsU",
-				"s_J8JfRPHsz5c",
-				"s_KjKRImMDZEg",
-				"s_m0Q46r6O0ao",
-				"s_MSNMudOAWRk",
-				"s_nBEjZIVoL0I",
-				"s_nrm0vjMV2Kk",
-				"s_RrTCiyyPUFU"
-			],
-			"interactivity": 5
-		},
-		"q-DKnmp757.js": {
-			"size": 958,
-			"total": 110071,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_RouterOutlet_component_ScE8eseirUA.js"
-			],
-			"symbols": [
-				"s_ScE8eseirUA"
-			],
-			"interactivity": 2
-		},
 		"q-Dktmajvo.js": {
 			"size": 872,
 			"total": 152631,
@@ -4860,6 +4851,28 @@
 				"s_03YMZ5MVU5g"
 			],
 			"interactivity": 2
+		},
+		"q-DkyzpxSN.js": {
+			"size": 457,
+			"total": 51267,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-B_CQJfsQ.js",
+				"q-D1elMmTX.js",
+				"q-Dv6YRXna.js",
+				"q-FgK-_jQ4.js",
+				"q-RzsQ68n5.js"
+			],
+			"origins": [
+				"src/components/feature/aggregate-lte.tsx",
+				"src/components/feature/bandwidth-lte.tsx",
+				"src/components/feature/duplex-lte.tsx",
+				"src/components/feature/modulation-lte.tsx",
+				"src/components/feature/tdd-ratio-lte.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-Dla69MJp.js": {
 			"size": 920,
@@ -4906,20 +4919,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-Dm4kQXmT.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-CgtklRny.js"
-			],
-			"origins": [
-				"src/components/header/header.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-Dm8RTbXj.js": {
 			"size": 1086,
 			"total": 152845,
@@ -4950,6 +4949,20 @@
 			],
 			"interactivity": 2
 		},
+		"q-DMedcaog.js": {
+			"size": 275,
+			"total": 51085,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-D8qEcDDF.js"
+			],
+			"origins": [
+				"src/routes/index.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-DMQWDEGA.js": {
 			"size": 1045,
 			"total": 152804,
@@ -4962,6 +4975,22 @@
 			],
 			"symbols": [
 				"s_EeviE7a2yio"
+			],
+			"interactivity": 2
+		},
+		"q-DN9va7b_.js": {
+			"size": 911,
+			"total": 153671,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BtELKaQY.js",
+				"q-C2MleMn_.js"
+			],
+			"origins": [
+				"src/components/home/home.tsx_home_component_5500eXE9X70.js"
+			],
+			"symbols": [
+				"s_5500eXE9X70"
 			],
 			"interactivity": 2
 		},
@@ -4980,19 +5009,26 @@
 			],
 			"interactivity": 2
 		},
-		"q-Dp9ZoZSS.js": {
-			"size": 274,
-			"total": 51084,
+		"q-Dow5N0CR.js": {
+			"size": 2895,
+			"total": 266451,
 			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-Cy-6c1O_.js"
+				"q-B7k-C1N6.js",
+				"q-Bm5NOPyE.js",
+				"q-bMQ5br0B.js",
+				"q-Bs0yuIxJ.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
 			],
 			"origins": [
-				"src/routes/layout.tsx"
+				"src/components/feature/tdd-ratio-nr.tsx_tdd_ratio_nr_component_SRWFC72LvAw.js",
+				"src/components/feature/tdd-ratio-nr.tsx_tdd_ratio_nr_component_useTask_0qC8ouqtvRM.js"
 			],
-			"interactivity": 0
+			"symbols": [
+				"s_0qC8ouqtvRM",
+				"s_SRWFC72LvAw"
+			],
+			"interactivity": 3
 		},
 		"q-DphKxo_a.js": {
 			"size": 998,
@@ -5039,6 +5075,20 @@
 			],
 			"interactivity": 2
 		},
+		"q-DqBy0qDv.js": {
+			"size": 270,
+			"total": 51080,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-xGhTHxLB.js"
+			],
+			"origins": [
+				"src/routes/nr/index.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-DQVpqnOM.js": {
 			"size": 1034,
 			"total": 152793,
@@ -5066,6 +5116,23 @@
 			],
 			"symbols": [
 				"s_1XvEhyvf00g"
+			],
+			"interactivity": 2
+		},
+		"q-Dre-ZJtB.js": {
+			"size": 1364,
+			"total": 262414,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BBrA-nj9.js",
+				"q-BDXOi9vy.js",
+				"q-D_SN0Ap4.js"
+			],
+			"origins": [
+				"src/components/header/header.tsx_header_component_MMTj0J2JmqU.js"
+			],
+			"symbols": [
+				"s_MMTj0J2JmqU"
 			],
 			"interactivity": 2
 		},
@@ -5174,6 +5241,31 @@
 			],
 			"interactivity": 2
 		},
+		"q-Dv6YRXna.js": {
+			"size": 3405,
+			"total": 164020,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-BMPLPFFC.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
+			],
+			"origins": [
+				"src/components/feature/modulation-lte.tsx_modulation_lte_component_GRy0ThN0PIE.js",
+				"src/components/feature/modulation-lte.tsx_modulation_lte_component_mcsIndexes_useComputed_77xPVIUvGy0.js",
+				"src/components/feature/modulation-lte.tsx_modulation_lte_component_mcsTables_useComputed_WxbvueHZ36U.js",
+				"src/components/feature/modulation-lte.tsx_modulation_lte_component_modulationOptions_useComputed_gIlmzO0Ut0g.js",
+				"src/components/feature/modulation-lte.tsx_modulation_lte_component_useTask_E09bNMLPLtM.js"
+			],
+			"symbols": [
+				"s_77xPVIUvGy0",
+				"s_E09bNMLPLtM",
+				"s_gIlmzO0Ut0g",
+				"s_GRy0ThN0PIE",
+				"s_WxbvueHZ36U"
+			],
+			"interactivity": 3
+		},
 		"q-DVGQLnMu.js": {
 			"size": 885,
 			"total": 152644,
@@ -5188,6 +5280,39 @@
 				"s_hBoW8EpUmGU"
 			],
 			"interactivity": 2
+		},
+		"q-DvLGnQdU.js": {
+			"size": 3068,
+			"total": 380634,
+			"imports": [
+				"q-657OsFd3.js",
+				"q-B7k-C1N6.js",
+				"q-BRWmK6vF.js",
+				"q-BtELKaQY.js",
+				"q-BU_qF-TE.js",
+				"q-BziK7CRd.js",
+				"q-COPhsanA.js",
+				"q-mBlPmdPH.js"
+			],
+			"origins": [
+				"src/components/form/form-lte.tsx_form_lte_component_Fragment_div_div_Button_onClick_ZiQqx7IE5q8.js",
+				"src/components/form/form-lte.tsx_form_lte_component_Fragment_div_div_LayerLte_onDelete_gREYbe36g2U.js",
+				"src/components/form/form-lte.tsx_form_lte_component_XPw6bitpRKA.js",
+				"src/components/form/form-lte.tsx_form_lte_component_add_qYtNOi7V4U4.js",
+				"src/components/form/form-lte.tsx_form_lte_component_remove_5Us9txrcsaA.js",
+				"src/components/form/form-lte.tsx_form_lte_component_totalSpeed_useComputed_Ta6VG6Fd53s.js",
+				"src/components/form/form-lte.tsx_form_lte_component_useShareLoad_6kFX5rXyKE4.js"
+			],
+			"symbols": [
+				"s_5Us9txrcsaA",
+				"s_6kFX5rXyKE4",
+				"s_gREYbe36g2U",
+				"s_qYtNOi7V4U4",
+				"s_Ta6VG6Fd53s",
+				"s_XPw6bitpRKA",
+				"s_ZiQqx7IE5q8"
+			],
+			"interactivity": 5
 		},
 		"q-DvLkvGl3.js": {
 			"size": 3751,
@@ -5280,77 +5405,6 @@
 			],
 			"interactivity": 0
 		},
-		"q-Dxc8dokr.js": {
-			"size": 4710,
-			"total": 217175,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-BreuFy9L.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js"
-			],
-			"origins": [
-				"src/components/feature/modulation-nr.tsx_modulation_nr_component_308KUYpmhME.js",
-				"src/components/feature/modulation-nr.tsx_modulation_nr_component_mcsIndexes_useComputed_duH44G97NGg.js",
-				"src/components/feature/modulation-nr.tsx_modulation_nr_component_mcsTables_useComputed_I0txglKxT9M.js",
-				"src/components/feature/modulation-nr.tsx_modulation_nr_component_modulationOptions_useComputed_XRaFyQxRrSw.js",
-				"src/components/feature/modulation-nr.tsx_modulation_nr_component_modulationOrderOptions_useComputed_aJJr0IG0n4o.js",
-				"src/components/feature/modulation-nr.tsx_modulation_nr_component_useTask_sdAUSnIP67Q.js"
-			],
-			"symbols": [
-				"s_308KUYpmhME",
-				"s_aJJr0IG0n4o",
-				"s_duH44G97NGg",
-				"s_I0txglKxT9M",
-				"s_sdAUSnIP67Q",
-				"s_XRaFyQxRrSw"
-			],
-			"interactivity": 3
-		},
-		"q-DxE3owuB.js": {
-			"size": 4765,
-			"total": 441592,
-			"imports": [
-				"q-B0_bwtPj.js",
-				"q-B7k-C1N6.js",
-				"q-BOOObn0t.js",
-				"q-BreuFy9L.js",
-				"q-BRWmK6vF.js",
-				"q-BtELKaQY.js",
-				"q-BUyedwN_.js",
-				"q-CKIAczEi.js",
-				"q-D6Agxe2P.js",
-				"q-DZwNI11-.js"
-			],
-			"origins": [
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_5am0JvvcBBg.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_1_nh0qlBNvgww.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_uWDA1AvkAc8.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerLte_onDelete_l8VDk5XFkic.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerNr_onDelete_LjVMcIrKeHw.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_add_vL0u6snlp4w.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_remove_5QycZ7G03g4.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_totalSpeed_useComputed_0FwqaXYTokM.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_txReduction_useComputed_JDbcXe0cqw0.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_useShareLoad_705U5lcWkZY.js",
-				"src/components/form/form-lte-nr-dc.tsx_form_lte_nr_dc_component_useTask_9rPo3VJslcw.js"
-			],
-			"symbols": [
-				"s_0FwqaXYTokM",
-				"s_5am0JvvcBBg",
-				"s_5QycZ7G03g4",
-				"s_705U5lcWkZY",
-				"s_9rPo3VJslcw",
-				"s_JDbcXe0cqw0",
-				"s_l8VDk5XFkic",
-				"s_LjVMcIrKeHw",
-				"s_nh0qlBNvgww",
-				"s_uWDA1AvkAc8",
-				"s_vL0u6snlp4w"
-			],
-			"interactivity": 5
-		},
 		"q-DXjRRXGO.js": {
 			"size": 924,
 			"total": 102722,
@@ -5410,6 +5464,21 @@
 			],
 			"symbols": [
 				"s_wFt9KQTkon0"
+			],
+			"interactivity": 2
+		},
+		"q-DY5_hbPp.js": {
+			"size": 958,
+			"total": 110071,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-D_SN0Ap4.js"
+			],
+			"origins": [
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_RouterOutlet_component_ScE8eseirUA.js"
+			],
+			"symbols": [
+				"s_ScE8eseirUA"
 			],
 			"interactivity": 2
 		},
@@ -5504,20 +5573,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-DZwNI11-.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-ChqpWPAq.js"
-			],
-			"origins": [
-				"src/components/feature/layer-lte.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-E0dxCCw7.js": {
 			"size": 1200,
 			"total": 152959,
@@ -5593,27 +5648,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-EG24tPyb.js": {
-			"size": 2862,
-			"total": 266302,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-BreuFy9L.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js",
-				"q-CMSWOk1e.js"
-			],
-			"origins": [
-				"src/components/feature/tdd-ratio-nr.tsx_tdd_ratio_nr_component_SRWFC72LvAw.js",
-				"src/components/feature/tdd-ratio-nr.tsx_tdd_ratio_nr_component_useTask_0qC8ouqtvRM.js"
-			],
-			"symbols": [
-				"s_0qC8ouqtvRM",
-				"s_SRWFC72LvAw"
-			],
-			"interactivity": 3
-		},
 		"q-EV3kDd-8.js": {
 			"size": 867,
 			"total": 152626,
@@ -5628,30 +5662,6 @@
 				"s_je0E9s7UJh0"
 			],
 			"interactivity": 2
-		},
-		"q-fBZITuFq.js": {
-			"size": 6999,
-			"total": 116624,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BPchKi5R.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_goto_aww2BzpANGM.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_p1yCGpFL1xE.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_registerPreventNav_qGVD1Sz413o.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_useStyles_K4gvalEGCME.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_useTask_Ysfvd0zsHZc.js"
-			],
-			"symbols": [
-				"s_aww2BzpANGM",
-				"s_K4gvalEGCME",
-				"s_p1yCGpFL1xE",
-				"s_qGVD1Sz413o",
-				"s_Ysfvd0zsHZc"
-			],
-			"interactivity": 3
 		},
 		"q-FDleQOkK.js": {
 			"size": 932,
@@ -5713,22 +5723,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-GHkwAMjx.js": {
-			"size": 911,
-			"total": 153671,
-			"imports": [
-				"q-6OgUu3Ko.js",
-				"q-B7k-C1N6.js",
-				"q-BtELKaQY.js"
-			],
-			"origins": [
-				"src/components/home/home.tsx_home_component_5500eXE9X70.js"
-			],
-			"symbols": [
-				"s_5500eXE9X70"
-			],
-			"interactivity": 2
-		},
 		"q-gr-qaSNv.js": {
 			"size": 947,
 			"total": 152706,
@@ -5744,21 +5738,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-h3tatXE8.js": {
-			"size": 369,
-			"total": 71641,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-BUyedwN_.js"
-			],
-			"origins": [
-				"src/helpers/use-shared.ts_useShareLoad_useVisibleTask_zJ70OP54MoY.js"
-			],
-			"symbols": [
-				"s_zJ70OP54MoY"
-			],
-			"interactivity": 3
-		},
 		"q-hyXoRIBm.js": {
 			"size": 867,
 			"total": 152626,
@@ -5773,6 +5752,37 @@
 				"s_7JkgZ95cf3E"
 			],
 			"interactivity": 2
+		},
+		"q-i70AmHaX.js": {
+			"size": 3844,
+			"total": 411098,
+			"imports": [
+				"q-657OsFd3.js",
+				"q-B7k-C1N6.js",
+				"q-BDXOi9vy.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js",
+				"q-CI5OBO-0.js",
+				"q-DkyzpxSN.js"
+			],
+			"dynamicImports": [
+				"q-DE0nDvas.js"
+			],
+			"origins": [
+				"src/components/feature/layer-lte.tsx_layer_lte_component_N7GgnYKEqrc.js",
+				"src/components/feature/layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick_1_y87PS054qdo.js",
+				"src/components/feature/layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick_7CqhMfmbEYI.js",
+				"src/components/feature/layer-lte.tsx_layer_lte_component_showTDD_useComputed_lWs4GD6fRQM.js",
+				"src/components/feature/layer-lte.tsx_layer_lte_component_showUl_useComputed_EXdr5YhyGFI.js"
+			],
+			"symbols": [
+				"s_7CqhMfmbEYI",
+				"s_EXdr5YhyGFI",
+				"s_lWs4GD6fRQM",
+				"s_N7GgnYKEqrc",
+				"s_y87PS054qdo"
+			],
+			"interactivity": 5
 		},
 		"q-idBf2frG.js": {
 			"size": 1025,
@@ -5819,20 +5829,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-J2QMoHr7.js": {
-			"size": 178,
-			"total": 50988,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-sztiQgxG.js"
-			],
-			"origins": [
-				"src/components/form/form-lte.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-j8mC4JSD.js": {
 			"size": 991,
 			"total": 152750,
@@ -5848,20 +5844,40 @@
 			],
 			"interactivity": 2
 		},
-		"q-j_3oAfdF.js": {
-			"size": 163,
-			"total": 101961,
+		"q-JB9GQE0x.js": {
+			"size": 6288,
+			"total": 413755,
 			"imports": [
+				"q-657OsFd3.js",
 				"q-B7k-C1N6.js",
-				"q-J2QMoHr7.js"
+				"q-BDXOi9vy.js",
+				"q-BsLUrK7v.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js",
+				"q-CI5OBO-0.js"
+			],
+			"dynamicImports": [
+				"q-BJPMIqkr.js"
 			],
 			"origins": [
-				"src/routes/lte/index.tsx_lte_component_OGFqwBSaYNk.js"
+				"src/components/feature/layer-nr.tsx_layer_nr_component_9mLv3ZTnxuc.js",
+				"src/components/feature/layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_1_0U0s58N0zQU.js",
+				"src/components/feature/layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_AQMmaDmZOSM.js",
+				"src/components/feature/layer-nr.tsx_layer_nr_component_mimoUlOptions_useComputed_NET40GHg4dg.js",
+				"src/components/feature/layer-nr.tsx_layer_nr_component_showDl_useComputed_WuMdOEkoql0.js",
+				"src/components/feature/layer-nr.tsx_layer_nr_component_showTDD_useComputed_WvNenEQw0iE.js",
+				"src/components/feature/layer-nr.tsx_layer_nr_component_showUl_useComputed_CubkyFxVlm4.js"
 			],
 			"symbols": [
-				"s_OGFqwBSaYNk"
+				"s_0U0s58N0zQU",
+				"s_9mLv3ZTnxuc",
+				"s_AQMmaDmZOSM",
+				"s_CubkyFxVlm4",
+				"s_NET40GHg4dg",
+				"s_WuMdOEkoql0",
+				"s_WvNenEQw0iE"
 			],
-			"interactivity": 2
+			"interactivity": 5
 		},
 		"q-jdLIncTL.js": {
 			"size": 1381,
@@ -5885,21 +5901,6 @@
 				"s_bAOeUvqORYM"
 			],
 			"interactivity": 2
-		},
-		"q-JzbniBt3.js": {
-			"size": 171,
-			"total": 50981,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-BX5ChZP8.js"
-			],
-			"origins": [
-				"src/global.css",
-				"src/root.tsx"
-			],
-			"interactivity": 0
 		},
 		"q-k_rdwpLO.js": {
 			"size": 925,
@@ -5948,25 +5949,21 @@
 			],
 			"interactivity": 2
 		},
-		"q-LIT-6h6N.js": {
-			"size": 2008,
-			"total": 124255,
+		"q-LdeGQNQc.js": {
+			"size": 829,
+			"total": 110333,
 			"imports": [
 				"q-B7k-C1N6.js",
-				"q-BRWmK6vF.js",
-				"q-BUyedwN_.js"
+				"q-D_SN0Ap4.js",
+				"q-DW2Ho15Z.js"
 			],
 			"origins": [
-				"src/components/feature/share-button.tsx_share_button_component_Fragment_Button_onClick_GqEpzGcPZuQ.js",
-				"src/components/feature/share-button.tsx_share_button_component_Za6mKv5x8hA.js",
-				"src/components/feature/share-button.tsx_share_button_component_useTask_jKQvzWNRUpk.js"
+				"src/components/router-head/router-head.tsx_RouterHead_component_0vphQYqOdZI.js"
 			],
 			"symbols": [
-				"s_GqEpzGcPZuQ",
-				"s_jKQvzWNRUpk",
-				"s_Za6mKv5x8hA"
+				"s_0vphQYqOdZI"
 			],
-			"interactivity": 5
+			"interactivity": 2
 		},
 		"q-LO6IumcS.js": {
 			"size": 910,
@@ -5996,6 +5993,20 @@
 				"s_26Zk9LevwR4"
 			],
 			"interactivity": 3
+		},
+		"q-mBlPmdPH.js": {
+			"size": 165,
+			"total": 50975,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-i70AmHaX.js"
+			],
+			"origins": [
+				"src/components/feature/layer-lte.tsx"
+			],
+			"interactivity": 0
 		},
 		"q-MKolGBUo.js": {
 			"size": 1029,
@@ -6063,6 +6074,21 @@
 				"s_RVTKdZ5orGo"
 			],
 			"interactivity": 2
+		},
+		"q-nu5h7nqa.js": {
+			"size": 1305,
+			"total": 110418,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-D_SN0Ap4.js"
+			],
+			"origins": [
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_serverQrl_rpc_WfTOxT4IrdA.js"
+			],
+			"symbols": [
+				"s_WfTOxT4IrdA"
+			],
+			"interactivity": 1
 		},
 		"q-oCKwhVNE.js": {
 			"size": 909,
@@ -6199,40 +6225,19 @@
 			],
 			"interactivity": 2
 		},
-		"q-RsN7pW8m.js": {
-			"size": 6288,
-			"total": 413755,
+		"q-Ru99omnY.js": {
+			"size": 178,
+			"total": 50988,
 			"imports": [
-				"q-B0_bwtPj.js",
-				"q-B7k-C1N6.js",
-				"q-BDXOi9vy.js",
-				"q-C0ysQr2d.js",
-				"q-CI5OBO-0.js",
-				"q-CKIAczEi.js",
-				"q-z9Uw8dqa.js"
+				"q-B7k-C1N6.js"
 			],
 			"dynamicImports": [
-				"q-CsnrCkM1.js"
+				"q-CUwywKKs.js"
 			],
 			"origins": [
-				"src/components/feature/layer-nr.tsx_layer_nr_component_9mLv3ZTnxuc.js",
-				"src/components/feature/layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_1_0U0s58N0zQU.js",
-				"src/components/feature/layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_AQMmaDmZOSM.js",
-				"src/components/feature/layer-nr.tsx_layer_nr_component_mimoUlOptions_useComputed_NET40GHg4dg.js",
-				"src/components/feature/layer-nr.tsx_layer_nr_component_showDl_useComputed_WuMdOEkoql0.js",
-				"src/components/feature/layer-nr.tsx_layer_nr_component_showTDD_useComputed_WvNenEQw0iE.js",
-				"src/components/feature/layer-nr.tsx_layer_nr_component_showUl_useComputed_CubkyFxVlm4.js"
+				"src/components/form/form-wifi.tsx"
 			],
-			"symbols": [
-				"s_0U0s58N0zQU",
-				"s_9mLv3ZTnxuc",
-				"s_AQMmaDmZOSM",
-				"s_CubkyFxVlm4",
-				"s_NET40GHg4dg",
-				"s_WuMdOEkoql0",
-				"s_WvNenEQw0iE"
-			],
-			"interactivity": 5
+			"interactivity": 0
 		},
 		"q-RVp7FARA.js": {
 			"size": 1070,
@@ -6264,6 +6269,26 @@
 			],
 			"interactivity": 2
 		},
+		"q-RzsQ68n5.js": {
+			"size": 1772,
+			"total": 213362,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-Bm5NOPyE.js",
+				"q-BMPLPFFC.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js"
+			],
+			"origins": [
+				"src/components/feature/bandwidth-lte.tsx_bandwidth_lte_component_YzFijexl58I.js",
+				"src/components/feature/bandwidth-lte.tsx_bandwidth_lte_component_useTask_ickQXG7XtZA.js"
+			],
+			"symbols": [
+				"s_ickQXG7XtZA",
+				"s_YzFijexl58I"
+			],
+			"interactivity": 3
+		},
 		"q-sCPDtx54.js": {
 			"size": 913,
 			"total": 152672,
@@ -6278,6 +6303,46 @@
 				"s_wojUnIQBvU0"
 			],
 			"interactivity": 2
+		},
+		"q-SKLxRx65.js": {
+			"size": 4583,
+			"total": 390667,
+			"imports": [
+				"q-657OsFd3.js",
+				"q-B7k-C1N6.js",
+				"q-BRWmK6vF.js",
+				"q-Bs0yuIxJ.js",
+				"q-BtELKaQY.js",
+				"q-BU_qF-TE.js",
+				"q-BziK7CRd.js",
+				"q-CBR_kjR8.js",
+				"q-COPhsanA.js"
+			],
+			"origins": [
+				"src/components/form/form-nr.tsx_form_nr_component_Fragment_div_div_Button_onClick_m0Q46r6O0ao.js",
+				"src/components/form/form-nr.tsx_form_nr_component_Fragment_div_div_LayerNr_onDelete_C4tqCreulgA.js",
+				"src/components/form/form-nr.tsx_form_nr_component_J8JfRPHsz5c.js",
+				"src/components/form/form-nr.tsx_form_nr_component_add_RrTCiyyPUFU.js",
+				"src/components/form/form-nr.tsx_form_nr_component_remove_cOSaTbAENsU.js",
+				"src/components/form/form-nr.tsx_form_nr_component_totalSpeed_useComputed_MSNMudOAWRk.js",
+				"src/components/form/form-nr.tsx_form_nr_component_totalTxReduction_useComputed_S4KjNspZ9hQ.js",
+				"src/components/form/form-nr.tsx_form_nr_component_txReduction_useComputed_KjKRImMDZEg.js",
+				"src/components/form/form-nr.tsx_form_nr_component_useShareLoad_nBEjZIVoL0I.js",
+				"src/components/form/form-nr.tsx_form_nr_component_useTask_nrm0vjMV2Kk.js"
+			],
+			"symbols": [
+				"s_C4tqCreulgA",
+				"s_cOSaTbAENsU",
+				"s_J8JfRPHsz5c",
+				"s_KjKRImMDZEg",
+				"s_m0Q46r6O0ao",
+				"s_MSNMudOAWRk",
+				"s_nBEjZIVoL0I",
+				"s_nrm0vjMV2Kk",
+				"s_RrTCiyyPUFU",
+				"s_S4KjNspZ9hQ"
+			],
+			"interactivity": 5
 		},
 		"q-SL8aQeyY.js": {
 			"size": 862,
@@ -6324,75 +6389,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-Su8ra7Eg.js": {
-			"size": 270,
-			"total": 51080,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-CX792PWG.js"
-			],
-			"origins": [
-				"src/routes/nr/index.tsx"
-			],
-			"interactivity": 0
-		},
-		"q-sztiQgxG.js": {
-			"size": 3068,
-			"total": 380518,
-			"imports": [
-				"q-B0_bwtPj.js",
-				"q-B7k-C1N6.js",
-				"q-BOOObn0t.js",
-				"q-BRWmK6vF.js",
-				"q-BtELKaQY.js",
-				"q-BUyedwN_.js",
-				"q-CKIAczEi.js",
-				"q-DZwNI11-.js"
-			],
-			"origins": [
-				"src/components/form/form-lte.tsx_form_lte_component_Fragment_div_div_Button_onClick_ZiQqx7IE5q8.js",
-				"src/components/form/form-lte.tsx_form_lte_component_Fragment_div_div_LayerLte_onDelete_gREYbe36g2U.js",
-				"src/components/form/form-lte.tsx_form_lte_component_XPw6bitpRKA.js",
-				"src/components/form/form-lte.tsx_form_lte_component_add_qYtNOi7V4U4.js",
-				"src/components/form/form-lte.tsx_form_lte_component_remove_5Us9txrcsaA.js",
-				"src/components/form/form-lte.tsx_form_lte_component_totalSpeed_useComputed_Ta6VG6Fd53s.js",
-				"src/components/form/form-lte.tsx_form_lte_component_useShareLoad_6kFX5rXyKE4.js"
-			],
-			"symbols": [
-				"s_5Us9txrcsaA",
-				"s_6kFX5rXyKE4",
-				"s_gREYbe36g2U",
-				"s_qYtNOi7V4U4",
-				"s_Ta6VG6Fd53s",
-				"s_XPw6bitpRKA",
-				"s_ZiQqx7IE5q8"
-			],
-			"interactivity": 5
-		},
-		"q-t5DZgTxC.js": {
-			"size": 457,
-			"total": 51267,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-B02_6YaD.js",
-				"q-BMvtkuQl.js",
-				"q-BwbACfJE.js",
-				"q-CFDoIrDx.js",
-				"q-D91UGfPG.js"
-			],
-			"origins": [
-				"src/components/feature/wifi/bandwidth-wifi.tsx",
-				"src/components/feature/wifi/guard-interval-wifi.tsx",
-				"src/components/feature/wifi/mimo-wifi.tsx",
-				"src/components/feature/wifi/modulation-wifi.tsx",
-				"src/components/feature/wifi/standard.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-t5s9hMmm.js": {
 			"size": 1112,
 			"total": 152871,
@@ -6407,20 +6403,6 @@
 				"s_ZUiBvEjXzbg"
 			],
 			"interactivity": 2
-		},
-		"q-t93XY4dc.js": {
-			"size": 165,
-			"total": 50975,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-Deq2cQTe.js"
-			],
-			"origins": [
-				"src/components/feature/dmrs.tsx"
-			],
-			"interactivity": 0
 		},
 		"q-tIPdi5Q7.js": {
 			"size": 864,
@@ -6467,41 +6449,53 @@
 			],
 			"interactivity": 2
 		},
-		"q-ttWEVfvJ.js": {
-			"size": 2519,
-			"total": 214992,
+		"q-TX04ag5r.js": {
+			"size": 6999,
+			"total": 116624,
 			"imports": [
 				"q-B7k-C1N6.js",
-				"q-Bm5NOPyE.js",
-				"q-BMPLPFFC.js",
-				"q-C0ysQr2d.js",
-				"q-CKIAczEi.js",
-				"q-wSQEStkE.js"
+				"q-C-HpwZe-.js",
+				"q-D_SN0Ap4.js"
 			],
 			"origins": [
-				"src/components/feature/tdd-ratio-lte.tsx_tdd_ratio_lte_component_iczBxOIiOp4.js",
-				"src/components/feature/tdd-ratio-lte.tsx_tdd_ratio_lte_component_useTask_sVNTDHY0q2g.js"
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_goto_aww2BzpANGM.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_p1yCGpFL1xE.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_registerPreventNav_qGVD1Sz413o.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_useStyles_K4gvalEGCME.js",
+				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityProvider_component_useTask_Ysfvd0zsHZc.js"
 			],
 			"symbols": [
-				"s_iczBxOIiOp4",
-				"s_sVNTDHY0q2g"
+				"s_aww2BzpANGM",
+				"s_K4gvalEGCME",
+				"s_p1yCGpFL1xE",
+				"s_qGVD1Sz413o",
+				"s_Ysfvd0zsHZc"
 			],
 			"interactivity": 3
 		},
-		"q-UlpLFhE9.js": {
-			"size": 163,
-			"total": 101948,
+		"q-u2jm_aKP.js": {
+			"size": 3242,
+			"total": 159414,
 			"imports": [
-				"q--MnKdXDz.js",
-				"q-B7k-C1N6.js"
+				"q-B7k-C1N6.js",
+				"q-BjQvoYco.js",
+				"q-BziK7CRd.js",
+				"q-C0ysQr2d.js",
+				"q-jdLIncTL.js"
 			],
 			"origins": [
-				"src/routes/index.tsx_routes_component_B0lqk5IDDy4.js"
+				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_ljgMBwhI1go.js",
+				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_mcsIndexes_useComputed_pmme03TUbM0.js",
+				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_modulationOptions_useComputed_Y205wYn76UA.js",
+				"src/components/feature/wifi/modulation-wifi.tsx_modulation_wifi_component_useTask_MCO1NIJLTPU.js"
 			],
 			"symbols": [
-				"s_B0lqk5IDDy4"
+				"s_ljgMBwhI1go",
+				"s_MCO1NIJLTPU",
+				"s_pmme03TUbM0",
+				"s_Y205wYn76UA"
 			],
-			"interactivity": 2
+			"interactivity": 3
 		},
 		"q-UNRb6myT.js": {
 			"size": 1006,
@@ -6607,11 +6601,40 @@
 			],
 			"interactivity": 2
 		},
+		"q-WqulRo5z.js": {
+			"size": 282,
+			"total": 51092,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-CnwQzZkJ.js"
+			],
+			"origins": [
+				"src/routes/wifi/index.tsx"
+			],
+			"interactivity": 0
+		},
 		"q-wSQEStkE.js": {
 			"size": 883,
 			"total": 883,
 			"origins": [
 				"src/helpers/db/lte-tdd-config-table.ts"
+			],
+			"interactivity": 0
+		},
+		"q-Wy78k1XW.js": {
+			"size": 171,
+			"total": 50981,
+			"imports": [
+				"q-B7k-C1N6.js"
+			],
+			"dynamicImports": [
+				"q-7bvHprmR.js"
+			],
+			"origins": [
+				"src/global.css",
+				"src/root.tsx"
 			],
 			"interactivity": 0
 		},
@@ -6627,6 +6650,36 @@
 			],
 			"symbols": [
 				"s_6Zg0HkwvNV4"
+			],
+			"interactivity": 2
+		},
+		"q-xGhTHxLB.js": {
+			"size": 163,
+			"total": 101961,
+			"imports": [
+				"q-B7k-C1N6.js",
+				"q-DcyIZMZo.js"
+			],
+			"origins": [
+				"src/routes/nr/index.tsx_nr_component_n2w4cj2dM6E.js"
+			],
+			"symbols": [
+				"s_n2w4cj2dM6E"
+			],
+			"interactivity": 2
+		},
+		"q-xhw2wSpR.js": {
+			"size": 163,
+			"total": 101961,
+			"imports": [
+				"q-B3UAQ0w-.js",
+				"q-B7k-C1N6.js"
+			],
+			"origins": [
+				"src/routes/lte/index.tsx_lte_component_OGFqwBSaYNk.js"
+			],
+			"symbols": [
+				"s_OGFqwBSaYNk"
 			],
 			"interactivity": 2
 		},
@@ -6660,53 +6713,6 @@
 			],
 			"interactivity": 2
 		},
-		"q-yZaLWv12.js": {
-			"size": 1308,
-			"total": 110421,
-			"imports": [
-				"q-B7k-C1N6.js",
-				"q-CYFJLo8i.js"
-			],
-			"origins": [
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityMockProvider_component_MiPVFWJLcMo.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityMockProvider_component_goto_PmWjL2RrvZM.js",
-				"node_modules/@builder.io/qwik-city/lib/index.qwik.mjs_QwikCityMockProvider_component_useTask_32KLFlOO5uE.js"
-			],
-			"symbols": [
-				"s_32KLFlOO5uE",
-				"s_MiPVFWJLcMo",
-				"s_PmWjL2RrvZM"
-			],
-			"interactivity": 3
-		},
-		"q-z9Uw8dqa.js": {
-			"size": 670,
-			"total": 51480,
-			"imports": [
-				"q-B7k-C1N6.js"
-			],
-			"dynamicImports": [
-				"q-17sURL1b.js",
-				"q-BcPez_j9.js",
-				"q-D_8DVmMP.js",
-				"q-DIlbxHpY.js",
-				"q-DIPA0XMi.js",
-				"q-Dxc8dokr.js",
-				"q-DXjRRXGO.js",
-				"q-EG24tPyb.js"
-			],
-			"origins": [
-				"src/components/feature/aggregate.tsx",
-				"src/components/feature/bandwidth-nr.tsx",
-				"src/components/feature/duplex.tsx",
-				"src/components/feature/freq-range.tsx",
-				"src/components/feature/modulation-nr.tsx",
-				"src/components/feature/overhead-nr.tsx",
-				"src/components/feature/scs.tsx",
-				"src/components/feature/tdd-ratio-nr.tsx"
-			],
-			"interactivity": 0
-		},
 		"q-zXaE1e62.js": {
 			"size": 933,
 			"total": 152692,
@@ -6728,9 +6734,9 @@
 			"name": "style.css",
 			"size": 14793
 		},
-		"assets/BUymVDEP-bundle-graph.json": {
+		"assets/CmwQb_3d-bundle-graph.json": {
 			"name": "bundle-graph.json",
-			"size": 2351
+			"size": 2357
 		}
 	},
 	"symbols": {
@@ -6800,8 +6806,8 @@
 			"parent": "s_5am0JvvcBBg",
 			"origin": "components/form/form-lte-nr-dc.tsx",
 			"loc": [
-				2028,
-				2291
+				2306,
+				2569
 			]
 		},
 		"s_Ysfvd0zsHZc": {
@@ -6816,6 +6822,20 @@
 			"loc": [
 				29316,
 				38820
+			]
+		},
+		"s_nrm0vjMV2Kk": {
+			"displayName": "form-nr.tsx_form_nr_component_useTask",
+			"hash": "nrm0vjMV2Kk",
+			"ctxKind": "function",
+			"ctxName": "useTask$",
+			"captures": true,
+			"canonicalFilename": "form-nr.tsx_form_nr_component_useTask_nrm0vjMV2Kk",
+			"parent": "s_J8JfRPHsz5c",
+			"origin": "components/form/form-nr.tsx",
+			"loc": [
+				2314,
+				2577
 			]
 		},
 		"s_26Zk9LevwR4": {
@@ -6844,6 +6864,48 @@
 			"loc": [
 				42614,
 				43064
+			]
+		},
+		"s_DOms0wi9oOM": {
+			"displayName": "layer-nr.tsx_layer_nr_component_useVisibleTask",
+			"hash": "DOms0wi9oOM",
+			"ctxKind": "function",
+			"ctxName": "useVisibleTask$",
+			"captures": true,
+			"canonicalFilename": "layer-nr.tsx_layer_nr_component_useVisibleTask_DOms0wi9oOM",
+			"parent": "s_9mLv3ZTnxuc",
+			"origin": "components/feature/layer-nr.tsx",
+			"loc": [
+				3063,
+				5660
+			]
+		},
+		"s_Fs0d0JATyB8": {
+			"displayName": "layer-lte.tsx_layer_lte_component_useVisibleTask",
+			"hash": "Fs0d0JATyB8",
+			"ctxKind": "function",
+			"ctxName": "useVisibleTask$",
+			"captures": true,
+			"canonicalFilename": "layer-lte.tsx_layer_lte_component_useVisibleTask_Fs0d0JATyB8",
+			"parent": "s_N7GgnYKEqrc",
+			"origin": "components/feature/layer-lte.tsx",
+			"loc": [
+				1883,
+				3263
+			]
+		},
+		"s_KWGo0QauVnE": {
+			"displayName": "layer-wifi.tsx_layer_wifi_component_useVisibleTask",
+			"hash": "KWGo0QauVnE",
+			"ctxKind": "function",
+			"ctxName": "useVisibleTask$",
+			"captures": true,
+			"canonicalFilename": "layer-wifi.tsx_layer_wifi_component_useVisibleTask_KWGo0QauVnE",
+			"parent": "s_hKrYkqxp4bU",
+			"origin": "components/feature/wifi/layer-wifi.tsx",
+			"loc": [
+				1681,
+				2386
 			]
 		},
 		"s_03YMZ5MVU5g": {
@@ -6944,6 +7006,20 @@
 				1029
 			]
 		},
+		"s_1T98Vxf0ZbQ": {
+			"displayName": "title.tsx_title_component",
+			"hash": "1T98Vxf0ZbQ",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "title.tsx_title_component_1T98Vxf0ZbQ",
+			"parent": null,
+			"origin": "components/header/title.tsx",
+			"loc": [
+				135,
+				318
+			]
+		},
 		"s_1raneLGffO8": {
 			"displayName": "index.qwik.mjs_Link_component",
 			"hash": "1raneLGffO8",
@@ -6984,6 +7060,20 @@
 			"loc": [
 				188531,
 				190118
+			]
+		},
+		"s_2pJdDKYviFI": {
+			"displayName": "index.qwik.mjs_airplay_icon_component",
+			"hash": "2pJdDKYviFI",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_airplay_icon_component_2pJdDKYviFI",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				1749,
+				3142
 			]
 		},
 		"s_3JBnlul1nVg": {
@@ -7081,7 +7171,7 @@
 			"origin": "components/form/form-lte-nr-dc.tsx",
 			"loc": [
 				696,
-				4870
+				5229
 			]
 		},
 		"s_5ddxJXQK1hs": {
@@ -7096,20 +7186,6 @@
 			"loc": [
 				130734,
 				132072
-			]
-		},
-		"s_6GdpzVxgyj0": {
-			"displayName": "index.qwik.mjs_hard_drive_icon_component",
-			"hash": "6GdpzVxgyj0",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_hard_drive_icon_component_6GdpzVxgyj0",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				201783,
-				203497
 			]
 		},
 		"s_6H90wMSzUu8": {
@@ -7266,6 +7342,20 @@
 				62492
 			]
 		},
+		"s_9mLv3ZTnxuc": {
+			"displayName": "layer-nr.tsx_layer_nr_component",
+			"hash": "9mLv3ZTnxuc",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "layer-nr.tsx_layer_nr_component_9mLv3ZTnxuc",
+			"parent": null,
+			"origin": "components/feature/layer-nr.tsx",
+			"loc": [
+				1249,
+				9763
+			]
+		},
 		"s_B0lqk5IDDy4": {
 			"displayName": "index.tsx_routes_component",
 			"hash": "B0lqk5IDDy4",
@@ -7348,20 +7438,6 @@
 			"loc": [
 				145500,
 				147014
-			]
-		},
-		"s_DehrPH5f3rU": {
-			"displayName": "index.qwik.mjs_hexagon_icon_component",
-			"hash": "DehrPH5f3rU",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_hexagon_icon_component_DehrPH5f3rU",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				209991,
-				211310
 			]
 		},
 		"s_Dym04cAnPGk": {
@@ -7448,6 +7524,20 @@
 				43914
 			]
 		},
+		"s_GJ4D2PiAuVA": {
+			"displayName": "index.qwik.mjs_alert_octagon_icon_component",
+			"hash": "GJ4D2PiAuVA",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_alert_octagon_icon_component_GJ4D2PiAuVA",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				4913,
+				6479
+			]
+		},
 		"s_GLucuH9BUcU": {
 			"displayName": "index.qwik.mjs_clipboard_icon_component",
 			"hash": "GLucuH9BUcU",
@@ -7529,7 +7619,21 @@
 			"origin": "components/form/form-nr.tsx",
 			"loc": [
 				651,
-				4122
+				4544
+			]
+		},
+		"s_JHK2ZN10hcE": {
+			"displayName": "index.qwik.mjs_arrow_down_circle_icon_component",
+			"hash": "JHK2ZN10hcE",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_arrow_down_circle_icon_component_JHK2ZN10hcE",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				20826,
+				22333
 			]
 		},
 		"s_Jr0TIcPwXyo": {
@@ -7616,6 +7720,20 @@
 				944
 			]
 		},
+		"s_LxXtP4RhhPg": {
+			"displayName": "index.qwik.mjs_arrow_up_circle_icon_component",
+			"hash": "LxXtP4RhhPg",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_arrow_up_circle_icon_component_LxXtP4RhhPg",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				33289,
+				34789
+			]
+		},
 		"s_MGfJKG973y4": {
 			"displayName": "index.qwik.mjs_gitlab_icon_component",
 			"hash": "MGfJKG973y4",
@@ -7670,6 +7788,20 @@
 			"loc": [
 				39068,
 				40718
+			]
+		},
+		"s_N7GgnYKEqrc": {
+			"displayName": "layer-lte.tsx_layer_lte_component",
+			"hash": "N7GgnYKEqrc",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "layer-lte.tsx_layer_lte_component_N7GgnYKEqrc",
+			"parent": null,
+			"origin": "components/feature/layer-lte.tsx",
+			"loc": [
+				1050,
+				5749
 			]
 		},
 		"s_NJxSUciKTlE": {
@@ -7742,6 +7874,34 @@
 				86523
 			]
 		},
+		"s_R3RKn2GS0x4": {
+			"displayName": "cell.tsx_cell_component",
+			"hash": "R3RKn2GS0x4",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "cell.tsx_cell_component_R3RKn2GS0x4",
+			"parent": null,
+			"origin": "components/home/cell.tsx",
+			"loc": [
+				211,
+				797
+			]
+		},
+		"s_Rl7rQd4ViF0": {
+			"displayName": "index.qwik.mjs_arrow_down_right_icon_component",
+			"hash": "Rl7rQd4ViF0",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_arrow_down_right_icon_component_Rl7rQd4ViF0",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				23985,
+				25374
+			]
+		},
 		"s_SA7OQsmnRuk": {
 			"displayName": "index.qwik.mjs_arrow_up_left_icon_component",
 			"hash": "SA7OQsmnRuk",
@@ -7768,6 +7928,20 @@
 			"loc": [
 				100207,
 				101444
+			]
+		},
+		"s_SbDdFO7lvls": {
+			"displayName": "index.qwik.mjs_arrow_down_icon_component",
+			"hash": "SbDdFO7lvls",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_arrow_down_icon_component_SbDdFO7lvls",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				25503,
+				26876
 			]
 		},
 		"s_ScE8eseirUA": {
@@ -7798,6 +7972,20 @@
 				42268
 			]
 		},
+		"s_TjH4G3JsLus": {
+			"displayName": "index.qwik.mjs_arrow_down_left_icon_component",
+			"hash": "TjH4G3JsLus",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_arrow_down_left_icon_component_TjH4G3JsLus",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				22467,
+				23852
+			]
+		},
 		"s_VKFlAWJuVm8": {
 			"displayName": "layout.tsx_layout_component",
 			"hash": "VKFlAWJuVm8",
@@ -7826,20 +8014,6 @@
 				67381
 			]
 		},
-		"s_WRthxGePn0Q": {
-			"displayName": "index.qwik.mjs_grid_icon_component",
-			"hash": "WRthxGePn0Q",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_grid_icon_component_WRthxGePn0Q",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				200020,
-				201666
-			]
-		},
 		"s_WSvl0Qb1XOY": {
 			"displayName": "index.qwik.mjs_divide_square_icon_component",
 			"hash": "WSvl0Qb1XOY",
@@ -7866,6 +8040,20 @@
 			"loc": [
 				557,
 				2488
+			]
+		},
+		"s_XhX9JZHxgis": {
+			"displayName": "index.qwik.mjs_arrow_right_icon_component",
+			"hash": "XhX9JZHxgis",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_arrow_right_icon_component_XhX9JZHxgis",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				31785,
+				33161
 			]
 		},
 		"s_Xs0z5Dj1eds": {
@@ -7910,20 +8098,6 @@
 				97914
 			]
 		},
-		"s_ZNfnvmeLfmY": {
-			"displayName": "index.qwik.mjs_headphones_icon_component",
-			"hash": "ZNfnvmeLfmY",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_headphones_icon_component_ZNfnvmeLfmY",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				205364,
-				206799
-			]
-		},
 		"s_ZT5DC2FDOOA": {
 			"displayName": "index.qwik.mjs_command_icon_component",
 			"hash": "ZT5DC2FDOOA",
@@ -7966,6 +8140,20 @@
 				196691
 			]
 		},
+		"s_Za6mKv5x8hA": {
+			"displayName": "share-button.tsx_share_button_component",
+			"hash": "Za6mKv5x8hA",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "share-button.tsx_share_button_component_Za6mKv5x8hA",
+			"parent": null,
+			"origin": "components/feature/share-button.tsx",
+			"loc": [
+				487,
+				2575
+			]
+		},
 		"s_ZvCgN5VjcHE": {
 			"displayName": "index.qwik.mjs_file_plus_icon_component",
 			"hash": "ZvCgN5VjcHE",
@@ -7978,20 +8166,6 @@
 			"loc": [
 				168778,
 				170409
-			]
-		},
-		"s_bj0xwjk0j0c": {
-			"displayName": "index.qwik.mjs_hash_icon_component",
-			"hash": "bj0xwjk0j0c",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_hash_icon_component_bj0xwjk0j0c",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				203615,
-				205246
 			]
 		},
 		"s_bkmueLlRcI0": {
@@ -8106,20 +8280,6 @@
 				75989
 			]
 		},
-		"s_ds5yjViWowo": {
-			"displayName": "index.qwik.mjs_help_circle_icon_component",
-			"hash": "ds5yjViWowo",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_help_circle_icon_component_ds5yjViWowo",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				208365,
-				209869
-			]
-		},
 		"s_dvSrDvZoe64": {
 			"displayName": "index.qwik.mjs_figma_icon_component",
 			"hash": "dvSrDvZoe64",
@@ -8188,20 +8348,6 @@
 			"loc": [
 				37933,
 				39299
-			]
-		},
-		"s_hBUQge2q0VY": {
-			"displayName": "index.qwik.mjs_heart_icon_component",
-			"hash": "hBUQge2q0VY",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_heart_icon_component_hBUQge2q0VY",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				206918,
-				208246
 			]
 		},
 		"s_hBoW8EpUmGU": {
@@ -8358,20 +8504,6 @@
 				245
 			]
 		},
-		"s_nwI0xnVijt0": {
-			"displayName": "index.qwik.mjs_home_icon_component",
-			"hash": "nwI0xnVijt0",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_home_icon_component_nwI0xnVijt0",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				211425,
-				212781
-			]
-		},
 		"s_nxDlKGExwqs": {
 			"displayName": "form-wifi.tsx_form_wifi_component",
 			"hash": "nxDlKGExwqs",
@@ -8468,6 +8600,20 @@
 			"loc": [
 				86639,
 				87866
+			]
+		},
+		"s_qh8WFsQWJk8": {
+			"displayName": "index.qwik.mjs_arrow_right_circle_icon_component",
+			"hash": "qh8WFsQWJk8",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_arrow_right_circle_icon_component_qh8WFsQWJk8",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				30143,
+				31653
 			]
 		},
 		"s_rbCuvxvptak": {
@@ -8764,90 +8910,6 @@
 				176024
 			]
 		},
-		"s_7CqhMfmbEYI": {
-			"displayName": "layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick",
-			"hash": "7CqhMfmbEYI",
-			"ctxKind": "jSXProp",
-			"ctxName": "onClick$",
-			"captures": true,
-			"canonicalFilename": "layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick_7CqhMfmbEYI",
-			"parent": "s_N7GgnYKEqrc",
-			"origin": "components/feature/layer-lte.tsx",
-			"loc": [
-				3733,
-				3810
-			]
-		},
-		"s_BgLNDx9HQao": {
-			"displayName": "form-wifi.tsx_form_wifi_component_Fragment_div_div_LayerWifi_onDelete",
-			"hash": "BgLNDx9HQao",
-			"ctxKind": "jSXProp",
-			"ctxName": "onDelete$",
-			"captures": true,
-			"canonicalFilename": "form-wifi.tsx_form_wifi_component_Fragment_div_div_LayerWifi_onDelete_BgLNDx9HQao",
-			"parent": "s_nxDlKGExwqs",
-			"origin": "components/form/form-wifi.tsx",
-			"loc": [
-				2084,
-				2103
-			]
-		},
-		"s_C4tqCreulgA": {
-			"displayName": "form-nr.tsx_form_nr_component_Fragment_div_div_LayerNr_onDelete",
-			"hash": "C4tqCreulgA",
-			"ctxKind": "jSXProp",
-			"ctxName": "onDelete$",
-			"captures": true,
-			"canonicalFilename": "form-nr.tsx_form_nr_component_Fragment_div_div_LayerNr_onDelete_C4tqCreulgA",
-			"parent": "s_J8JfRPHsz5c",
-			"origin": "components/form/form-nr.tsx",
-			"loc": [
-				3704,
-				3723
-			]
-		},
-		"s_DOms0wi9oOM": {
-			"displayName": "layer-nr.tsx_layer_nr_component_useVisibleTask",
-			"hash": "DOms0wi9oOM",
-			"ctxKind": "function",
-			"ctxName": "useVisibleTask$",
-			"captures": true,
-			"canonicalFilename": "layer-nr.tsx_layer_nr_component_useVisibleTask_DOms0wi9oOM",
-			"parent": "s_9mLv3ZTnxuc",
-			"origin": "components/feature/layer-nr.tsx",
-			"loc": [
-				3063,
-				5498
-			]
-		},
-		"s_Fs0d0JATyB8": {
-			"displayName": "layer-lte.tsx_layer_lte_component_useVisibleTask",
-			"hash": "Fs0d0JATyB8",
-			"ctxKind": "function",
-			"ctxName": "useVisibleTask$",
-			"captures": true,
-			"canonicalFilename": "layer-lte.tsx_layer_lte_component_useVisibleTask_Fs0d0JATyB8",
-			"parent": "s_N7GgnYKEqrc",
-			"origin": "components/feature/layer-lte.tsx",
-			"loc": [
-				1883,
-				3263
-			]
-		},
-		"s_9mLv3ZTnxuc": {
-			"displayName": "layer-nr.tsx_layer_nr_component",
-			"hash": "9mLv3ZTnxuc",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "layer-nr.tsx_layer_nr_component_9mLv3ZTnxuc",
-			"parent": null,
-			"origin": "components/feature/layer-nr.tsx",
-			"loc": [
-				1249,
-				9601
-			]
-		},
 		"s_K4gvalEGCME": {
 			"displayName": "index.qwik.mjs_QwikCityProvider_component_useStyles",
 			"hash": "K4gvalEGCME",
@@ -8960,6 +9022,48 @@
 				1030
 			]
 		},
+		"s_0RRnUiRsgc4": {
+			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_totalTxReduction_useComputed",
+			"hash": "0RRnUiRsgc4",
+			"ctxKind": "function",
+			"ctxName": "useComputed$",
+			"captures": true,
+			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_totalTxReduction_useComputed_0RRnUiRsgc4",
+			"parent": "s_5am0JvvcBBg",
+			"origin": "components/form/form-lte-nr-dc.tsx",
+			"loc": [
+				1345,
+				1418
+			]
+		},
+		"s_0U0s58N0zQU": {
+			"displayName": "layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_1",
+			"hash": "0U0s58N0zQU",
+			"ctxKind": "jSXProp",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_1_0U0s58N0zQU",
+			"parent": "s_9mLv3ZTnxuc",
+			"origin": "components/feature/layer-nr.tsx",
+			"loc": [
+				6843,
+				6901
+			]
+		},
+		"s_0qC8ouqtvRM": {
+			"displayName": "tdd-ratio-nr.tsx_tdd_ratio_nr_component_useTask",
+			"hash": "0qC8ouqtvRM",
+			"ctxKind": "function",
+			"ctxName": "useTask$",
+			"captures": true,
+			"canonicalFilename": "tdd-ratio-nr.tsx_tdd_ratio_nr_component_useTask_0qC8ouqtvRM",
+			"parent": "s_SRWFC72LvAw",
+			"origin": "components/feature/tdd-ratio-nr.tsx",
+			"loc": [
+				1605,
+				2837
+			]
+		},
 		"s_3BmKLAYT0RE": {
 			"displayName": "form-wifi.tsx_form_wifi_component_Fragment_div_div_Button_onClick",
 			"hash": "3BmKLAYT0RE",
@@ -8984,8 +9088,8 @@
 			"parent": "s_5am0JvvcBBg",
 			"origin": "components/form/form-lte-nr-dc.tsx",
 			"loc": [
-				2643,
-				2885
+				2949,
+				3219
 			]
 		},
 		"s_5Us9txrcsaA": {
@@ -9026,8 +9130,8 @@
 			"parent": "s_5am0JvvcBBg",
 			"origin": "components/form/form-lte-nr-dc.tsx",
 			"loc": [
-				2930,
-				3054
+				3264,
+				3388
 			]
 		},
 		"s_74kvkuGdvug": {
@@ -9044,242 +9148,18 @@
 				42593
 			]
 		},
-		"s_JDbcXe0cqw0": {
-			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_txReduction_useComputed",
-			"hash": "JDbcXe0cqw0",
-			"ctxKind": "function",
-			"ctxName": "useComputed$",
-			"captures": true,
-			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_txReduction_useComputed_JDbcXe0cqw0",
-			"parent": "s_5am0JvvcBBg",
-			"origin": "components/form/form-lte-nr-dc.tsx",
-			"loc": [
-				1341,
-				2013
-			]
-		},
-		"s_LjVMcIrKeHw": {
-			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerNr_onDelete",
-			"hash": "LjVMcIrKeHw",
-			"ctxKind": "jSXProp",
-			"ctxName": "onDelete$",
-			"captures": true,
-			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerNr_onDelete_LjVMcIrKeHw",
-			"parent": "s_5am0JvvcBBg",
-			"origin": "components/form/form-lte-nr-dc.tsx",
-			"loc": [
-				4153,
-				4172
-			]
-		},
-		"s_PmWjL2RrvZM": {
-			"displayName": "index.qwik.mjs_QwikCityMockProvider_component_goto",
-			"hash": "PmWjL2RrvZM",
-			"ctxKind": "function",
-			"ctxName": "$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_QwikCityMockProvider_component_goto_PmWjL2RrvZM",
-			"parent": "s_MiPVFWJLcMo",
-			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
-			"loc": [
-				39546,
-				39624
-			]
-		},
-		"s_Ta6VG6Fd53s": {
-			"displayName": "form-lte.tsx_form_lte_component_totalSpeed_useComputed",
-			"hash": "Ta6VG6Fd53s",
-			"ctxKind": "function",
-			"ctxName": "useComputed$",
-			"captures": true,
-			"canonicalFilename": "form-lte.tsx_form_lte_component_totalSpeed_useComputed_Ta6VG6Fd53s",
-			"parent": "s_XPw6bitpRKA",
-			"origin": "components/form/form-lte.tsx",
-			"loc": [
-				782,
-				1018
-			]
-		},
-		"s_US0pTyQnOdc": {
-			"displayName": "index.qwik.mjs_ErrorBoundary_component_useOnWindow",
-			"hash": "US0pTyQnOdc",
-			"ctxKind": "function",
-			"ctxName": "$",
-			"captures": true,
-			"canonicalFilename": "index.qwik.mjs_ErrorBoundary_component_useOnWindow_US0pTyQnOdc",
-			"parent": "s_bmV0oH7tsks",
-			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
-			"loc": [
-				59022,
-				59068
-			]
-		},
-		"s_ZiQqx7IE5q8": {
-			"displayName": "form-lte.tsx_form_lte_component_Fragment_div_div_Button_onClick",
-			"hash": "ZiQqx7IE5q8",
+		"s_7CqhMfmbEYI": {
+			"displayName": "layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick",
+			"hash": "7CqhMfmbEYI",
 			"ctxKind": "jSXProp",
 			"ctxName": "onClick$",
 			"captures": true,
-			"canonicalFilename": "form-lte.tsx_form_lte_component_Fragment_div_div_Button_onClick_ZiQqx7IE5q8",
-			"parent": "s_XPw6bitpRKA",
-			"origin": "components/form/form-lte.tsx",
-			"loc": [
-				2345,
-				2356
-			]
-		},
-		"s_aww2BzpANGM": {
-			"displayName": "index.qwik.mjs_QwikCityProvider_component_goto",
-			"hash": "aww2BzpANGM",
-			"ctxKind": "function",
-			"ctxName": "$",
-			"captures": true,
-			"canonicalFilename": "index.qwik.mjs_QwikCityProvider_component_goto_aww2BzpANGM",
-			"parent": "s_p1yCGpFL1xE",
-			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
-			"loc": [
-				26383,
-				28846
-			]
-		},
-		"s_fjDq40txrE0": {
-			"displayName": "form-wifi.tsx_form_wifi_component_add",
-			"hash": "fjDq40txrE0",
-			"ctxKind": "function",
-			"ctxName": "$",
-			"captures": true,
-			"canonicalFilename": "form-wifi.tsx_form_wifi_component_add_fjDq40txrE0",
-			"parent": "s_nxDlKGExwqs",
-			"origin": "components/form/form-wifi.tsx",
-			"loc": [
-				1050,
-				1161
-			]
-		},
-		"s_gREYbe36g2U": {
-			"displayName": "form-lte.tsx_form_lte_component_Fragment_div_div_LayerLte_onDelete",
-			"hash": "gREYbe36g2U",
-			"ctxKind": "jSXProp",
-			"ctxName": "onDelete$",
-			"captures": true,
-			"canonicalFilename": "form-lte.tsx_form_lte_component_Fragment_div_div_LayerLte_onDelete_gREYbe36g2U",
-			"parent": "s_XPw6bitpRKA",
-			"origin": "components/form/form-lte.tsx",
-			"loc": [
-				2069,
-				2088
-			]
-		},
-		"s_l8VDk5XFkic": {
-			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerLte_onDelete",
-			"hash": "l8VDk5XFkic",
-			"ctxKind": "jSXProp",
-			"ctxName": "onDelete$",
-			"captures": true,
-			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerLte_onDelete_l8VDk5XFkic",
-			"parent": "s_5am0JvvcBBg",
-			"origin": "components/form/form-lte-nr-dc.tsx",
-			"loc": [
-				3767,
-				3786
-			]
-		},
-		"s_m0Q46r6O0ao": {
-			"displayName": "form-nr.tsx_form_nr_component_Fragment_div_div_Button_onClick",
-			"hash": "m0Q46r6O0ao",
-			"ctxKind": "jSXProp",
-			"ctxName": "onClick$",
-			"captures": true,
-			"canonicalFilename": "form-nr.tsx_form_nr_component_Fragment_div_div_Button_onClick_m0Q46r6O0ao",
-			"parent": "s_J8JfRPHsz5c",
-			"origin": "components/form/form-nr.tsx",
-			"loc": [
-				3980,
-				3991
-			]
-		},
-		"s_nh0qlBNvgww": {
-			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_1",
-			"hash": "nh0qlBNvgww",
-			"ctxKind": "jSXProp",
-			"ctxName": "onClick$",
-			"captures": true,
-			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_1_nh0qlBNvgww",
-			"parent": "s_5am0JvvcBBg",
-			"origin": "components/form/form-lte-nr-dc.tsx",
-			"loc": [
-				4646,
-				4661
-			]
-		},
-		"s_nrm0vjMV2Kk": {
-			"displayName": "form-nr.tsx_form_nr_component_useTask",
-			"hash": "nrm0vjMV2Kk",
-			"ctxKind": "function",
-			"ctxName": "useTask$",
-			"captures": true,
-			"canonicalFilename": "form-nr.tsx_form_nr_component_useTask_nrm0vjMV2Kk",
-			"parent": "s_J8JfRPHsz5c",
-			"origin": "components/form/form-nr.tsx",
-			"loc": [
-				1973,
-				2236
-			]
-		},
-		"s_N7GgnYKEqrc": {
-			"displayName": "layer-lte.tsx_layer_lte_component",
-			"hash": "N7GgnYKEqrc",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "layer-lte.tsx_layer_lte_component_N7GgnYKEqrc",
-			"parent": null,
+			"canonicalFilename": "layer-lte.tsx_layer_lte_component_div_div_div_ButtonIcon_onClick_7CqhMfmbEYI",
+			"parent": "s_N7GgnYKEqrc",
 			"origin": "components/feature/layer-lte.tsx",
 			"loc": [
-				1050,
-				5749
-			]
-		},
-		"s_Za6mKv5x8hA": {
-			"displayName": "share-button.tsx_share_button_component",
-			"hash": "Za6mKv5x8hA",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "share-button.tsx_share_button_component_Za6mKv5x8hA",
-			"parent": null,
-			"origin": "components/feature/share-button.tsx",
-			"loc": [
-				487,
-				2575
-			]
-		},
-		"s_0U0s58N0zQU": {
-			"displayName": "layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_1",
-			"hash": "0U0s58N0zQU",
-			"ctxKind": "jSXProp",
-			"ctxName": "onClick$",
-			"captures": true,
-			"canonicalFilename": "layer-nr.tsx_layer_nr_component_div_div_div_ButtonIcon_onClick_1_0U0s58N0zQU",
-			"parent": "s_9mLv3ZTnxuc",
-			"origin": "components/feature/layer-nr.tsx",
-			"loc": [
-				6681,
-				6739
-			]
-		},
-		"s_0qC8ouqtvRM": {
-			"displayName": "tdd-ratio-nr.tsx_tdd_ratio_nr_component_useTask",
-			"hash": "0qC8ouqtvRM",
-			"ctxKind": "function",
-			"ctxName": "useTask$",
-			"captures": true,
-			"canonicalFilename": "tdd-ratio-nr.tsx_tdd_ratio_nr_component_useTask_0qC8ouqtvRM",
-			"parent": "s_SRWFC72LvAw",
-			"origin": "components/feature/tdd-ratio-nr.tsx",
-			"loc": [
-				1605,
-				2715
+				3733,
+				3810
 			]
 		},
 		"s_7KVgs37i06E": {
@@ -9320,8 +9200,36 @@
 			"parent": "s_9mLv3ZTnxuc",
 			"origin": "components/feature/layer-nr.tsx",
 			"loc": [
-				6062,
-				6143
+				6224,
+				6305
+			]
+		},
+		"s_BgLNDx9HQao": {
+			"displayName": "form-wifi.tsx_form_wifi_component_Fragment_div_div_LayerWifi_onDelete",
+			"hash": "BgLNDx9HQao",
+			"ctxKind": "jSXProp",
+			"ctxName": "onDelete$",
+			"captures": true,
+			"canonicalFilename": "form-wifi.tsx_form_wifi_component_Fragment_div_div_LayerWifi_onDelete_BgLNDx9HQao",
+			"parent": "s_nxDlKGExwqs",
+			"origin": "components/form/form-wifi.tsx",
+			"loc": [
+				2084,
+				2103
+			]
+		},
+		"s_C4tqCreulgA": {
+			"displayName": "form-nr.tsx_form_nr_component_Fragment_div_div_LayerNr_onDelete",
+			"hash": "C4tqCreulgA",
+			"ctxKind": "jSXProp",
+			"ctxName": "onDelete$",
+			"captures": true,
+			"canonicalFilename": "form-nr.tsx_form_nr_component_Fragment_div_div_LayerNr_onDelete_C4tqCreulgA",
+			"parent": "s_J8JfRPHsz5c",
+			"origin": "components/form/form-nr.tsx",
+			"loc": [
+				4126,
+				4145
 			]
 		},
 		"s_E09bNMLPLtM": {
@@ -9492,20 +9400,6 @@
 				1983
 			]
 		},
-		"s_KWGo0QauVnE": {
-			"displayName": "layer-wifi.tsx_layer_wifi_component_useVisibleTask",
-			"hash": "KWGo0QauVnE",
-			"ctxKind": "function",
-			"ctxName": "useVisibleTask$",
-			"captures": true,
-			"canonicalFilename": "layer-wifi.tsx_layer_wifi_component_useVisibleTask_KWGo0QauVnE",
-			"parent": "s_hKrYkqxp4bU",
-			"origin": "components/feature/wifi/layer-wifi.tsx",
-			"loc": [
-				1681,
-				2386
-			]
-		},
 		"s_QPDKQrwIR40": {
 			"displayName": "select-input.tsx_select_input_component_useVisibleTask",
 			"hash": "QPDKQrwIR40",
@@ -9618,20 +9512,6 @@
 				431754
 			]
 		},
-		"s_1T98Vxf0ZbQ": {
-			"displayName": "title.tsx_title_component",
-			"hash": "1T98Vxf0ZbQ",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "title.tsx_title_component_1T98Vxf0ZbQ",
-			"parent": null,
-			"origin": "components/header/title.tsx",
-			"loc": [
-				135,
-				318
-			]
-		},
 		"s_1XvEhyvf00g": {
 			"displayName": "index.qwik.mjs_umbrella_icon_component",
 			"hash": "1XvEhyvf00g",
@@ -9644,20 +9524,6 @@
 			"loc": [
 				412754,
 				414007
-			]
-		},
-		"s_2pJdDKYviFI": {
-			"displayName": "index.qwik.mjs_airplay_icon_component",
-			"hash": "2pJdDKYviFI",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_airplay_icon_component_2pJdDKYviFI",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				1749,
-				3142
 			]
 		},
 		"s_308KUYpmhME": {
@@ -9826,6 +9692,20 @@
 			"loc": [
 				266686,
 				268237
+			]
+		},
+		"s_6GdpzVxgyj0": {
+			"displayName": "index.qwik.mjs_hard_drive_icon_component",
+			"hash": "6GdpzVxgyj0",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_hard_drive_icon_component_6GdpzVxgyj0",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				201783,
+				203497
 			]
 		},
 		"s_7JkgZ95cf3E": {
@@ -10024,6 +9904,20 @@
 				295147
 			]
 		},
+		"s_DehrPH5f3rU": {
+			"displayName": "index.qwik.mjs_hexagon_icon_component",
+			"hash": "DehrPH5f3rU",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_hexagon_icon_component_DehrPH5f3rU",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				209991,
+				211310
+			]
+		},
 		"s_DupYAVx10Cg": {
 			"displayName": "index.qwik.mjs_skip_back_icon_component",
 			"hash": "DupYAVx10Cg",
@@ -10120,20 +10014,6 @@
 			"loc": [
 				408,
 				2755
-			]
-		},
-		"s_GJ4D2PiAuVA": {
-			"displayName": "index.qwik.mjs_alert_octagon_icon_component",
-			"hash": "GJ4D2PiAuVA",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_alert_octagon_icon_component_GJ4D2PiAuVA",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				4913,
-				6479
 			]
 		},
 		"s_GJEi2hTwlXY": {
@@ -10374,20 +10254,6 @@
 				433268
 			]
 		},
-		"s_JHK2ZN10hcE": {
-			"displayName": "index.qwik.mjs_arrow_down_circle_icon_component",
-			"hash": "JHK2ZN10hcE",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_arrow_down_circle_icon_component_JHK2ZN10hcE",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				20826,
-				22333
-			]
-		},
 		"s_JU8a0t4D9V8": {
 			"displayName": "index.qwik.mjs_align_right_icon_component",
 			"hash": "JU8a0t4D9V8",
@@ -10470,20 +10336,6 @@
 			"loc": [
 				397545,
 				398927
-			]
-		},
-		"s_LxXtP4RhhPg": {
-			"displayName": "index.qwik.mjs_arrow_up_circle_icon_component",
-			"hash": "LxXtP4RhhPg",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_arrow_up_circle_icon_component_LxXtP4RhhPg",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				33289,
-				34789
 			]
 		},
 		"s_MNspUd7Ev9w": {
@@ -10738,20 +10590,6 @@
 				238179
 			]
 		},
-		"s_R3RKn2GS0x4": {
-			"displayName": "cell.tsx_cell_component",
-			"hash": "R3RKn2GS0x4",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "cell.tsx_cell_component_R3RKn2GS0x4",
-			"parent": null,
-			"origin": "components/home/cell.tsx",
-			"loc": [
-				211,
-				797
-			]
-		},
 		"s_RVTKdZ5orGo": {
 			"displayName": "index.qwik.mjs_zoom_out_icon_component",
 			"hash": "RVTKdZ5orGo",
@@ -10806,20 +10644,6 @@
 			"loc": [
 				383867,
 				385336
-			]
-		},
-		"s_Rl7rQd4ViF0": {
-			"displayName": "index.qwik.mjs_arrow_down_right_icon_component",
-			"hash": "Rl7rQd4ViF0",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_arrow_down_right_icon_component_Rl7rQd4ViF0",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				23985,
-				25374
 			]
 		},
 		"s_S5P3VMCUW44": {
@@ -10889,35 +10713,7 @@
 			"origin": "components/feature/tdd-ratio-nr.tsx",
 			"loc": [
 				603,
-				3989
-			]
-		},
-		"s_SbDdFO7lvls": {
-			"displayName": "index.qwik.mjs_arrow_down_icon_component",
-			"hash": "SbDdFO7lvls",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_arrow_down_icon_component_SbDdFO7lvls",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				25503,
-				26876
-			]
-		},
-		"s_TjH4G3JsLus": {
-			"displayName": "index.qwik.mjs_arrow_down_left_icon_component",
-			"hash": "TjH4G3JsLus",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_arrow_down_left_icon_component_TjH4G3JsLus",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				22467,
-				23852
+				4111
 			]
 		},
 		"s_UNu79M0kP9I": {
@@ -11032,6 +10828,20 @@
 				391119
 			]
 		},
+		"s_WRthxGePn0Q": {
+			"displayName": "index.qwik.mjs_grid_icon_component",
+			"hash": "WRthxGePn0Q",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_grid_icon_component_WRthxGePn0Q",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				200020,
+				201666
+			]
+		},
 		"s_WXUDfO1erII": {
 			"displayName": "index.qwik.mjs_meh_icon_component",
 			"hash": "WXUDfO1erII",
@@ -11102,20 +10912,6 @@
 				406715
 			]
 		},
-		"s_XhX9JZHxgis": {
-			"displayName": "index.qwik.mjs_arrow_right_icon_component",
-			"hash": "XhX9JZHxgis",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_arrow_right_icon_component_XhX9JZHxgis",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				31785,
-				33161
-			]
-		},
 		"s_YRGHTUEzplo": {
 			"displayName": "index.qwik.mjs_mail_icon_component",
 			"hash": "YRGHTUEzplo",
@@ -11156,6 +10952,20 @@
 			"loc": [
 				277889,
 				279136
+			]
+		},
+		"s_ZNfnvmeLfmY": {
+			"displayName": "index.qwik.mjs_headphones_icon_component",
+			"hash": "ZNfnvmeLfmY",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_headphones_icon_component_ZNfnvmeLfmY",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				205364,
+				206799
 			]
 		},
 		"s_ZlduZ0oPplY": {
@@ -11212,6 +11022,20 @@
 			"loc": [
 				379400,
 				380697
+			]
+		},
+		"s_bj0xwjk0j0c": {
+			"displayName": "index.qwik.mjs_hash_icon_component",
+			"hash": "bj0xwjk0j0c",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_hash_icon_component_bj0xwjk0j0c",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				203615,
+				205246
 			]
 		},
 		"s_bx0q8PTcKU8": {
@@ -11340,6 +11164,20 @@
 				408206
 			]
 		},
+		"s_ds5yjViWowo": {
+			"displayName": "index.qwik.mjs_help_circle_icon_component",
+			"hash": "ds5yjViWowo",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_help_circle_icon_component_ds5yjViWowo",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				208365,
+				209869
+			]
+		},
 		"s_fYYrif5CQoI": {
 			"displayName": "index.qwik.mjs_radio_icon_component",
 			"hash": "fYYrif5CQoI",
@@ -11408,6 +11246,20 @@
 			"loc": [
 				447803,
 				449306
+			]
+		},
+		"s_hBUQge2q0VY": {
+			"displayName": "index.qwik.mjs_heart_icon_component",
+			"hash": "hBUQge2q0VY",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_heart_icon_component_hBUQge2q0VY",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				206918,
+				208246
 			]
 		},
 		"s_hKrYkqxp4bU": {
@@ -11802,6 +11654,20 @@
 				1027
 			]
 		},
+		"s_nwI0xnVijt0": {
+			"displayName": "index.qwik.mjs_home_icon_component",
+			"hash": "nwI0xnVijt0",
+			"ctxKind": "function",
+			"ctxName": "component$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_home_icon_component_nwI0xnVijt0",
+			"parent": null,
+			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
+			"loc": [
+				211425,
+				212781
+			]
+		},
 		"s_oBOVs5DaReo": {
 			"displayName": "index.qwik.mjs_sun_icon_component",
 			"hash": "oBOVs5DaReo",
@@ -11940,20 +11806,6 @@
 			"loc": [
 				402212,
 				403574
-			]
-		},
-		"s_qh8WFsQWJk8": {
-			"displayName": "index.qwik.mjs_arrow_right_circle_icon_component",
-			"hash": "qh8WFsQWJk8",
-			"ctxKind": "function",
-			"ctxName": "component$",
-			"captures": false,
-			"canonicalFilename": "index.qwik.mjs_arrow_right_circle_icon_component_qh8WFsQWJk8",
-			"parent": null,
-			"origin": "../node_modules/qwik-feather-icons/lib/index.qwik.mjs",
-			"loc": [
-				30143,
-				31653
 			]
 		},
 		"s_rF9mzYzFS0c": {
@@ -12428,8 +12280,8 @@
 			"parent": "s_9mLv3ZTnxuc",
 			"origin": "components/feature/layer-nr.tsx",
 			"loc": [
-				5649,
-				5685
+				5811,
+				5847
 			]
 		},
 		"s_EN2rTRfoIQA": {
@@ -12488,6 +12340,20 @@
 				2883
 			]
 		},
+		"s_JDbcXe0cqw0": {
+			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_txReduction_useComputed",
+			"hash": "JDbcXe0cqw0",
+			"ctxKind": "function",
+			"ctxName": "useComputed$",
+			"captures": true,
+			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_txReduction_useComputed_JDbcXe0cqw0",
+			"parent": "s_5am0JvvcBBg",
+			"origin": "components/form/form-lte-nr-dc.tsx",
+			"loc": [
+				1461,
+				2291
+			]
+		},
 		"s_KjKRImMDZEg": {
 			"displayName": "form-nr.tsx_form_nr_component_txReduction_useComputed",
 			"hash": "KjKRImMDZEg",
@@ -12498,8 +12364,22 @@
 			"parent": "s_J8JfRPHsz5c",
 			"origin": "components/form/form-nr.tsx",
 			"loc": [
-				1286,
-				1958
+				1469,
+				2299
+			]
+		},
+		"s_LjVMcIrKeHw": {
+			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerNr_onDelete",
+			"hash": "LjVMcIrKeHw",
+			"ctxKind": "jSXProp",
+			"ctxName": "onDelete$",
+			"captures": true,
+			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerNr_onDelete_LjVMcIrKeHw",
+			"parent": "s_5am0JvvcBBg",
+			"origin": "components/form/form-lte-nr-dc.tsx",
+			"loc": [
+				4512,
+				4531
 			]
 		},
 		"s_MSNMudOAWRk": {
@@ -12512,8 +12392,8 @@
 			"parent": "s_J8JfRPHsz5c",
 			"origin": "components/form/form-nr.tsx",
 			"loc": [
-				1047,
-				1247
+				1110,
+				1310
 			]
 		},
 		"s_NET40GHg4dg": {
@@ -12544,6 +12424,20 @@
 				526
 			]
 		},
+		"s_PmWjL2RrvZM": {
+			"displayName": "index.qwik.mjs_QwikCityMockProvider_component_goto",
+			"hash": "PmWjL2RrvZM",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": false,
+			"canonicalFilename": "index.qwik.mjs_QwikCityMockProvider_component_goto_PmWjL2RrvZM",
+			"parent": "s_MiPVFWJLcMo",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				39546,
+				39624
+			]
+		},
 		"s_RrTCiyyPUFU": {
 			"displayName": "form-nr.tsx_form_nr_component_add",
 			"hash": "RrTCiyyPUFU",
@@ -12554,8 +12448,50 @@
 			"parent": "s_J8JfRPHsz5c",
 			"origin": "components/form/form-nr.tsx",
 			"loc": [
-				2256,
-				2526
+				2597,
+				2895
+			]
+		},
+		"s_S4KjNspZ9hQ": {
+			"displayName": "form-nr.tsx_form_nr_component_totalTxReduction_useComputed",
+			"hash": "S4KjNspZ9hQ",
+			"ctxKind": "function",
+			"ctxName": "useComputed$",
+			"captures": true,
+			"canonicalFilename": "form-nr.tsx_form_nr_component_totalTxReduction_useComputed_S4KjNspZ9hQ",
+			"parent": "s_J8JfRPHsz5c",
+			"origin": "components/form/form-nr.tsx",
+			"loc": [
+				1353,
+				1426
+			]
+		},
+		"s_Ta6VG6Fd53s": {
+			"displayName": "form-lte.tsx_form_lte_component_totalSpeed_useComputed",
+			"hash": "Ta6VG6Fd53s",
+			"ctxKind": "function",
+			"ctxName": "useComputed$",
+			"captures": true,
+			"canonicalFilename": "form-lte.tsx_form_lte_component_totalSpeed_useComputed_Ta6VG6Fd53s",
+			"parent": "s_XPw6bitpRKA",
+			"origin": "components/form/form-lte.tsx",
+			"loc": [
+				782,
+				1018
+			]
+		},
+		"s_US0pTyQnOdc": {
+			"displayName": "index.qwik.mjs_ErrorBoundary_component_useOnWindow",
+			"hash": "US0pTyQnOdc",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_ErrorBoundary_component_useOnWindow_US0pTyQnOdc",
+			"parent": "s_bmV0oH7tsks",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				59022,
+				59068
 			]
 		},
 		"s_WuMdOEkoql0": {
@@ -12568,8 +12504,8 @@
 			"parent": "s_9mLv3ZTnxuc",
 			"origin": "components/feature/layer-nr.tsx",
 			"loc": [
-				5578,
-				5614
+				5740,
+				5776
 			]
 		},
 		"s_WvNenEQw0iE": {
@@ -12582,8 +12518,8 @@
 			"parent": "s_9mLv3ZTnxuc",
 			"origin": "components/feature/layer-nr.tsx",
 			"loc": [
-				5721,
-				5757
+				5883,
+				5919
 			]
 		},
 		"s_WxbvueHZ36U": {
@@ -12642,6 +12578,20 @@
 				1761
 			]
 		},
+		"s_ZiQqx7IE5q8": {
+			"displayName": "form-lte.tsx_form_lte_component_Fragment_div_div_Button_onClick",
+			"hash": "ZiQqx7IE5q8",
+			"ctxKind": "jSXProp",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "form-lte.tsx_form_lte_component_Fragment_div_div_Button_onClick_ZiQqx7IE5q8",
+			"parent": "s_XPw6bitpRKA",
+			"origin": "components/form/form-lte.tsx",
+			"loc": [
+				2345,
+				2356
+			]
+		},
 		"s_aJJr0IG0n4o": {
 			"displayName": "modulation-nr.tsx_modulation_nr_component_modulationOrderOptions_useComputed",
 			"hash": "aJJr0IG0n4o",
@@ -12654,6 +12604,20 @@
 			"loc": [
 				1149,
 				1597
+			]
+		},
+		"s_aww2BzpANGM": {
+			"displayName": "index.qwik.mjs_QwikCityProvider_component_goto",
+			"hash": "aww2BzpANGM",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "index.qwik.mjs_QwikCityProvider_component_goto_aww2BzpANGM",
+			"parent": "s_p1yCGpFL1xE",
+			"origin": "../node_modules/@builder.io/qwik-city/lib/index.qwik.mjs",
+			"loc": [
+				26383,
+				28846
 			]
 		},
 		"s_bDT0o6NoNvE": {
@@ -12694,8 +12658,8 @@
 			"parent": "s_J8JfRPHsz5c",
 			"origin": "components/form/form-nr.tsx",
 			"loc": [
-				2549,
-				2791
+				2918,
+				3188
 			]
 		},
 		"s_duH44G97NGg": {
@@ -12726,6 +12690,20 @@
 				1538
 			]
 		},
+		"s_fjDq40txrE0": {
+			"displayName": "form-wifi.tsx_form_wifi_component_add",
+			"hash": "fjDq40txrE0",
+			"ctxKind": "function",
+			"ctxName": "$",
+			"captures": true,
+			"canonicalFilename": "form-wifi.tsx_form_wifi_component_add_fjDq40txrE0",
+			"parent": "s_nxDlKGExwqs",
+			"origin": "components/form/form-wifi.tsx",
+			"loc": [
+				1050,
+				1161
+			]
+		},
 		"s_gIlmzO0Ut0g": {
 			"displayName": "modulation-lte.tsx_modulation_lte_component_modulationOptions_useComputed",
 			"hash": "gIlmzO0Ut0g",
@@ -12738,6 +12716,20 @@
 			"loc": [
 				953,
 				1433
+			]
+		},
+		"s_gREYbe36g2U": {
+			"displayName": "form-lte.tsx_form_lte_component_Fragment_div_div_LayerLte_onDelete",
+			"hash": "gREYbe36g2U",
+			"ctxKind": "jSXProp",
+			"ctxName": "onDelete$",
+			"captures": true,
+			"canonicalFilename": "form-lte.tsx_form_lte_component_Fragment_div_div_LayerLte_onDelete_gREYbe36g2U",
+			"parent": "s_XPw6bitpRKA",
+			"origin": "components/form/form-lte.tsx",
+			"loc": [
+				2069,
+				2088
 			]
 		},
 		"s_i9xd0nPRKYU": {
@@ -12768,6 +12760,20 @@
 				3315
 			]
 		},
+		"s_l8VDk5XFkic": {
+			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerLte_onDelete",
+			"hash": "l8VDk5XFkic",
+			"ctxKind": "jSXProp",
+			"ctxName": "onDelete$",
+			"captures": true,
+			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_LayerLte_onDelete_l8VDk5XFkic",
+			"parent": "s_5am0JvvcBBg",
+			"origin": "components/form/form-lte-nr-dc.tsx",
+			"loc": [
+				4126,
+				4145
+			]
+		},
 		"s_lWs4GD6fRQM": {
 			"displayName": "layer-lte.tsx_layer_lte_component_showTDD_useComputed",
 			"hash": "lWs4GD6fRQM",
@@ -12782,6 +12788,20 @@
 				3443
 			]
 		},
+		"s_m0Q46r6O0ao": {
+			"displayName": "form-nr.tsx_form_nr_component_Fragment_div_div_Button_onClick",
+			"hash": "m0Q46r6O0ao",
+			"ctxKind": "jSXProp",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "form-nr.tsx_form_nr_component_Fragment_div_div_Button_onClick_m0Q46r6O0ao",
+			"parent": "s_J8JfRPHsz5c",
+			"origin": "components/form/form-nr.tsx",
+			"loc": [
+				4402,
+				4413
+			]
+		},
 		"s_nBEjZIVoL0I": {
 			"displayName": "form-nr.tsx_form_nr_component_useShareLoad",
 			"hash": "nBEjZIVoL0I",
@@ -12792,8 +12812,22 @@
 			"parent": "s_J8JfRPHsz5c",
 			"origin": "components/form/form-nr.tsx",
 			"loc": [
-				2829,
-				2966
+				3226,
+				3363
+			]
+		},
+		"s_nh0qlBNvgww": {
+			"displayName": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_1",
+			"hash": "nh0qlBNvgww",
+			"ctxKind": "jSXProp",
+			"ctxName": "onClick$",
+			"captures": true,
+			"canonicalFilename": "form-lte-nr-dc.tsx_form_lte_nr_dc_component_Fragment_div_div_Button_onClick_1_nh0qlBNvgww",
+			"parent": "s_5am0JvvcBBg",
+			"origin": "components/form/form-lte-nr-dc.tsx",
+			"loc": [
+				5005,
+				5020
 			]
 		},
 		"s_pmme03TUbM0": {
@@ -12876,8 +12910,8 @@
 			"parent": "s_5am0JvvcBBg",
 			"origin": "components/form/form-lte-nr-dc.tsx",
 			"loc": [
-				4457,
-				4473
+				4816,
+				4832
 			]
 		},
 		"s_vL0u6snlp4w": {
@@ -12890,8 +12924,8 @@
 			"parent": "s_5am0JvvcBBg",
 			"origin": "components/form/form-lte-nr-dc.tsx",
 			"loc": [
-				2311,
-				2620
+				2589,
+				2926
 			]
 		},
 		"s_xe8duyQ5aaU": {
