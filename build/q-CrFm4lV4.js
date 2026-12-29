@@ -1,0 +1,1 @@
+import{I as r,S as e,J as t}from"./q-Bez9jX5S.js";import{R as u}from"./q-9XtG68iY.js";import{z as l,R as n}from"./q-B7k-C1N6.js";const s=()=>l(t,{children:[n("head",null,null,[n("meta",null,{charSet:"utf-8"},null,3,null),l(u,null,3,"vp_0")],1,null),n("body",null,{lang:"en"},[l(r,null,3,"vp_1"),l(e,null,3,"vp_2")],1,null)]},1,"vp_3");export{s as s_tntnak2DhJ8};
